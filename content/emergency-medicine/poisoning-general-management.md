@@ -27,32 +27,82 @@ tags:
 > [!info] 🆕 新版指引已併入
 > 原書（Tintinalli 9th ed, 2020）之後，**AHA 2023 Focused Update（中毒造成的 cardiac arrest 或 life-threatening toxicity）**更新了 high-dose insulin、lipid emulsion、cyanide antidote、VA-ECMO 等建議，已在下方各段用 🆕 框標出。
 
-## 🌳 值班決策流程
+## 🗺️ 總綱：值班決策流程
 
-```mermaid
-flowchart TD
-    A["中毒病人到院"] --> B["Resuscitation<br/>Airway・Breathing・Circulation<br/>arrest 依 ACLS＋toxin-specific 處置"]
-    B --> C{"需要立即 antidote？<br/>opioid・cyanide・organophosphate"}
-    C -- "是" --> D["Naloxone / hydroxocobalamin / atropine<br/>可在穩定 ABC 前給"]
-    C -- "否" --> E
-    D --> E["Glucose・體溫・意識<br/>AMS → 驗血糖或給 dextrose ± thiamine"]
-    E --> F["處理併發症<br/>dysrhythmia・seizure・agitation・hyper/hypothermia"]
-    F --> G["Risk assessment<br/>history・exam・toxidrome<br/>APAP level・ECG・必要的 drug level"]
-    G --> H{"GI decontamination？<br/>三個問題都要過"}
-    H -- "大多數：否" --> I
-    H -- "少數：是" --> J["Activated charcoal 50 g<br/>或 WBI／lavage（極少）"]
-    J --> I{"需要 enhanced elimination？"}
-    I -- "少數毒物" --> K["MDAC・urinary alkalinization<br/>HD／hemoperfusion"]
-    I -- "否" --> L
-    K --> L["Disposition<br/>觀察 ≥ 6 h（延遲毒性藥物更久）<br/>自殺意圖 → 精神評估"]
+<div class="oncall">
+<div class="oc-start">急診或病房：吞藥、不明物質暴露、或原因不明的意識改變 → 懷疑中毒</div>
 
-    classDef key fill:#e8eef6,stroke:#3d5a80,color:#1f2d3d
-    classDef warn fill:#fdf0e6,stroke:#c0703a,color:#5a2d0c
-    class B,G key
-    class D warn
-```
+<div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">先穩住：ABC，有沒有要「馬上」給的 antidote？</span><small>Resuscitation 永遠第一；只有少數 antidote 可以在 ABC 穩定前給</small></div></div>
+<div class="oc-split">
+<div class="oc-box r"><span class="oc-ans">馬上給（可以先於 ABC 穩定）</span><br/><b>Opioid</b>（miosis＋RR &lt; 12）→ <b>naloxone 0.1–0.4 mg IV</b>，titrate 到呼吸足夠<br/><b>Cyanide</b>（火場、苦杏仁味、不明原因 lactic acidosis）→ 🆕 <b>hydroxocobalamin 5 g IV 15 min</b>，不等檢驗<br/><b>Organophosphate</b>（bronchorrhea、流涎、bradycardia）→ <b>atropine</b></div>
+<div class="oc-box b"><span class="oc-ans">其他人：照 ABC 來</span><br/>Airway 保護不了 → <b>插管</b><br/>低血壓 → <b>crystalloid 10–20 mL/kg</b>，<b>不要灌太多</b>（多數不缺水）<br/>還是低 → 先想 antidote，再依 <b>pump failure vs vasodilatory</b> 選 inotrope／pressor<br/>都無效 → 🆕 早點找 <b>VA-ECMO</b></div>
+</div>
+<div class="oc-foot"><b>Cardiac arrest</b>：ACLS＋toxin-specific（digoxin → Fab、Na channel blocker → <b>NaHCO3</b>、BB／CCB → 🆕 <b>high-dose insulin</b>、local anesthetic → <b>lipid emulsion</b>）｜<b>延長急救</b>是合理的</div>
 
-（依原書章節邏輯整理，非原書圖表）
+<div class="oc-q"><span class="oc-n">2</span><div><span class="oc-qt">到院 order 一張卡</span><small>不管吃什麼，這幾項每個人都做</small></div></div>
+<div class="oc-rx">
+<div class="oc-rxh">📝 中毒病人入院醫囑</div>
+<div class="oc-rr"><div class="oc-k k-r">糖</div><div class="oc-if">血糖</div><div class="oc-drug"><b>指尖血糖</b>；AMS 又排除不了 hypoglycemia → <b>IV dextrose</b>｜Wernicke 風險加 <b>thiamine 100 mg IV</b>，<b>不用等 thiamine 才給糖</b></div></div>
+<div class="oc-rr"><div class="oc-k k-b">心</div><div class="oc-if">ECG</div><div class="oc-drug"><b>每個人都做</b>：看 <b>QRS 寬度、QT</b>、AV block、bradycardia</div></div>
+<div class="oc-rr"><div class="oc-k k-b">驗</div><div class="oc-if">抽血</div><div class="oc-drug"><b>Acetaminophen level（常規）</b>｜electrolytes、AG、<b>osmolal gap</b>、ABG、lactate、CK｜依病史加驗：salicylate、lithium、digoxin、iron、VPA、carbamazepine、phenytoin、theophylline、toxic alcohol、COHb、MetHb</div></div>
+<div class="oc-rr"><div class="oc-k k-a">溫</div><div class="oc-if">體溫</div><div class="oc-drug"><b>核心體溫</b>：&gt; 39°C 積極降溫；&lt; 32°C active rewarming</div></div>
+<div class="oc-rr"><div class="oc-k k-g">問</div><div class="oc-if">病史</div><div class="oc-drug"><b>什麼、多少、何時、怎麼吃</b>｜找空藥罐、家屬、EMS、病歷｜遺書、職業、嗜好｜檢查衣物、皮膚皺褶有無藏藥</div></div>
+<div class="oc-rf"><b>不要</b>：把 UDS 當診斷依據（很少改變處置；<b>opiate screen 驗不到 fentanyl、methadone、oxycodone、tramadol</b>）</div>
+</div>
+
+<div class="oc-q"><span class="oc-n">3</span><div><span class="oc-qt">馬上要處理的併發症</span><small>先矯正 hypoxia、酸鹼、電解質，再談藥</small></div></div>
+<div class="oc-rx">
+<div class="oc-rxh">⚡ 併發症速查</div>
+<div class="oc-rr"><div class="oc-k k-r">QRS</div><div class="oc-if">Wide QRS／VT</div><div class="oc-drug">Na channel blocker（TCA 等）→ <b>NaHCO3 1–2 mEq/kg IV push</b> → 0.3 mEq/kg/h｜antiarrhythmic <b>不是第一線</b>｜VT 可試 overdrive pacing</div></div>
+<div class="oc-rr"><div class="oc-k k-r">抽</div><div class="oc-if">Seizure</div><div class="oc-drug"><b>Benzodiazepine titrate</b>｜<b>INH → pyridoxine 5 g IV</b>（知道量就 gram for gram）｜無效 → propofol、barbiturate｜先排除 <b>低血糖、低血鈉</b></div></div>
+<div class="oc-rr"><div class="oc-k k-a">躁</div><div class="oc-if">Agitation</div><div class="oc-drug"><b>Benzodiazepine</b>，可能要大劑量（備好 airway）｜antipsychotic 第二線</div></div>
+<div class="oc-rr"><div class="oc-k k-a">熱</div><div class="oc-if">Hyperthermia</div><div class="oc-drug">積極降溫｜sympathomimetic → BZD｜serotonin → cyproheptadine｜NMS → bromocriptine｜降不下來 → sedation＋paralysis＋插管</div></div>
+<div class="oc-rf"><b>不要</b>：toxin-induced seizure 給 <b>phenytoin</b>（無效、可能更糟）｜naloxone <b>一次大劑量</b>（吸入、withdrawal）｜不明原因 coma 給 <b>flumazenil</b>（誘發 seizure）</div>
+</div>
+
+<div class="oc-q"><span class="oc-n">4</span><div><span class="oc-qt">看起來像哪個 toxidrome？</span><small>瞳孔＋皮膚乾濕＋反射，三個就能分大半</small></div></div>
+<div class="oc-split three">
+<div class="oc-box r"><span class="oc-ans">快、熱、瞳孔大</span><br/><b>皮膚乾紅</b>、尿滯留、腸音少 → <b>anticholinergic</b><br/><b>皮膚濕</b>、出汗 → <b>sympathomimetic</b><br/><b>Clonus、hyperreflexia</b>（下肢 &gt; 上肢）→ <b>serotonin</b><br/><b>Lead-pipe rigidity</b>、反射低 → <b>NMS</b></div>
+<div class="oc-box b"><span class="oc-ans">慢、睡、瞳孔小</span><br/>呼吸抑制 → <b>opioid</b>（naloxone）<br/>流涎、出汗、<b>bronchorrhea</b>、腹瀉、fasciculation → <b>cholinergic</b>（atropine）<br/>瞳孔正常、ataxia、dysarthria → <b>sedative-hypnotic</b>、ethanol</div>
+<div class="oc-box a"><span class="oc-ans">酸鹼線索</span><br/><b>Resp alkalosis＋metabolic acidosis</b>、tinnitus → <b>salicylate</b><br/><b>HAGMA＋osmolal gap</b> → <b>toxic alcohol</b><br/>出汗、AMS、心跳快 → 先想 <b>hypoglycemia</b>（sulfonylurea、insulin）</div>
+</div>
+
+<div class="oc-q"><span class="oc-n">5</span><div><span class="oc-qt">要不要 NG lavage？</span><small>答案幾乎都是「不要」</small></div></div>
+<div class="oc-split">
+<div class="oc-box g"><span class="oc-ans">預設：不做</span><br/>沒有證據改善結果，併發症多：<b>aspiration</b>、laryngospasm、水中毒、hypothermia、食道傷害、<b>延誤其他治療</b><br/><b>催吐（ipecac）在急診沒有角色</b></div>
+<div class="oc-box r"><span class="oc-ans">極少數才考慮：以下全部成立</span><br/>✅ 吞下 <b>&lt; 1 小時</b><br/>✅ <b>致命量</b>，而且吸收後<b>沒有有效治療或 antidote</b><br/>✅ <b>Airway 已保護</b>（意識差 → 先插管）<br/>✅ 血行動力學穩定、沒有 seizure<br/>❌ <b>Corrosive、hydrocarbon</b> → 絕對不做<br/>❌ 支持療法或 antidote 就會好 → 不做<br/>做法：36–40 Fr OG、<b>左側臥頭低 20°</b>、每次 200 mL 溫水、到清澈，拔管前可給 charcoal</div>
+</div>
+
+<div class="oc-q"><span class="oc-n">6</span><div><span class="oc-qt">要不要給 activated charcoal？</span><small>不是常規；先問三個問題：會不會很毒？給了會不會改變結果？會不會弊大於利？</small></div></div>
+<div class="oc-split three">
+<div class="oc-box g"><span class="oc-ans">給：成人 50 g PO（兒童 1 g/kg）</span><br/>✅ 吞下 <b>1 小時內</b><br/>✅ 毒物<b>會被吸附</b><br/>✅ 可能造成<b>嚴重毒性</b><br/>✅ <b>Airway 安全</b>（清醒或已插管經 NG）<br/><b>超過 1 小時仍可考慮</b>：會減慢腸蠕動（anticholinergic）、大量會結塊（salicylate）</div>
+<div class="oc-box r"><span class="oc-ans">不給</span><br/>❌ <b>Airway 沒保護</b>、意識變差中<br/>❌ <b>吸附不好</b>：<b>iron、lithium</b> 等 metal、<b>alcohol</b>、<b>corrosive</b><br/>❌ 可能 <b>GI perforation</b><br/>❌ 無毒劑量，或不給也會好<br/>注意：會影響<b>口服 antidote</b> 的吸收</div>
+<div class="oc-box a"><span class="oc-ans">Charcoal 不行 → 想 WBI</span><br/><b>PEG 2 L/h</b>（兒童 25 mL/kg/h）<br/><b>Iron &gt; 60 mg/kg</b> 且 X 光看得到<br/>緩釋 <b>verapamil／diltiazem</b>、SR potassium<br/><b>Lithium</b> 致命量<br/><b>Body packer</b>、lead<br/>終點：<b>直腸流出液清澈＋影像無異物</b><br/>禁忌：ileus、阻塞、穿孔、不穩定、airway 沒保護</div>
+</div>
+
+<div class="oc-q"><span class="oc-n">7</span><div><span class="oc-qt">要不要加速排除？</span><small>只有少數毒物有用；能洗的條件：Vd &lt; 1 L/kg、MW &lt; 500 Da、低蛋白結合</small></div></div>
+<div class="oc-split three">
+<div class="oc-box b"><span class="oc-ans">MDAC</span><br/>50 g → <b>每 2 h 25 g</b><br/><b>Carbamazepine、phenobarbital</b> coma<br/><b>Dapsone</b>（MetHb）、<b>quinine</b><br/>Theophylline（無法 HD 時）<br/><b>沒腸音就停</b></div>
+<div class="oc-box a"><span class="oc-ans">Urinary alkalinization</span><br/><b>中重度 salicylate</b>，還沒到 HD 標準<br/><b>先補 K</b>（低 K 鹼化會失敗）<br/>NaHCO3 1–2 mEq/kg bolus → <b>100 mEq 加入 1 L D5W，250 mL/h</b><br/>目標<b>尿 pH 7.5–8.5</b>，每 15–30 min 驗</div>
+<div class="oc-box r"><span class="oc-ans">Hemodialysis</span><br/>Life-threatening：<b>lithium、salicylate、toxic alcohol、VPA、phenobarbital、theophylline、metformin lactic acidosis</b>、K 鹽<br/>Hemoperfusion：theophylline、carbamazepine、paraquat（要很早）<br/>低血壓做不了 → <b>CRRT</b><br/>🆕 <b>Digoxin 不洗</b> → Fab</div>
+</div>
+
+<div class="oc-q"><span class="oc-n">8</span><div><span class="oc-qt">可以走了嗎？</span><small>中毒是動態的，評估要重做</small></div></div>
+<div class="oc-check">
+<div><b>多數人觀察 6 h</b><br/>沒症狀、vital signs 與 ECG 正常</div>
+<div><b>延長觀察</b><br/>緩釋 <b>CCB</b>、<b>tramadol</b>、<b>venlafaxine</b>、amisulpride</div>
+<div><b>Naloxone 後</b><br/>至少觀察 <b>2–3 h</b>；長效 opioid 更久</div>
+<div><b>APAP</b><br/>依 level 與時間決定 NAC，不能因為沒症狀就放走</div>
+<div><b>故意服藥</b><br/>出院前<b>一定要精神評估</b></div>
+<div><b>兒童</b><br/>懷疑不當給藥或虐待 → 通報</div>
+</div>
+
+<div class="oc-note">依 Tintinalli 9th ed Ch 176（Greene 2020）整理，自製；🆕＝AHA 2023 中毒 Focused Update 已更新原書建議</div>
+</div>
+
+> [!info] 這篇怎麼讀
+> - **值班時看上面的流程就夠了**；下方各節是每一步的細節、劑量與原書表格
+> - 劑量以原書 Table 176-2 為準；被新版指引取代的部分用 🆕 標出
 
 ## 1. 一開始：哪些病人可以安心觀察
 
