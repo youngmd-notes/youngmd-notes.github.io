@@ -766,6 +766,7 @@ flowchart TB
 
 ## 相關筆記
 
+- [[critical-care/icu-book/icu-11-fluid-management|ICU Book 11｜輸液管理]]（fluid responsiveness、避免 fluid overload）
 - [[gastroenterology/acute-biliary-infection/index|急性膽道感染 TG18 總覽]]：gallstone AP 合併 cholangitis 時的嚴重度與引流
 - [[gastroenterology/acute-biliary-infection/tg18-3-cholangitis|③ Cholangitis 處置與膽道引流]]
 - [[gastroenterology/abnormal-liver-tests/liver-4-others|肝功能異常④：Pancreatic cancer]]：無痛性黃疸與胰臟腫瘤的影像選擇

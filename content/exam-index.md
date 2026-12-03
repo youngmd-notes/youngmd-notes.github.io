@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **405 次考題**，分布在 **31 篇筆記、133 個考點**。
+目前共整理 **411 次考題**，分布在 **33 篇筆記、138 個考點**。
 
 ## 最常考的考點
 
@@ -85,6 +85,7 @@ title: 內專考點總覽
 | [[nephrology/therapeutic-plasma-exchange#Myasthenia gravis crisis\|Myasthenia gravis crisis]] | [[nephrology/therapeutic-plasma-exchange#🎯 內專考點\|治療性血漿置換 Therapeutic Plasma Exchange]] | 2 | 110、114 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#HCM：型態與 murmur 動態變化\|HCM：型態與 murmur 動態變化]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 2 | 111、114 |
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Gallstone pancreatitis\|Gallstone pancreatitis]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 109、114 |
+| [[critical-care/icu-book/icu-11-fluid-management#Sepsis 初始輸液\|Sepsis 初始輸液]] | [[critical-care/icu-book/icu-11-fluid-management#🎯 內專考點\|ICU Book 11｜輸液管理 Fluid Management]] | 2 | 105、114 |
 | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#指引觀念與預防\|指引觀念與預防]] | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 109、113 |
 | [[cardiology/dyslipidemia-esc/lipid-esc-exam#Statin 機轉、副作用與指引演變\|Statin 機轉、副作用與指引演變]] | [[cardiology/dyslipidemia-esc/lipid-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 2 | 104、113 |
 | [[cardiology/resuscitation-aha-2025/cpr25-exam#寬 QRS 心搏過速\|寬 QRS 心搏過速]] | [[cardiology/resuscitation-aha-2025/cpr25-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 108、113 |
@@ -136,13 +137,17 @@ title: 內專考點總覽
 | [[nephrology/calcium-phosphate-disorders#CKD 鈣磷藥物\|CKD 鈣磷藥物]] | [[nephrology/calcium-phosphate-disorders#🎯 內專考點\|鈣磷鎂異常 Calcium, Phosphate and Magnesium Disorders]] | 1 | 108 |
 | [[infectious-disease/pneumonia/pna-exam#疫苗\|疫苗]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 1 | 108 |
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Cholecystitis 的影像\|Cholecystitis 的影像]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 1 | 108 |
+| [[critical-care/icu-book/icu-11-fluid-management#輸液的雙面刃\|輸液的雙面刃]] | [[critical-care/icu-book/icu-11-fluid-management#🎯 內專考點\|ICU Book 11｜輸液管理 Fluid Management]] | 1 | 108 |
 | [[nephrology/therapeutic-plasma-exchange#TTP：TPE 是救命治療\|TTP：TPE 是救命治療]] | [[nephrology/therapeutic-plasma-exchange#🎯 內專考點\|治療性血漿置換 Therapeutic Plasma Exchange]] | 1 | 107 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#Electrical storm\|Electrical storm]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 1 | 107 |
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Cholangitis：引流＋抗生素\|Cholangitis：引流＋抗生素]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 1 | 107 |
+| [[critical-care/icu-book/icu-11-fluid-management#輸液評估工具\|輸液評估工具]] | [[critical-care/icu-book/icu-11-fluid-management#🎯 內專考點\|ICU Book 11｜輸液管理 Fluid Management]] | 1 | 107 |
 | [[nephrology/high-anion-gap-metabolic-acidosis#Toxic alcohol 與 osmolal gap\|Toxic alcohol 與 osmolal gap]] | [[nephrology/high-anion-gap-metabolic-acidosis#🎯 內專考點\|高陰離子間隙代謝性酸中毒 High Anion Gap Metabolic Acidosis]] | 1 | 106 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#Syncope vs seizure 的病史鑑別\|Syncope vs seizure 的病史鑑別]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 1 | 106 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#MI 後的心室心律不整\|MI 後的心室心律不整]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 1 | 106 |
 | [[gastroenterology/abnormal-liver-tests/liver-exam#胰臟癌造成的阻塞性黃疸\|胰臟癌造成的阻塞性黃疸]] | [[gastroenterology/abnormal-liver-tests/liver-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 1 | 106 |
+| [[critical-care/icu-book/icu-10-iv-fluids#HES 與 sepsis 輸液\|HES 與 sepsis 輸液]] | [[critical-care/icu-book/icu-10-iv-fluids#🎯 內專考點\|ICU Book 10｜靜脈輸液 Intravenous Fluids]] | 1 | 106 |
+| [[critical-care/icu-book/icu-10-iv-fluids#Albumin\|Albumin]] | [[critical-care/icu-book/icu-10-iv-fluids#🎯 內專考點\|ICU Book 10｜靜脈輸液 Intravenous Fluids]] | 1 | 106 |
 | [[emergency-medicine/poisoning-general-management#Opioid 過量處置\|Opioid 過量處置]] | [[emergency-medicine/poisoning-general-management#🎯 內專考點\|中毒病人的一般處置 General Management of Poisoned Patients]] | 1 | 105 |
 | [[nephrology/skin-disorders-in-kidney-disease#血管鈣化與 calciphylaxis 的藥物\|血管鈣化與 calciphylaxis 的藥物]] | [[nephrology/skin-disorders-in-kidney-disease#🎯 內專考點\|腎臟病的皮膚疾病 Skin Disorders in Kidney Disease]] | 1 | 104 |
 
@@ -983,6 +988,33 @@ title: 內專考點總覽
 
 - 108-180｜上課發呆＋3 Hz spike-and-wave：哪個不是發作表現？
 - 111-147｜Juvenile myoclonic epilepsy：哪個敘述不正確？
+
+## 重症醫學 Critical Care
+
+### ICU Book 10｜靜脈輸液 Intravenous Fluids
+
+**[[critical-care/icu-book/icu-10-iv-fluids#HES 與 sepsis 輸液|HES 與 sepsis 輸液]]**（1 次）
+
+- 106-114｜SSC 2016：sepsis 處置哪些錯誤（HES、抗生素療程、hydrocortisone）
+
+**[[critical-care/icu-book/icu-10-iv-fluids#Albumin|Albumin]]**（1 次）
+
+- 106-096｜ICU 處置何者錯誤：呼吸衰竭輸 albumin 可降低死亡率 20%？
+
+### ICU Book 11｜輸液管理 Fluid Management
+
+**[[critical-care/icu-book/icu-11-fluid-management#Sepsis 初始輸液|Sepsis 初始輸液]]**（2 次）
+
+- 114-024｜Septic shock 處置何者正確：crystalloid 優先、30 mL/kg
+- 105-043｜Sepsis 治療何者錯誤：必須維持 ScvO2 > 70%
+
+**[[critical-care/icu-book/icu-11-fluid-management#輸液評估工具|輸液評估工具]]**（1 次）
+
+- 107-035｜ICU 超音波可以用來做什麼
+
+**[[critical-care/icu-book/icu-11-fluid-management#輸液的雙面刃|輸液的雙面刃]]**（1 次）
+
+- 108-083｜哪一種情況大量輸液仍要小心造成缺血性腎傷害
 
 ## 急診醫學 Emergency Medicine
 

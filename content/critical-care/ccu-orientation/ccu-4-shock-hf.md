@@ -227,6 +227,7 @@ tags:
 
 ## 相關筆記
 
+- [[critical-care/icu-book/icu-11-fluid-management|ICU Book 11｜輸液管理]]（PLR、SVV、ScvO2、PCO2 gap）
 - [[cardiology/heart-failure-esc-2026/index|Heart failure（ESC 2026）]]
 - [[cardiology/acs-esc-2023/acs23-4-hospital-longterm|ACS 住院與長期治療（機械性併發症）]]
 
