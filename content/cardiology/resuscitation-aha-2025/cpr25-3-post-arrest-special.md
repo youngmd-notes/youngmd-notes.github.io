@@ -116,6 +116,7 @@ flowchart TD
 
 ## 相關筆記
 
+- [[emergency-medicine/poisoning-general-management|中毒病人的一般處置]]（中毒的 antidote 與 decontamination）
 - [[cardiology/resuscitation-aha-2025/cpr25-2-adult-als|② 成人 ALS]]
 - [[cardiology/pulmonary-embolism-esc/index|肺栓塞 PE（ESC 2019）]]（arrest 時的 thrombolysis）
 - [[nephrology/hemodialysis-emergencies|血液透析急症]]（hyperkalemia）

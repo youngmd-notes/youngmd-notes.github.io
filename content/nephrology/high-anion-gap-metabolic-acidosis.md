@@ -452,6 +452,7 @@ flowchart LR
 
 ## 相關筆記
 
+- [[emergency-medicine/poisoning-general-management|中毒病人的一般處置]]（enhanced elimination、HD 適應症）
 - [[renal-tubular-acidosis|腎小管酸中毒 RTA]]（normal AG acidosis）
 - [[dka-hhs|DKA 與 HHS]]
 - [[hemodialysis-emergencies|血液透析急症]]

@@ -15,6 +15,7 @@ const ORDER = [
   "hematology-oncology",
   "neurology",
   "critical-care",
+  "emergency-medicine",
   "pharmacology",
   "teaching",
 ]

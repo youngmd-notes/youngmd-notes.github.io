@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **398 次考題**，分布在 **30 篇筆記、129 個考點**。
+目前共整理 **405 次考題**，分布在 **31 篇筆記、133 個考點**。
 
 ## 最常考的考點
 
@@ -88,6 +88,8 @@ title: 內專考點總覽
 | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#指引觀念與預防\|指引觀念與預防]] | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 109、113 |
 | [[cardiology/dyslipidemia-esc/lipid-esc-exam#Statin 機轉、副作用與指引演變\|Statin 機轉、副作用與指引演變]] | [[cardiology/dyslipidemia-esc/lipid-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 2 | 104、113 |
 | [[cardiology/resuscitation-aha-2025/cpr25-exam#寬 QRS 心搏過速\|寬 QRS 心搏過速]] | [[cardiology/resuscitation-aha-2025/cpr25-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 108、113 |
+| [[emergency-medicine/poisoning-general-management#Toxidrome：serotonin syndrome\|Toxidrome：serotonin syndrome]] | [[emergency-medicine/poisoning-general-management#🎯 內專考點\|中毒病人的一般處置 General Management of Poisoned Patients]] | 2 | 105、113 |
+| [[emergency-medicine/poisoning-general-management#Enhanced elimination：metformin 與 HD\|Enhanced elimination：metformin 與 HD]] | [[emergency-medicine/poisoning-general-management#🎯 內專考點\|中毒病人的一般處置 General Management of Poisoned Patients]] | 2 | 110、113 |
 | [[nephrology/renal-tubular-acidosis#Distal RTA：Sjögren syndrome\|Distal RTA：Sjögren syndrome]] | [[nephrology/renal-tubular-acidosis#🎯 內專考點\|腎小管酸中毒 Renal Tubular Acidosis]] | 2 | 107、112 |
 | [[nephrology/therapeutic-plasma-exchange#Guillain-Barré syndrome\|Guillain-Barré syndrome]] | [[nephrology/therapeutic-plasma-exchange#🎯 內專考點\|治療性血漿置換 Therapeutic Plasma Exchange]] | 2 | 107、112 |
 | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#再通：PCI 還是 CABG\|再通：PCI 還是 CABG]] | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 112 |
@@ -101,6 +103,7 @@ title: 內專考點總覽
 | [[infectious-disease/covid-19-idsa/covid-exam#感染管制\|感染管制]] | [[infectious-disease/covid-19-idsa/covid-exam#🎯 內專考點\|⑦內專考點 Board Exam Review]] | 2 | 106、111 |
 | [[infectious-disease/pneumonia/pna-exam#診斷檢查\|診斷檢查]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 104、111 |
 | [[neurology/seizure-management#Generalized epilepsy syndromes\|Generalized epilepsy syndromes]] | [[neurology/seizure-management#🎯 內專考點\|癲癇發作的臨床處置 Seizure Management]] | 2 | 108、111 |
+| [[emergency-medicine/poisoning-general-management#Enhanced elimination：哪些藥 HD 洗不掉\|Enhanced elimination：哪些藥 HD 洗不掉]] | [[emergency-medicine/poisoning-general-management#🎯 內專考點\|中毒病人的一般處置 General Management of Poisoned Patients]] | 2 | 104、111 |
 | [[cardiology/heart-failure-esc-2026/hf26-exam#裝置與心肌病\|裝置與心肌病]] | [[cardiology/heart-failure-esc-2026/hf26-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 110 |
 | [[cardiology/atrial-fibrillation/af-exam#Cardioversion 前後的抗凝\|Cardioversion 前後的抗凝]] | [[cardiology/atrial-fibrillation/af-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 107、109 |
 | [[cardiology/dyslipidemia-esc/lipid-esc-exam#DM 的血脂與血壓目標\|DM 的血脂與血壓目標]] | [[cardiology/dyslipidemia-esc/lipid-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 2 | 108、109 |
@@ -140,6 +143,7 @@ title: 內專考點總覽
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#Syncope vs seizure 的病史鑑別\|Syncope vs seizure 的病史鑑別]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 1 | 106 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#MI 後的心室心律不整\|MI 後的心室心律不整]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 1 | 106 |
 | [[gastroenterology/abnormal-liver-tests/liver-exam#胰臟癌造成的阻塞性黃疸\|胰臟癌造成的阻塞性黃疸]] | [[gastroenterology/abnormal-liver-tests/liver-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 1 | 106 |
+| [[emergency-medicine/poisoning-general-management#Opioid 過量處置\|Opioid 過量處置]] | [[emergency-medicine/poisoning-general-management#🎯 內專考點\|中毒病人的一般處置 General Management of Poisoned Patients]] | 1 | 105 |
 | [[nephrology/skin-disorders-in-kidney-disease#血管鈣化與 calciphylaxis 的藥物\|血管鈣化與 calciphylaxis 的藥物]] | [[nephrology/skin-disorders-in-kidney-disease#🎯 內專考點\|腎臟病的皮膚疾病 Skin Disorders in Kidney Disease]] | 1 | 104 |
 
 ## 腎臟科 Nephrology
@@ -979,6 +983,27 @@ title: 內專考點總覽
 
 - 108-180｜上課發呆＋3 Hz spike-and-wave：哪個不是發作表現？
 - 111-147｜Juvenile myoclonic epilepsy：哪個敘述不正確？
+
+## 急診醫學 Emergency Medicine
+
+### 中毒病人的一般處置 General Management of Poisoned Patients
+
+**[[emergency-medicine/poisoning-general-management#Enhanced elimination：哪些藥 HD 洗不掉|Enhanced elimination：哪些藥 HD 洗不掉]]**（2 次）
+
+- 104-071、111-076｜腎排泄、腎差要調量，但過量時 HD 洗不掉的是哪兩個
+
+**[[emergency-medicine/poisoning-general-management#Opioid 過量處置|Opioid 過量處置]]**（1 次）
+
+- 105-189｜Opioid overdose 處置何者錯誤
+
+**[[emergency-medicine/poisoning-general-management#Toxidrome：serotonin syndrome|Toxidrome：serotonin syndrome]]**（2 次）
+
+- 105-182｜憂鬱症用藥＋發燒、出汗、意識不清、rigidity、hyperreflexia
+- 113-149｜哪個藥不會增加 serotonin syndrome 風險
+
+**[[emergency-medicine/poisoning-general-management#Enhanced elimination：metformin 與 HD|Enhanced elimination：metformin 與 HD]]**（2 次）
+
+- 110-064、113-075｜CKD G4 糖尿病人，AG 26 的代謝性酸中毒、bicarbonate 矯正不了
 
 ## 還沒有內專考點的筆記
 
