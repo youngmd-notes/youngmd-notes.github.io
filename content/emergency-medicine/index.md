@@ -1,0 +1,8 @@
+---
+title: 急診醫學 Emergency Medicine
+description: 急診常見主訴、resuscitation、中毒、創傷與環境急症
+---
+
+急診常見主訴、resuscitation、中毒、創傷與環境急症。
+
+下方會自動列出這個分類裡的所有筆記。

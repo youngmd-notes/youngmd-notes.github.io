@@ -27,6 +27,7 @@ Young 會用自然語言下指令（例如「新增一篇 SIADH 筆記」），�
 | `hematology-oncology` | 血液腫瘤科 |
 | `neurology` | 神經科 |
 | `critical-care` | 重症醫學 |
+| `emergency-medicine` | 急診醫學 |
 | `pharmacology` | 藥物 |
 | `teaching` | 教學資源 |
 | `trinetx` | TriNetX 研究（競賽準備、研究設計） |

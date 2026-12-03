@@ -17,6 +17,7 @@ title: 首頁
 | [[hematology-oncology/index\|血液腫瘤科]] | 貧血、凝血、輸血、腫瘤急症 |
 | [[neurology/index\|神經科]] | Seizure、status epilepticus、腦中風等神經急症 |
 | [[critical-care/index\|重症醫學]] | 休克、呼吸器、ARDS、重症處置 |
+| [[emergency-medicine/index\|急診醫學]] | 急診常見主訴、resuscitation、中毒、創傷與環境急症 |
 | [[pharmacology/index\|藥物]] | 常用藥物劑量、腎功能調整、交互作用 |
 | [[teaching/index\|教學資源]] | 晨會、Journal club、住院醫師教學材料 |
 | [[trinetx/index\|TriNetX 研究]] | TriNetX 真實世界研究：設計思維、讀圖表、競賽準備 |
