@@ -31,7 +31,155 @@ tags:
 > - **主要依據**：Calfee & McAuley, *NEJM* 2026 review（參考資料庫 `重症醫學/ARDS NEJM 2026.pdf`）
 > - **老師補充的 7 篇 2026 回顧**融入各段，段落標題旁標出出處：床邊生理個人化（Wongtirawit, ICM）、俯臥（Ehrmann/Guérin, ICM）、輔助治療時間軸（Munshi/Rubenfeld/Wunsch, ICM）、類固醇（Daoud/Villar/Annane, ICM）、創傷 ARDS（Lassola/Bellani, ICM）、肺水腫（Schippers, *Crit Care*）
 > - 說法不同時以 NEJM 為準，另列其他回顧的觀點（例如類固醇）
-> - **值班看下面的總綱**；細節在後面各節
+> - **呼吸器新手先讀「🔰 呼吸器小白先讀這段」**，再看總綱與「🧪 實戰演練」；細節在後面各節
+
+## 🔰 呼吸器小白先讀這段
+
+> [!info] 這段在做什麼
+> 下面的總綱是「值班決策卡」，假設你已經看得懂呼吸器螢幕。這段先把**最基本的觀念與數字**講清楚：看完你應該能回答三個問題：
+> 1. ARDS 的肺為什麼要「小口、低壓、留一點底壓」？
+> 2. 螢幕上哪些數字是**我設的**、哪些是**機器量到的**？
+> 3. 血氣出來後，**哪個問題該調哪個旋鈕**？
+
+### 一個比喻：ARDS 的肺是一塊「只剩小孩大小的濕海綿」
+
+- 正常肺像兩個大氣球，很好吹
+- ARDS 時，肺泡被發炎的**蛋白質水腫液**灌滿（不是心臟衰竭的那種水，是血管「漏」出來的）：
+  - **下面（背側）的肺泡被水和重量壓扁**，完全不能用
+  - **上面（腹側）剩下一小塊還能通氣**，大小可能只像小孩的肺 → 叫 **baby lung**
+- 所以：
+  - 你以為在吹一個大人的肺，其實是在吹一個**小孩的肺** → 一口氣太大，就把這塊僅存的好肺**撐破**（volutrauma、barotrauma）
+  - 被壓扁的肺泡如果每一口都「打開 → 塌掉 → 打開」，像反覆撕開黏住的塑膠袋 → 也會受傷（atelectrauma）
+  - 這些傷會放出發炎物質跑到全身 → 多重器官衰竭（biotrauma）；**多數 ARDS 病人是死於多重器官衰竭，不是單純缺氧**
+- **這就是肺保護通氣的三個原則**：
+
+| 原則 | 對應的設定 | 白話 |
+| --- | --- | --- |
+| **小口** | **Vt 6 mL/kg PBW** | 用小孩肺的量去吹，不要撐破 |
+| **低壓** | **Pplat ≤ 30、ΔP < 15** | 肺泡裡的壓力不要太高 |
+| **留底壓** | **PEEP** | 吐完氣後不要放到 0，留一點壓力撐住肺泡，不讓它每口都塌掉 |
+
+- 代價：小口氣會讓 **CO2 排得比較少** → 我們**接受 CO2 偏高**（permissive hypercapnia），只要 **pH 不要低於 7.20–7.25**
+
+### 螢幕上的數字：哪些是我設的、哪些是量到的
+
+| | 名稱 | 白話 | ARDS 的目標 |
+| --- | --- | --- | --- |
+| **我設的** | **Mode（VC／PC）** | VC：我決定每口**多少量**；PC：我決定每口**多少壓力** | 剛插管、被鎮靜的病人用 **VC**（量固定，壓力好監測） |
+| | **Vt（潮氣容積）** | 每一口打進去多少 mL | **6 mL/kg PBW**（4–8 之間調） |
+| | **RR（呼吸速率）** | 每分鐘打幾口 | 調到 pH 可接受；ARDSNet 上限 **35** |
+| | **PEEP** | 吐完氣後留在肺裡的底壓 | 依 FiO2 對照表或 P/F 起步 |
+| | **FiO2** | 吸入氧氣濃度 | 夠用就好（SpO2 92–96%） |
+| **機器量的** | **Ppeak（尖峰壓）** | 吹氣時最高的壓力＝**管子與氣道的阻力**＋**肺與胸壁的硬度** | 本身不是目標，用來和 Pplat 比 |
+| | **Pplat（高原壓）** | 按 **inspiratory hold**（吸氣末暫停）時的壓力＝**肺泡真正承受的壓力** | **≤ 30** |
+| | **Total PEEP** | 按 **expiratory hold**（吐氣末暫停）量到的底壓＝設定 PEEP＋沒吐完的氣（auto-PEEP） | 算 ΔP 用這個 |
+| | **ΔP（driving pressure）** | **Pplat − total PEEP**＝每一口把肺多撐開多少 | **< 15** |
+| | **Compliance（順應性）** | **Vt ÷ ΔP**＝肺有多好吹（數字越小肺越硬） | ARDS 常很低；越低越該小口 |
+
+> [!tip] 兩個暫停按鈕是 ARDS 呼吸器的靈魂
+> - **Inspiratory hold**（吸氣末暫停）：氣打進去後先停住、不讓它吐 → 氣流停了，阻力的壓力消失 → 剩下的就是**肺泡壓（Pplat）**；讀**停住後 0.2–0.3 秒**的值
+> - **Expiratory hold**（吐氣末暫停）：吐完氣先關住 → 看肺裡還剩多少壓力（**total PEEP**）
+> - 沒有按這兩個按鈕，你就**不知道 Pplat 和 ΔP**，等於不知道有沒有在傷肺
+
+### 一張圖看懂壓力波形（VC 模式）
+
+<div style="max-width:640px;margin:1em auto;">
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:sans-serif;font-size:13px">
+<rect x="0" y="0" width="720" height="300" fill="#f7f9fc" rx="10"/>
+<line x1="60" y1="250" x2="700" y2="250" stroke="#555" stroke-width="1.5"/>
+<line x1="60" y1="250" x2="60" y2="30" stroke="#555" stroke-width="1.5"/>
+<text x="20" y="40" fill="#333">壓力</text>
+<text x="640" y="275" fill="#333">時間 →</text>
+<line x1="60" y1="210" x2="700" y2="210" stroke="#999" stroke-dasharray="4 4"/>
+<text x="480" y="203" fill="#2e6da4">PEEP（底壓）</text>
+<polyline points="90,210 110,150 210,70 220,110 290,110 300,210 470,210" fill="none" stroke="#c0392b" stroke-width="3"/>
+<circle cx="210" cy="70" r="5" fill="#c0392b"/>
+<text x="150" y="60" fill="#c0392b" font-weight="bold">Ppeak 尖峰壓</text>
+<line x1="220" y1="110" x2="290" y2="110" stroke="#e67e22" stroke-width="4"/>
+<text x="225" y="135" fill="#e67e22" font-weight="bold">Pplat 高原壓</text><text x="225" y="152" fill="#e67e22">（按 inspiratory hold）</text>
+<line x1="380" y1="70" x2="380" y2="110" stroke="#8e44ad" stroke-width="2"/><line x1="210" y1="70" x2="380" y2="70" stroke="#8e44ad" stroke-dasharray="3 3"/>
+<line x1="370" y1="70" x2="390" y2="70" stroke="#8e44ad"/>
+<line x1="370" y1="110" x2="390" y2="110" stroke="#8e44ad"/>
+<text x="395" y="95" fill="#8e44ad">Peak − Plat ＝ 阻力</text>
+<line x1="580" y1="110" x2="580" y2="210" stroke="#27ae60" stroke-width="2"/>
+<line x1="570" y1="110" x2="590" y2="110" stroke="#27ae60"/>
+<line x1="570" y1="210" x2="590" y2="210" stroke="#27ae60"/>
+<text x="597" y="160" fill="#27ae60" font-weight="bold">ΔP</text>
+<text x="597" y="178" fill="#27ae60">＝Pplat − PEEP</text>
+<line x1="290" y1="110" x2="580" y2="110" stroke="#e67e22" stroke-dasharray="3 3"/>
+<text x="95" y="235" fill="#555">吸氣（打氣）</text>
+<text x="320" y="235" fill="#555">吐氣（被動吐出，回到 PEEP）</text>
+</svg>
+</div>
+
+（自製示意圖）
+
+| 看到什麼 | 代表什麼 | 常見原因 |
+| --- | --- | --- |
+| **Ppeak 高、Pplat 正常**（兩者差很多） | **阻力**問題：氣卡在管子或氣道 | 痰、咬管、管子折到、bronchospasm |
+| **Ppeak 和 Pplat 都高** | **肺或胸壁變硬** | ARDS 惡化、**pneumothorax**、插太深（單側肺）、肚子脹、肥胖、人機對抗 |
+| **ΔP 高** | 每口把肺撐開太多 → 傷肺 | Vt 對這個 baby lung 太大、過度膨脹、airway closure（見總綱 4） |
+
+### Vt 一定要用「身高」算
+
+- **PBW（predicted body weight）**：
+  - 男：**50 ＋ 0.91 ×（身高 cm − 152.4）**
+  - 女：**45.5 ＋ 0.91 ×（身高 cm − 152.4）**
+- 為什麼不用實際體重？**肺的大小跟身高有關，跟胖瘦無關**。胖的人肺沒有比較大
+
+| 病人 | PBW | Vt 6 mL/kg | 如果誤用實際體重 |
+| --- | --- | --- | --- |
+| 男，170 cm、80 kg | 50 ＋ 0.91 × 17.6 ≈ **66 kg** | **≈ 400 mL** | 80 × 6 = 480 mL（多了 20%） |
+| 女，155 cm、80 kg | 45.5 ＋ 0.91 × 2.6 ≈ **48 kg** | **≈ 290 mL** | 80 × 6 = 480 mL（**多了快 70%**，等於 10 mL/kg） |
+
+→ **==矮小、肥胖的女性最容易被打太大口==**（內專 107-037 的病人就是 150 cm、80 kg）
+
+### 血氣出來了：該調哪個旋鈕？
+
+記住一個分工：
+
+> [!important] 氧合 vs 通氣，是兩組不同的旋鈕
+> - **氧合（PaO2、SpO2）**：調 **FiO2 和 PEEP**（兩個一起往上或往下）
+> - **通氣（PaCO2、pH）**：調 **RR**（Vt 在 ARDS 幾乎鎖在 6，不太動它來排 CO2）
+
+| 問題 | 先做什麼 | 注意 |
+| --- | --- | --- |
+| **SpO2 太低**（< 88–92%） | **FiO2 和 PEEP 一起往上加**（照下方對照表） | 先確認不是痰、管子、pneumothorax；P/F < 150 要想到**俯臥** |
+| **SpO2 太高**（> 96%） | **先降 FiO2**（氧氣太多也有害），再慢慢降 PEEP | 目標 SpO2 92–96%（ARDSNet 原始目標 88–95%） |
+| **pH < 7.30、PaCO2 高** | **加 RR**（ARDSNet 上限 35） | **pH ≥ 7.20–7.25 可以接受**；不要為了排 CO2 把 Vt 加大 |
+| **pH < 7.15** 且 RR 已 35 | 才可以把 Vt 每次加 1 mL/kg | 考慮 bicarbonate、找原因 |
+| **pH > 7.45、PaCO2 低** | **降 RR**；Vt 若 > 6 mL/kg PBW 也降 Vt | 內專 113-034 就是這題 |
+| **Pplat > 30** | **Vt 每次降 1 mL/kg**（最低 4），**同時加 RR** 補回分鐘通氣量 | 先看 ΔP 和總綱 4 的三步驟 |
+| **Pplat < 25 且 Vt < 6** | Vt 每次加 1 mL/kg，到 Pplat > 25 或 Vt = 6 | — |
+
+#### ARDSNet 低 PEEP／FiO2 對照表（初學者起步用）
+
+| FiO2 | 0.3 | 0.4 | 0.4 | 0.5 | 0.5 | 0.6 | 0.7 | 0.7 | 0.7 | 0.8 | 0.9 | 0.9 | 0.9 | 1.0 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **PEEP** | 5 | 5 | 8 | 8 | 10 | 10 | 10 | 12 | 14 | 14 | 14 | 16 | 18 | 18–24 |
+
+- 用法：氧合不夠 → **往右一格**（FiO2 或 PEEP 上調）；氧合太好 → **往左一格**
+- 例：FiO2 0.85、PEEP 6 → 表上 FiO2 0.8–0.9 應配 **PEEP 14**，PEEP 明顯不夠（內專 112-033 就是這題）
+- 這是「安全起點」，之後再依 ΔP、recruitability 個人化（總綱 6）
+
+### 名詞小字典
+
+| 名詞 | 白話 |
+| --- | --- |
+| **P/F ratio** | PaO2 ÷ FiO2；**越低越嚴重**（≤ 300 輕、≤ 200 中、≤ 100 重） |
+| **S/F ratio** | SpO2 ÷ FiO2；沒有動脈血時用（SpO2 要 ≤ 97% 才準） |
+| **Recruitment／recruitability** | 把塌掉的肺泡重新打開／這個肺「能不能」被打開 |
+| **Overdistension（過度膨脹）** | 已經打開的肺被吹得太大 |
+| **Airway closure** | 小氣道在低壓時整個關起來，PEEP 太低時氣根本進不去那區 |
+| **AOP** | 讓關起來的氣道重新打開所需的壓力 |
+| **Auto-PEEP（intrinsic PEEP）** | 氣還沒吐完下一口就來了，留在肺裡的額外壓力 |
+| **Dyssynchrony（人機不同步）** | 病人自己的呼吸和機器打架 |
+| **P0.1** | 吸氣開始 0.1 秒的壓力降幅＝病人**呼吸驅動**有多強 |
+| **ΔPocc** | 吐氣末關住時，病人用力吸造成的壓力降幅＝病人**吸氣努力**有多大 |
+| **PSILI** | 病人自己太用力吸氣造成的肺損傷（還沒插管時最常見） |
+| **Prone** | 讓病人趴著（俯臥） |
+| **NMBA** | 肌肉鬆弛劑（cisatracurium），讓病人完全不會自己呼吸 |
+| **VV-ECMO** | 葉克膜，在體外幫血液加氧、排 CO2，讓肺休息 |
 
 ## 🗺️ 總綱：值班決策流程
 
@@ -44,12 +192,16 @@ tags:
 <div class="oc-box a"><span class="oc-ans">想想 ARDS mimics</span><br/><b>DAH</b>、<b>acute eosinophilic pneumonia</b>、acute interstitial pneumonia、<b>IPF acute exacerbation</b>、<b>COP</b><br/>找不到原因 → <b>bronchoscopy＋BAL</b>（感染、細胞分類：eosinophil ↑ → 想 AEP）<br/>仍不明 → 外科切片（少做，風險高、未證實改善預後）</div>
 </div>
 
+<div class="oc-foot">💡 <b>白話</b>：ARDS 不是一個病，而是「肺發炎、血管漏水，肺泡被水灌滿」的結果。真正要治的是背後的肺炎或敗血症；也要先用心臟超音波確定不是心衰竭造成的肺水腫。</div>
+
 <div class="oc-q"><span class="oc-n">2</span><div><span class="oc-qt">還沒插管：怎麼撐？何時插？</span><small>沒有插管時機的試驗 → 權衡 PSILI 與插管風險</small></div></div>
 <div class="oc-split three">
 <div class="oc-box g"><span class="oc-ans">HFNO 或 NIV</span><br/><b>HFNO 不劣於 NIV</b>（RENOVATE）<br/>HFNO vs 一般氧氣：插管較少，死亡率相當<br/>兩者都常用</div>
 <div class="oc-box b"><span class="oc-ans">清醒俯臥（APP）</span><br/>COVID：安全、降低插管或死亡<br/><b>每天 ≥ 8–10 小時</b>才有效（劑量反應）<br/>越早越好（HFNO 後 24 h 內）<br/>非 COVID：試驗進行中</div>
 <div class="oc-box r"><span class="oc-ans">警訊：PSILI</span><br/>吸氣努力過大、Vt 過大、<b>pendelluft</b> → 自傷性肺損傷<br/>看 <b>ROX</b>、呼吸速率、耐受度<br/><b>創傷病人 ROX 閾值高很多</b>（8.5–14.4，不是 5）→ 別延誤插管</div>
 </div>
+
+<div class="oc-foot">💡 <b>白話</b>：病人自己很喘時，每一口用力吸都可能把受傷的肺扯得更傷（PSILI）。氧氣撐得住就撐，但越來越喘、ROX 越來越差時，拖太晚插管反而更糟。</div>
 
 <div class="oc-q"><span class="oc-n">3</span><div><span class="oc-qt">剛插管：第一小時怎麼設？</span><small>指引給的是安全起點，下一步再個人化</small></div></div>
 <div class="oc-rx">
@@ -64,12 +216,16 @@ tags:
 <div class="oc-rf"><b>不要</b>：用實際體重算 Vt｜看設定的 PEEP 算 ΔP（要用 total PEEP）｜把 SpO2 目標放在 &gt; 97%</div>
 </div>
 
+<div class="oc-foot">💡 <b>白話</b>：ARDS 的肺是「只剩小孩大小的濕海綿」：每一口要小（6 mL/kg，用身高算）、肺泡壓要低（Pplat ≤ 30）、吐完氣留一點底壓（PEEP）不讓肺泡塌掉。氧氣夠用就好，CO2 稍高可以接受。</div>
+
 <div class="oc-q"><span class="oc-n">4</span><div><span class="oc-qt">ΔP ≥ 15：先別急著降 Vt</span><small>照順序排除，最後才動 Vt</small></div></div>
 <div class="oc-split three">
 <div class="oc-box a"><span class="oc-ans">① Airway closure？</span><br/>最多 <b>1/3</b> ARDS，<b>肥胖</b>特別常見<br/>低流速吹氣看壓力-時間曲線的轉折 → 找出 <b>AOP</b><br/>真正 ΔP ＝ <b>Pplat − AOP</b><br/>處置：<b>PEEP 設在 AOP 以上</b></div>
 <div class="oc-box r"><span class="oc-ans">② 過度膨脹？</span><br/>VCV 壓力波形吹氣末段<b>往上翹</b>（stress index &gt; 1）<br/>床邊：<b>持續輕壓胸部或腹部</b> → 若 <b>Pplat、ΔP 反而下降</b> → 過度膨脹<br/>處置：<b>降 PEEP</b>，甚至降 Vt</div>
 <div class="oc-box b"><span class="oc-ans">③ 才降 Vt</span><br/>可降到 <b>4 mL/kg PBW</b>（減死腔＋加 RR）<br/>算 <b>VI ＝ 4 × ΔP ＋ RR</b>：ΔP 每降 1 抵 RR 加 4 次<br/>反過來：6 mL/kg 時 ΔP ≤ 10 → 可放寬到 8 mL/kg</div>
 </div>
+
+<div class="oc-foot">💡 <b>白話</b>：ΔP＝每一口把肺多撐開多少，越高越傷。但數字高不一定是肺被撐太大：可能是小氣道關起來了（PEEP 太低），也可能是 PEEP 太高把肺吹過頭。先找原因，最後才把每口氣再變小。</div>
 
 <div class="oc-q"><span class="oc-n">5</span><div><span class="oc-qt">P/F 惡化：依嚴重度升階</span><small>NEJM 2026 Figure 3 的「做、考慮、研究、避免」</small></div></div>
 <div class="oc-rx">
@@ -81,11 +237,15 @@ tags:
 <div class="oc-rf"><b>避免</b>：<b>持續高壓 recruitment maneuver</b>（ART：死亡增加）、<b>HFOV</b>｜<b>iNO</b> 只當致命低血氧的短暫橋樑｜ECCO2R 再降 Vt 不建議（試驗外）</div>
 </div>
 
+<div class="oc-foot">💡 <b>白話</b>：越嚴重，加的武器越多：最有效的是讓病人趴著（受力變平均、死亡率減半），其次是肌肉鬆弛劑讓病人不跟機器打架，最後才是葉克膜。</div>
+
 <div class="oc-q"><span class="oc-n">6</span><div><span class="oc-qt">PEEP 要不要再加？</span><small>先排除 airway closure，再估 recruitability；氧合變好不代表 PEEP 對</small></div></div>
 <div class="oc-split">
 <div class="oc-box g"><span class="oc-ans">R/I ratio（不需額外設備）</span><br/>PEEP 15 維持 10 分鐘 → RR 暫降 6–8 → 記錄吐氣 Vt → <b>單次呼吸內 PEEP 降到 5</b>（若 AOP &gt; 5 用 AOP）→ 量釋放的容積<br/><b>R/I &lt; 0.5</b>：可復張性低 → <b>PEEP 8–12</b>、避免 recruitment maneuver<br/><b>R/I 高</b>：較高 PEEP 可能有益、右心負擔小<br/>俯臥後 → <b>重新調 PEEP</b></div>
 <div class="oc-box r"><span class="oc-ans">氧合陷阱</span><br/>不可復張的肺加 PEEP → 過度膨脹 → <b>CO 下降 → shunt fraction 下降 → PaO2 假性變好</b>，但 <b>DO2 變差</b><br/>→ 看 PEEP 效果要<b>同時看 ΔP 與血行動力學</b><br/>PEEP 太高或太低都會 <b>↑ PVR、傷右心</b></div>
 </div>
+
+<div class="oc-foot">💡 <b>白話</b>：PEEP 是撐開塌陷肺泡的「底壓」。撐得開的肺加 PEEP 有用；撐不開的肺加 PEEP 只是把好的那塊吹更大、還壓到心臟。血氧變好看不一定是好事。</div>
 
 <div class="oc-q"><span class="oc-n">7</span><div><span class="oc-qt">血壓、液體、右心</span><small>右心保護優先；沒有低灌流就不給水</small></div></div>
 <div class="oc-split three">
@@ -93,6 +253,8 @@ tags:
 <div class="oc-box a"><span class="oc-ans">要給水嗎？</span><br/>必須<b>同時有</b>：<b>全身低灌流</b>（CRT、lactate 趨勢、尿量）＋<b>fluid responsiveness</b><br/>低 Vt 時 <b>PPV 假性偏低</b> → <b>Vt challenge</b>：6 → 8 mL/kg，<b>PPV 絕對值 ↑ ≥ 3.5%</b> → 有反應<br/>嚴重右心衰 → PPV <b>假性偏高</b>，更不要給水</div>
 <div class="oc-box g"><span class="oc-ans">休克解除後</span><br/><b>保守／de-resuscitation</b>：利尿或 RRT 主動移除<br/>沒有前負荷依賴再脫水<br/>FACTT：保守組 7 天平衡約 0，寬鬆組約 +7 L</div>
 </div>
+
+<div class="oc-foot">💡 <b>白話</b>：正壓呼吸會壓迫右心；肺已經在漏水，多給的水會直接跑進肺。所以要「有灌流不足」而且「給了真的會變好」才給水；休克一好就開始把水排掉。</div>
 
 <div class="oc-q"><span class="oc-n">8</span><div><span class="oc-qt">要不要給類固醇？</span><small>NEJM：非 COVID ARDS 仍屬研究；但依病因已有明確方案</small></div></div>
 <div class="oc-rx">
@@ -104,12 +266,16 @@ tags:
 <div class="oc-rf"><b>不要</b>：<b>ARDS 發生 &gt; 14 天才開始</b>（死亡增加）｜<b>流感</b>常規用（除非有其他適應症）｜吸入性、創傷、胰臟炎、TRALI 等非敗血性 ARDS 常規用｜<b>HIV PJP</b> 例外：prednisone 40 mg bid → 40 mg qd → 20 mg qd，共 21 天</div>
 </div>
 
+<div class="oc-foot">💡 <b>白話</b>：類固醇不是 ARDS 本身的標準治療，要看「背後是什麼病」：COVID、嚴重肺炎、敗血性休克各有自己的證據和藥。太晚（超過兩週）才開始反而有害。</div>
+
 <div class="oc-q"><span class="oc-n">9</span><div><span class="oc-qt">鎮靜、自主呼吸、準備脫離</span><small>病人的努力是呼吸器看不到的那一半肺應力</small></div></div>
 <div class="oc-split three">
 <div class="oc-box r"><span class="oc-ans">努力過度</span><br/><b>P0.1 ≥ 3.5–4（輔助通氣 ≥ 4–5）cmH2O</b><br/><b>ΔPocc 比 −20 cmH2O 更負</b><br/>（用 opioid 時可能沒有呼吸急促）<br/>先矯正：低血氧、高碳酸、酸中毒、發燒、疼痛、焦慮、去復張、不同步<br/>再調呼吸器（流速、吸氣時間、FiO2、PEEP）→ 才加深鎮靜 → 最後 NMBA</div>
 <div class="oc-box g"><span class="oc-ans">努力不足</span><br/><b>P0.1、ΔPocc 低</b>，<b>PMI 負值</b>（Pplat &lt; peak）<br/>波形看到無效努力、睡眠時無呼吸<br/>→ <b>減少支持與鎮靜</b>、矯正鹼血症<br/>降 PS 後 RR 上升 ≠ 不耐受（那是病人真正的速率）</div>
 <div class="oc-box b"><span class="oc-ans">鎮靜原則</span><br/>目標是<b>呼吸驅動與努力</b>，不是 RASS<br/><b>Propofol 優於 BZD</b><br/>Opioid：抑制 RR 但增強吐氣肌 → 吸氣努力反而變大<br/><b>Reverse triggering</b> 沒有傷害性力學 → 可試轉輔助通氣</div>
 </div>
+
+<div class="oc-foot">💡 <b>白話</b>：病人自己吸氣的力量，呼吸器螢幕看不到，但一樣會傷肺。用 P0.1、ΔPocc 兩個按鈕量出來：太用力 → 先找原因再壓下來；太不用力 → 減少鎮靜和支持，準備脫離。</div>
 
 <div class="oc-q"><span class="oc-n">10</span><div><span class="oc-qt">特殊族群：同樣的數字，不同意義</span></div></div>
 <div class="oc-check">
@@ -121,8 +287,59 @@ tags:
 <div><b>恢復期</b><br/>停輔助治療、減鎮靜、<b>早期活動</b>；追蹤 <b>PICS</b>（5 年仍可能有功能障礙）</div>
 </div>
 
+<div class="oc-foot">💡 <b>白話</b>：同一個數字在不同病人代表不同意思：胖的人氣道壓高，多半是在對抗肚子和胸壁的重量；葉克膜時肺可以休息，但不能休息到塌掉。</div>
+
 <div class="oc-note">依 Calfee & McAuley NEJM 2026 為主，融合 2026 ICM／Crit Care 七篇回顧整理，自製</div>
 </div>
+
+## 🧪 實戰演練：一位 ARDS 病人從插管到俯臥
+
+> [!example] 情境
+> 65 歲男性，**170 cm、80 kg**，嚴重 CAP，HFNC 60 L/min、FiO2 0.8 下 SpO2 88%、RR 36、很喘 → 決定插管。
+
+**Step 1｜設定呼吸器**
+- PBW ＝ 50 ＋ 0.91 ×（170 − 152.4）≈ **66 kg** → Vt **6 × 66 ≈ 400 mL**
+- Mode **VC**、RR **20**、FiO2 **0.8**
+- PEEP：查對照表，FiO2 0.8 → **PEEP 14**
+- 💡 為什麼不用 80 kg 算？會變成 480 mL ≈ 7.3 mL/kg PBW，已經超過目標
+
+**Step 2｜1 小時後：按兩個暫停鍵、抽血氣**
+- Inspiratory hold：**Pplat 30**；expiratory hold：**total PEEP 14**（沒有 auto-PEEP）
+- **ΔP ＝ 30 − 14 ＝ 16**（≥ 15，偏高）
+- ABG：pH 7.31、PaCO2 50、**PaO2 64** → **P/F ＝ 64 ÷ 0.8 ＝ 80**（重度）
+- 💡 判讀：氧合很差（重度 ARDS）、CO2 稍高但 pH 可接受、ΔP 偏高
+
+**Step 3｜ΔP 高：照總綱 4 的順序**
+1. Airway closure？低流速看壓力曲線沒有明顯轉折 → 不像
+2. 過度膨脹？**輕壓胸部 → Pplat 反而降到 28** → **有過度膨脹** → 先把 **PEEP 降到 12**
+3. 重新量：Pplat 28、PEEP 12 → **ΔP 16**，仍高 → **Vt 降到 5 mL/kg（330 mL）**、**RR 加到 24**
+- 再量：Pplat 26 → **ΔP 14** ✅
+- 💡 划不划算：VI ＝ 4 × ΔP ＋ RR，從 4 × 16 ＋ 20 ＝ **84** → 4 × 14 ＋ 24 ＝ **80**，有變好
+- 💡 降 PEEP 後 SpO2 掉了一點，不代表錯了：過度膨脹時 PaO2 常常是「假性好看」
+
+**Step 4｜接下來 12–24 小時**
+- ABG：pH 7.27、PaCO2 56 → 可接受（**> 7.20–7.25**），不硬拉 CO2
+- 優化後 FiO2 0.7、PEEP 12，**P/F 仍 < 150** → **開始俯臥，每次 ≥ 16 小時**
+- 病人一直和機器打架、氧合越來越差 → **cisatracurium 約 48 小時**（要先深度鎮靜）
+- 翻身後 → **重新調一次 PEEP**
+- 💡 第一次趴了氧合沒什麼改善 → **不要放棄**，PROSEVA 的好處不靠第一次的氧合反應
+
+**Step 5｜血壓與液體**
+- 開始俯臥時 MAP 60、lactate 3.5 → 有低灌流
+- Vt 6 時 PPV 只有 6%（低 Vt 會讓 PPV 假性偏低）→ **Vt challenge**：暫時 6 → 8 mL/kg，PPV 升到 11%（**↑ 5% ≥ 3.5%**）→ 有 fluid responsiveness → 給 bolus
+- 心臟超音波：RV 不大、TAPSE 正常
+- 第 3 天休克解除 → **開始利尿，目標中性到負平衡**
+
+**Step 6｜類固醇**
+- 嚴重 CAP → **hydrocortisone 200 mg/d 持續輸注**（入 ICU 24 h 內開始）
+- 💡 這是依「嚴重肺炎」的證據給的，不是因為「ARDS」本身
+
+**Step 7｜好轉後**
+- 回仰臥 4 小時後 P/F ≥ 150、PEEP ≤ 10、FiO2 ≤ 0.6 → 停止俯臥
+- 停 NMBA、減鎮靜，看到 **reverse triggering** 且沒有傷害性力學 → 試轉 PS
+- 轉 PS 後量 **P0.1 2.5、ΔPocc −12** → 努力適中 ✅；如果 P0.1 ≥ 4–5 或 ΔPocc 比 −20 更負 → 先找原因（痛、發燒、酸中毒、去復張）
+
+（自編教學案例，數字為示意）
 
 ## 1. 定義與流行病學
 
