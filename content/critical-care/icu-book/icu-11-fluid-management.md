@@ -490,6 +490,7 @@ flowchart LR
 
 ## 相關筆記
 
+- [[critical-care/ards|ARDS]]（保守輸液、低 Vt 時的 PPV 與 Vt challenge）
 - [[critical-care/icu-book/index|The ICU Book 總覽]]
 - [[critical-care/icu-book/icu-10-iv-fluids|⑩ 靜脈輸液 Intravenous Fluids]]（選哪一種液體）
 - [[critical-care/ccu-orientation/ccu-4-shock-hf|CCU：休克、MCS、急性心衰]]

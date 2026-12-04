@@ -133,6 +133,7 @@ tags:
 
 ## 相關筆記
 
+- [[critical-care/ards|ARDS]]（COVID ARDS：dexamethasone、俯臥、清醒俯臥）
 - [[infectious-disease/covid-19-idsa/covid-1-outpatient-antivirals|① 門診抗病毒與預防]]
 - [[infectious-disease/covid-19-idsa/covid-3-infection-prevention|③ 醫護人員感染預防]]（插管等 AGP 的防護）
 - [[infectious-disease/pneumonia/pna-3-cap-treatment|肺炎 ③ CAP 治療]]（嚴重 CAP 的類固醇）

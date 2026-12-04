@@ -199,6 +199,7 @@ flowchart LR
 
 ## 相關筆記
 
+- [[critical-care/ards|ARDS]]（嚴重 CAP 合併 ARDS：hydrocortisone、肺保護通氣、俯臥）
 - [[infectious-disease/pneumonia/pna-2-cap-diagnosis|② CAP 病原、診斷與嚴重度]]
 - [[infectious-disease/pneumonia/pna-4-special-pathogens|④ 特殊病原與免疫不全]]（流感、PCP、CMV、melioidosis）
 - [[infectious-disease/pneumonia/pna-5-hap-vap|⑤ HAP／VAP]]

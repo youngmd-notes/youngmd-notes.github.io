@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **411 次考題**，分布在 **33 篇筆記、138 個考點**。
+目前共整理 **427 次考題**，分布在 **34 篇筆記、143 個考點**。
 
 ## 最常考的考點
 
@@ -17,6 +17,7 @@ title: 內專考點總覽
 | [[gastroenterology/abnormal-liver-tests/liver-exam#病毒性肝炎的血清學\|病毒性肝炎的血清學]] | [[gastroenterology/abnormal-liver-tests/liver-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 10 | 105、106、108、109、112、113、114 |
 | [[cardiology/acs-esc-2023/acs23-exam#ECG 判讀與罪犯血管\|ECG 判讀與罪犯血管]] | [[cardiology/acs-esc-2023/acs23-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 9 | 104、105、106、108、109、110、112、113、114 |
 | [[infectious-disease/pneumonia/pna-exam#病原與宿主或暴露的配對\|病原與宿主或暴露的配對]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 8 | 104、107、108、109、111、112、113、114 |
+| [[critical-care/ards#哪些治療降死亡\|哪些治療降死亡]] | [[critical-care/ards#🎯 內專考點\|急性呼吸窘迫症候群 Acute Respiratory Distress Syndrome (ARDS)]] | 8 | 105、108、109、111、112、113、114 |
 | [[cardiology/acs-esc-2023/acs23-exam#急診初步處置與用藥\|急診初步處置與用藥]] | [[cardiology/acs-esc-2023/acs23-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 7 | 105、107、108、110、111、114 |
 | [[cardiology/dyslipidemia-esc/lipid-esc-exam#嚴重高 TG：先控糖，LDL-C 已達標就加 fenofibrate\|嚴重高 TG：先控糖，LDL-C 已達標就加 fenofibrate]] | [[cardiology/dyslipidemia-esc/lipid-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 7 | 104、105、106、108、111、112、114 |
 | [[cardiology/heart-failure-esc-2026/hf26-exam#Decompensated HF 與心因性休克\|Decompensated HF 與心因性休克]] | [[cardiology/heart-failure-esc-2026/hf26-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 6 | 107、108、110、111、112、114 |
@@ -41,6 +42,7 @@ title: 內專考點總覽
 | [[cardiology/atrial-fibrillation/af-exam#中風風險評估：CHA₂DS₂-VASc\|中風風險評估：CHA₂DS₂-VASc]] | [[cardiology/atrial-fibrillation/af-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 4 | 104、105、114 |
 | [[cardiology/atrial-fibrillation/af-exam#抗凝中出血、中風或要做處置\|抗凝中出血、中風或要做處置]] | [[cardiology/atrial-fibrillation/af-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 4 | 104、108、112、114 |
 | [[gastroenterology/ulcerative-colitis-acg/uc-exam#嚴重度、急症與治療\|嚴重度、急症與治療]] | [[gastroenterology/ulcerative-colitis-acg/uc-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 4 | 109、113、114 |
+| [[critical-care/ards#呼吸器調整題\|呼吸器調整題]] | [[critical-care/ards#🎯 內專考點\|急性呼吸窘迫症候群 Acute Respiratory Distress Syndrome (ARDS)]] | 4 | 111、112、113、114 |
 | [[nephrology/nephrotic-syndrome#從臨床與病理判斷 MCD、FSGS\|從臨床與病理判斷 MCD、FSGS]] | [[nephrology/nephrotic-syndrome#🎯 內專考點\|腎病症候群 Nephrotic Syndrome]] | 4 | 105、107、111、113 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#VT 與 wide complex tachycardia\|VT 與 wide complex tachycardia]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 4 | 104、108、109、113 |
 | [[infectious-disease/pneumonia/pna-exam#CURB-65 與門診處置\|CURB-65 與門診處置]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 4 | 104、109、111、113 |
@@ -112,6 +114,7 @@ title: 內專考點總覽
 | [[gastroenterology/acute-pancreatitis#處置\|處置]] | [[gastroenterology/acute-pancreatitis#🎯 內專考點\|急性胰臟炎 Acute Pancreatitis]] | 2 | 106、109 |
 | [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-exam#解毒劑配對\|解毒劑配對]] | [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-exam#🎯 內專考點\|④內專考點 Board Exam Review]] | 2 | 107、109 |
 | [[gastroenterology/abnormal-liver-tests/liver-exam#Hyperbilirubinemia 與 Gilbert\|Hyperbilirubinemia 與 Gilbert]] | [[gastroenterology/abnormal-liver-tests/liver-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 107、108 |
+| [[critical-care/ards#定義\|定義]] | [[critical-care/ards#🎯 內專考點\|急性呼吸窘迫症候群 Acute Respiratory Distress Syndrome (ARDS)]] | 2 | 105、108 |
 | [[infectious-disease/influenza-idsa/flu-exam#禽流感與新型 A 型流感\|禽流感與新型 A 型流感]] | [[infectious-disease/influenza-idsa/flu-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 104、106 |
 | [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-exam#吃抗凝血劑的急性出血\|吃抗凝血劑的急性出血]] | [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-exam#🎯 內專考點\|④內專考點 Board Exam Review]] | 2 | 104 |
 | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#UGIB 的初步評估與處置\|UGIB 的初步評估與處置]] | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#🎯 內專考點\|③內專考點 Board Exam Review]] | 2 | 104 |
@@ -141,6 +144,8 @@ title: 內專考點總覽
 | [[nephrology/therapeutic-plasma-exchange#TTP：TPE 是救命治療\|TTP：TPE 是救命治療]] | [[nephrology/therapeutic-plasma-exchange#🎯 內專考點\|治療性血漿置換 Therapeutic Plasma Exchange]] | 1 | 107 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#Electrical storm\|Electrical storm]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 1 | 107 |
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Cholangitis：引流＋抗生素\|Cholangitis：引流＋抗生素]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 1 | 107 |
+| [[critical-care/ards#病因\|病因]] | [[critical-care/ards#🎯 內專考點\|急性呼吸窘迫症候群 Acute Respiratory Distress Syndrome (ARDS)]] | 1 | 107 |
+| [[critical-care/ards#肺保護通氣\|肺保護通氣]] | [[critical-care/ards#🎯 內專考點\|急性呼吸窘迫症候群 Acute Respiratory Distress Syndrome (ARDS)]] | 1 | 107 |
 | [[critical-care/icu-book/icu-11-fluid-management#輸液評估工具\|輸液評估工具]] | [[critical-care/icu-book/icu-11-fluid-management#🎯 內專考點\|ICU Book 11｜輸液管理 Fluid Management]] | 1 | 107 |
 | [[nephrology/high-anion-gap-metabolic-acidosis#Toxic alcohol 與 osmolal gap\|Toxic alcohol 與 osmolal gap]] | [[nephrology/high-anion-gap-metabolic-acidosis#🎯 內專考點\|高陰離子間隙代謝性酸中毒 High Anion Gap Metabolic Acidosis]] | 1 | 106 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#Syncope vs seizure 的病史鑑別\|Syncope vs seizure 的病史鑑別]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 1 | 106 |
@@ -990,6 +995,37 @@ title: 內專考點總覽
 - 111-147｜Juvenile myoclonic epilepsy：哪個敘述不正確？
 
 ## 重症醫學 Critical Care
+
+### 急性呼吸窘迫症候群 Acute Respiratory Distress Syndrome (ARDS)
+
+**[[critical-care/ards#定義|定義]]**（2 次）
+
+- 108-026｜Berlin definition 何者錯誤
+- 105-029｜ARDS 敘述何者錯誤：強烈建議低 Vt 和低 PEEP？
+
+**[[critical-care/ards#病因|病因]]**（1 次）
+
+- 107-037｜股骨骨折術後 ARDS，最可能原因
+
+**[[critical-care/ards#哪些治療降死亡|哪些治療降死亡]]**（8 次）
+
+- 105-040｜哪一種處置對 ARDS 存活沒有幫助
+- 112-025｜何種處置可降低 ARDS 死亡率
+- 111-025｜ARDS 敘述何者錯誤：輕到中度 ARDS 應俯臥降死亡？
+- 108-027｜ARDS 治療何者有誤：早期 ECMO 可改善嚴重 ARDS 存活？
+- 113-024、114-074｜ARDS 插管病人處置何者錯誤：短暫高壓 recruitment maneuver
+- 109-029｜COVID ARDS 插管後，哪些處置有幫助
+- 109-039｜ECLS 用於呼吸衰竭的效果何者錯誤
+
+**[[critical-care/ards#肺保護通氣|肺保護通氣]]**（1 次）
+
+- 107-027｜肺保護呼吸器策略何者正確
+
+**[[critical-care/ards#呼吸器調整題|呼吸器調整題]]**（4 次）
+
+- 111-033｜COVID ARDS，Vt 600 mL（60 kg），pH 7.34、PaCO2 51：該調哪個？
+- 112-033｜PC mode，FiO2 0.85、PEEP 6，PaO2 55：該調哪個？
+- 113-034、114-032｜VC mode，Vt 560 mL（80 kg），pH 7.47、PaCO2 31：該調哪個？
 
 ### ICU Book 10｜靜脈輸液 Intravenous Fluids
 
