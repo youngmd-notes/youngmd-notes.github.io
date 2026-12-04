@@ -87,6 +87,10 @@ cssclasses:
 <div class="af-num">⑥</div>
 <div class="af-body"><div class="af-title">用 Target Trial 的眼光逐項檢查（討論用）</div><div class="af-desc">16 個方法學檢查點：TTE 要求 → C27 怎麼做 → 做到的 → 漏洞 → 問老師；附<b>討論問題清單</b></div><div class="af-cover">對照 TARGET 與 Hernán 2016／2022／2025</div></div>
 </a>
+<a class="af-card internal" href="/trinetx/c27-finerenone-af/c27-7-qa-rehearsal">
+<div class="af-num">⑦</div>
+<div class="af-body"><div class="af-title">競賽問答預演（3 分鐘 Q&amp;A）</div><div class="af-desc">20 題評審可能的提問，依可能性分三級；每題有 <b>30 秒口語回答</b>、可能的追問，以及<b>教學資料包頁碼</b>與簡報頁碼對照</div><div class="af-cover">對照資料包頁碼｜簡報 14 頁版</div></div>
+</a>
 </div>
 
 ## 建議的準備順序
@@ -97,6 +101,7 @@ cssclasses:
 3. 讀 ②，試著寫 Methods；先填 Table S2（target trial 規格），它就是 Methods 的骨架
 4. 讀 ③ 開頭的 **7 個概念**，再照順序看圖表、寫 Results
 5. 用 ⑤ 的故事線安排 Discussion，練習回答評審問題
+6. 上台前用 ⑦ 預演問答：先遮住答案自己講 30 秒，再對照資料包頁碼複習
 
 ## 參考資料
 

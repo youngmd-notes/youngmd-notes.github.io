@@ -78,6 +78,8 @@ tags:
 
 > [!info] 以下問答是依資料包內容自己整理的練習題，答案都可以在 ①–④ 找到依據
 
+> [!tip] 競賽用的口語回答與資料包頁碼對照，見 [[trinetx/c27-finerenone-af/c27-7-qa-rehearsal|⑦ 競賽問答預演]]
+
 > [!question]- 為什麼不用「沒有用 MRA 的人」當對照組？
 > - 和沒用藥的人比，差異多半來自病人本身（**confounding by indication**）
 > - 兩組都是醫師決定「要加 MRA」的病人，病情比較接近 → **active comparator**
@@ -175,6 +177,7 @@ tags:
 - [[trinetx/c27-finerenone-af/c27-3-results|③ 讀懂主文圖表]]
 - [[trinetx/c27-finerenone-af/c27-4-supplement|④ 補充資料]]
 - [[trinetx/c27-finerenone-af/c27-6-tte-check|⑥ 用 Target Trial 的眼光逐項檢查]]
+- [[trinetx/c27-finerenone-af/c27-7-qa-rehearsal|⑦ 競賽問答預演（3 分鐘 Q&A）]]
 
 ## 參考資料
 
