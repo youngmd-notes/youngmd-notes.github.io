@@ -33,7 +33,189 @@ tags:
 >   - **ESPEN 2023** practical and partially revised guideline
 >   - **SSC 2026**（sepsis 的 EN、insulin 門檻、vitamin C）
 >   - 新試驗：**EFFORT Protein 2023、NUTRIREA-3 2023、PRECISe 2024、TARGET Protein 2025**
-> - **值班先看總綱**；下方依原書順序整理，原書圖表改用自己的版面，原圖在私人參考資料庫，只有你看得到
+> - 也參考 **ASPEN 2020 refeeding 共識**與 **Stoppe 2025（*Intensive Care Med*）專家建議**，用來把各指引整合成可操作的每日路線
+> - **怎麼讀**：
+>   1. **🔰 重症小白先讀**：觀念、時間軸、實戰演練、查房五問、出狀況處理、特殊病人、常見問題（**照著做就好**）
+>   2. **🗺️ 總綱**：值班時一張圖做決定
+>   3. **📚 原書深入**：依原書順序整理的證據與細節；原書圖表改用自己的版面，原圖在私人參考資料庫，只有你看得到
+
+## 🔰 重症小白先讀：一頁搞懂 ICU 營養
+
+> [!info] 這段在做什麼
+> 營養的文獻很雜，因為試驗結果常常互相打架。這段把原書、ASPEN 2022、ESPEN 2023、SSC 2026 和 2023–2025 的大型試驗**整合成一條能照著做的路線**：先建立觀念 → 看時間軸 → 跟著一位病人走一遍 → 每天查房怎麼問 → 出狀況怎麼處理。細節與證據在下方「📚 原書深入」。
+
+### 先建立一個觀念：重症早期，身體在「自己燒庫存」
+
+- 重症頭幾天，壓力荷爾蒙讓身體**自己分解肌肉、自己製造 glucose**，而且這個過程**外給營養關不掉**
+- 這時候硬把熱量和蛋白灌滿 → 身體用不掉 → hyperglycemia、urea 上升、refeeding、GI 併發症，還會抑制細胞自我修復（autophagy）
+- 所以近十年的大型試驗（PermiT、EDEN、TARGET、EPaNIC、NUTRIREA-3、EFFORT Protein、PRECISe）結論幾乎一致：**==第一週少給一點、慢慢加，不會比較差，常常比較好==**
+- 一週後病人進入恢復期，**這時候才真正需要把熱量和蛋白補上去**，幫助肌肉長回來
+
+> [!tip] 一句話版本
+> **「早期：餵腸子，不餵目標；晚期：才餵目標」**
+> 前幾天 EN 的目的是保護腸黏膜、維持免疫（trophic），不是補足熱量
+
+### 每次想 ICU 營養，只問四個問題
+
+<div class="ov">
+<div class="ov-head">🧭 ICU 營養四問：能不能 → 給多少 → 從哪裡 → 有沒有出事</div>
+<div class="ov-grid">
+<div class="ov-card"><div class="ov-t">① 能不能餵？</div><ul><li><b>Shock 還在惡化</b>（升壓劑一直加、lactate 上升）→ 先不餵</li><li>Active upper GI bleeding、bowel ischemia／obstruction、abdominal compartment syndrome → 先不餵</li><li>其他大多數 → <b>24–48 h 內開始 EN</b></li><li>沒有 bowel sound <b>不是</b>不餵的理由</li></ul></div>
+<div class="ov-card"><div class="ov-t">② 給多少？</div><ul><li>看<b>住 ICU 第幾天</b>，不是看「目標算多少」</li><li>Day 1–4：很少（trophic）</li><li>Day 5–7：一半左右</li><li>Day 8 後：接近全量</li><li><b>病情又變差 → 退回 Day 1–2 的量</b></li></ul></div>
+<div class="ov-card"><div class="ov-t">③ 從哪裡給？</div><ul><li><b>EN 優先</b>，一般用<b>胃</b>（NG／OG）</li><li>胃一直滯留、aspiration 高風險 → <b>postpyloric</b></li><li>EN 完全不能用 → PN（3–7 天內）</li><li>EN 有但不夠 → <b>第 7 天前不要急著加 PN</b></li></ul></div>
+<div class="ov-card"><div class="ov-t">④ 有沒有出事？</div><ul><li><b>Phosphate</b>（refeeding）、K、Mg</li><li><b>Glucose</b>（≥ 180 mg/dL 給 insulin）</li><li>腹脹、vomiting、diarrhea</li><li>Triglyceride、肝指數（overfeeding）</li><li>升壓劑又加 → 想到 bowel ischemia</li></ul></div>
+</div>
+</div>
+
+### 📅 時間軸：從入 ICU 到恢復期，每天大概餵多少
+
+這是**整合後的實作路線**（穩定、逐漸好轉的一般內科 ICU 病人；體重用實際體重，肥胖見下方 👥）：
+
+| 住 ICU | 熱量 | 蛋白質 | 怎麼做 |
+| --- | --- | --- | --- |
+| **Day 0** | 先不急 | — | 評估能不能餵、**refeeding 風險**、抽 **P／K／Mg** 基準值、放 NG 並**照 X-ray 確認** |
+| **Day 1–2** | **==很少：≤ 5–10 kcal/kg/day==**（trophic，常見 10–20 mL/h） | 低（≤ 0.6 g/kg/day） | Shock 穩住就開始；**propofol、D5W 的熱量要算進去** |
+| **Day 3–4** | 仍保守，穩定者開始往上加 | 約 0.8 g/kg/day | 每天加速度；refeeding 高風險者 P／K／Mg 每天 2 次 |
+| **Day 5–7** | **15–20 kcal/kg/day** | 0.8–1.2 g/kg/day | 還在 ASPEN 2022「前 7–10 天 12–25 kcal/kg」範圍內 |
+| **Day 8 後** | **20–25 kcal/kg/day**，恢復期再往上 | **==1.2–1.3 g/kg/day==** 以上 | EN 一直 < 60% 目標 → 這時候才考慮 supplemental PN |
+| ⚠️ **任何一天又惡化** | **退回 ≤ 5–10 kcal/kg** | **退回 0.2–0.6 g/kg** | 升壓劑變多、器官衰竭加重 |
+
+> [!info] 這張表怎麼來的
+> - **熱量**：ASPEN 2022 前 7–10 天 12–25 kcal/kg/day；ESPEN 2023 早期 ≤ 70% EE、day 3 後才加；原書 trophic ＝ < 500 kcal/day
+> - **分天數的量與「惡化就退回」**：Stoppe、Ridley、Lee 在 *Intensive Care Med* 2025 的專家建議（day 1–4 最多 5–10 kcal/kg 與 0.2–0.6 g/kg 蛋白；day 5–7 15–20 kcal/kg 與 0.8–1.0 g/kg；day 7 後 20–25 kcal/kg 與 1.0–1.2 g/kg），屬**專家意見**，不是指引
+> - **蛋白慢慢加**：原書 PROTINVENT（day 1–2 < 0.8 → day 3–5 0.8–1.2 → 之後 > 1.2）；ESPEN 2023 1.3 g/kg/day 逐步給到；EFFORT、PRECISe、TARGET Protein 顯示更高沒好處
+> - 有 indirect calorimetry 時，ESPEN：day 3 後給量到 EE 的 80–100%
+
+### 🧮 實戰演練：一位 septic shock 病人從插管到拔管
+
+> [!example] 情境
+> 70 歲男性、170 cm、**70 kg**（BMI 24，用實際體重），pneumonia 引起 septic shock，插管。用 **propofol（1%）15 mL/h** 鎮靜。營養師建議配方：**1 kcal/mL 標準配方**，蛋白質依罐子標示（假設 **60 g/L**）。
+
+**Day 0（入 ICU）：NE 0.3 µg/kg/min 還在往上加、lactate 5**
+
+- ① 能不能餵？→ **Shock 還沒穩，先不餵**
+- 該做的事：抽 **P／K／Mg、glucose** 當基準；放 NG 並**照 X-ray**；問病史有沒有**長期吃不下、酒精、體重下降**（refeeding 風險）
+- 若有 refeeding 風險 → 給 glucose 或營養**之前**先補 **thiamine**
+
+**Day 1：NE 降到 0.1 且穩定，lactate 下降**
+
+- 可以開始 → **trophic EN 15 mL/h**
+- 算一下今天的熱量：
+  - EN：15 mL/h × 24 h × 1 kcal/mL ＝ **360 kcal**
+  - ==Propofol：15 mL/h × 24 h × 1.1 kcal/mL ≈ 400 kcal==
+  - 合計約 **760 kcal ≈ 11 kcal/kg** → 已經到 day 1–2 的上限，**EN 不要再加**
+- 💡 **Propofol 是 10% 脂肪乳劑**，高劑量時一天可以多出好幾百 kcal，常常是 overfeeding 的元兇
+
+**Day 3：護理師說「反抽 250 mL，要不要停？」**
+
+- ASPEN：**不常規量 GRV**；**< 500 mL 且沒有腹脹、vomiting → 不要停**
+- 檢查肚子、看有沒有排便；可以照常往上加
+
+**Day 4：Phosphate 從 3.4 掉到 1.8 mg/dL**
+
+- 開始餵後 72 h 內 P 大幅下降 → **refeeding hypophosphatemia**
+- 處置：
+  1. **熱量減半**（或退回 trophic），48 h 後再慢慢加（ESPEN 2023；ASPEN 2020 共識：減 50%、之後每 1–2 天加約 1/3 目標）
+  2. 補 **phosphate**，同時補 **K、Mg**
+  3. 補 **thiamine**
+  4. P／K／Mg **每天 2–3 次**追蹤
+
+**Day 6：Propofol 停了、病況穩定**
+
+- 目標 **15–20 kcal/kg** ＝ 1,050–1,400 kcal → EN **50 mL/h**（1,200 kcal ≈ 17 kcal/kg）
+- 蛋白：1.2 L × 60 g/L ＝ **72 g ≈ 1.0 g/kg** ✅ 符合 day 5–7 的量
+
+**Day 9：拔管了，但吞嚥篩檢不過**
+
+- 恢復期：目標 **20–25 kcal/kg** ＝ 1,400–1,750 kcal、蛋白 **≥ 1.3 g/kg ≈ 90 g**
+- EN 調到 **70 mL/h** → 1,680 kcal、蛋白 1.68 L × 60 g/L ≈ **100 g**
+- 若配方蛋白比較低（一般配方常在 40 g/L 上下）→ 熱量夠了蛋白卻不夠 → 換**高蛋白配方**或加**蛋白質補充品**，不要靠加熱量
+- 拔管後 dysphagia 常見且和死亡相關 → **吞嚥恢復前繼續管灌**
+
+> [!tip] 這個病人教了我們什麼
+> 1. **Shock 沒穩不餵，穩了才 trophic**
+> 2. **Propofol 要算熱量**
+> 3. **GRV 250 不用停**
+> 4. **餵了以後 P 掉 → refeeding → 減量＋補電解質＋thiamine**
+> 5. **蛋白是一路慢慢加上去**，恢復期才給足
+
+### 🩺 每天查房：營養五問
+
+| # | 問題 | 看什麼 | 怎麼決定 |
+| --- | --- | --- | --- |
+| 1 | **今天能餵嗎？** | 升壓劑趨勢、lactate、腹部（脹、痛）、vomiting、排便 | 惡化 → 減量或暫停；穩定 → 繼續往上 |
+| 2 | **昨天實際拿到多少？** | I/O 的 EN 量（常因檢查、手術、拔管 NPO 被中斷）、propofol、D5W | 算 **kcal/kg 與 g/kg 蛋白**，不是看醫囑寫多少 |
+| 3 | **今天的目標是多少？** | 住 ICU 第幾天、病情趨勢 | 照上面的時間軸 |
+| 4 | **抽血有沒有出事？** | **P、K、Mg**、glucose、BUN、TG、肝指數 | P 掉 → refeeding；BUN 一直升 → 蛋白太多或腎功能變差；TG 高 → 減脂肪（含 propofol） |
+| 5 | **可以改口吃了嗎？** | 意識、吞嚥評估 | 拔管後先做吞嚥篩檢；能吃再慢慢減管灌 |
+
+### 🚑 出狀況怎麼辦
+
+| 狀況 | 先想到 | 怎麼處理 |
+| --- | --- | --- |
+| **GRV > 500 mL/6 h**、vomiting、腹脹 | Gastroparesis、opioid／sedative、電解質異常、腹壓上升 | 暫停、檢查肚子（必要時 KUB、量膀胱壓）、矯正 K／Mg；**IV erythromycin 100–250 mg TID**（第一線）或 **metoclopramide 10 mg 每天 2–3 次**，**約 3 天就停**（72 h 後效果下降）；持續 → **postpyloric** |
+| **GRV < 500 mL、沒症狀** | 正常範圍 | **==不要停 EN==** |
+| **Diarrhea** | ***C. difficile***、antibiotics、含 sorbitol 的口服液、laxatives、Mg 製劑 | **不要直接停 EN**；先找原因（驗 *C. difficile*、停 laxative）→ 換**含纖維配方** → 再不行換 **peptide 配方** → 排除感染後可用 loperamide |
+| **餵了 72 h 內 P 大掉** | **Refeeding syndrome** | 熱量減半或退回 trophic、補 P／K／Mg、**thiamine**、48 h 後再慢慢加 |
+| **Glucose 一直 > 180 mg/dL** | Overfeeding、D5W、類固醇、感染 | 開始 insulin（SSC 2026：≥ 180 mg/dL）；檢查熱量來源；給了 insulin 仍降不下來 → **減熱量** |
+| **TG 很高、肝指數上升** | **Overfeeding**、**propofol**、PN 的 lipid | 減熱量或脂肪；考慮換鎮靜藥；PN lipid 不超過 1.5 g/kg/day；專家建議 TG > 4.5 mmol/L（約 400 mg/dL）時減熱量（Stoppe 2025） |
+| **BUN 一直升、Cr 穩定** | 蛋白給太多（或 GI bleeding、脫水） | 減蛋白；AKI 沒有要透析時不要給高蛋白 |
+| **升壓劑又往上加、腹脹、lactate 升** | ==Bowel ischemia（non-occlusive）== | **停 EN**、評估腹部（CT、外科會診）；退回 trophic 或 NPO |
+| **常常因為檢查、手術 NPO** | 實際給量遠低於醫囑 | 減少不必要的禁食；考慮 volume-based 補量（依單位 protocol） |
+
+### 👥 特殊病人速查
+
+| 病人 | 重點 |
+| --- | --- |
+| **Septic shock** | 穩住才 trophic；SSC 2026 建議 **72 h 內早期 EN**；**不用 arginine** 配方、**不用 IV vitamin C** |
+| **高劑量升壓劑** | 不要 jejunal feeding；NUTRIREA-3：第一週低熱量低蛋白恢復較快 |
+| **AKI 未透析** | **==不要給高蛋白==**（EFFORT 次分析可能有害）；不需要特別限制到很低；電解質異常才用低 K／P 配方 |
+| **HD、CRRT** | 蛋白**可以增加**（ASPEN 2016 最多 2.5 g/kg/day）；CRRT 會流失胺基酸 |
+| **Cirrhosis、acute liver failure** | **不要限制蛋白**（1.2–2.0 g/kg/day 乾體重）；BCAA 沒證明減少 encephalopathy |
+| **肥胖（BMI > 30）** | 熱量：ASPEN 2016 BMI 30–50 用 **11–14 kcal/kg 實際體重**；蛋白：ESPEN 2023 用 **1.3 g/kg adjusted BW**（adjusted BW ＝ IBW ＋ 超出部分的 20–25%；ESPEN 的 IBW ＝ 0.9 × 身高 cm − 100（男）或 − 106（女）） |
+| **Refeeding 高風險**（長期沒吃、體重大減、酒精、anorexia、cancer 長期 vomiting） | 開始前補 **thiamine 100 mg**（嚴重飢餓、酒精等高風險者每天 100 mg、持續 5–7 天以上）；起始熱量 **10–20 kcal/kg**、每 1–2 天加約 1/3；前 72 h P／K／Mg 密集追蹤（ASPEN 2020） |
+| **Severe acute pancreatitis** | **EN（NG 或 NJ）優於 TPN** |
+| **Upper GI bleeding** | 止血、沒有再出血就可開始；**varices 出血後 3 天內盡量不放 feeding tube** |
+| **Prone、NMB、ECMO** | **都可以早期 EN**；prone 時床頭約 30°、可考慮預防性 prokinetic |
+| **NIV** | 常被忘記餵；可短暫換 HFNC 讓病人吃，或用 helmet NIV 放 NG |
+| **TBI、stroke** | 早期 EN |
+| **拔管後** | 先做**吞嚥篩檢**；dysphagia 期間繼續管灌 |
+
+### 💬 護理師或家屬常問
+
+> [!question]- 「病人 albumin 只有 2.0，是不是營養不良？要補 albumin 嗎？」
+> - 重症時 albumin 低主要反映**發炎與疾病嚴重度**，不是營養狀態
+> - 補 albumin **不是營養治療**；營養狀態用病史（體重減輕、進食量）、BMI、肌肉量評估
+
+> [!question]- 「反抽 300 mL，要不要停餵？」
+> - **< 500 mL 且沒有腹脹、vomiting → 不用停**（ASPEN 2016）
+> - 很多 ICU 已經不常規反抽
+
+> [!question]- 「要去做 CT，要不要停餵？」
+> - 依檢查需求與單位規範；不需要的禁食盡量避免，因為 ICU 病人實際拿到的量常因中斷而遠低於醫囑
+
+> [!question]- 「病人沒有腸音，可以餵嗎？」
+> - **可以**；沒有 bowel sound 或有 diarrhea **都不是延後 EN 的理由**（ESICM 2017）
+> - 要停的是 vomiting 嚴重、腹脹加劇、GRV > 500 mL/6 h、懷疑 bowel ischemia
+
+> [!question]- 「病人瘦很多，可以快點餵滿嗎？」
+> - 越瘦、越久沒吃，**refeeding 風險越高** → 反而要**慢**：先補 thiamine、從 10–20 kcal/kg 開始、密切追 P／K／Mg
+
+> [!question]- 「要不要開 TPN 比較保險？」
+> - EN 可以用就用 EN；EN 不夠時，**第 7 天前不要急著加 PN**（EPaNIC、ASPEN 2022）
+> - EN 完全不能用（例如 bowel obstruction、ischemia）→ 3–7 天內開始 PN；嚴重 malnutrition 可更早、漸進
+
+### 📝 開 EN 醫囑的範例（依單位 protocol 調整）
+
+> [!example] 範例：70 kg、shock 已穩定的插管病人
+> - **Route**：NG feeding（X-ray 確認位置）
+> - **Formula**：1 kcal/mL 標準配方（依營養師建議）
+> - **Rate**：continuous **15 mL/h**；腹部無異常時每天往上加，day 5–7 目標約 **50 mL/h**、day 8 後約 **60–70 mL/h**
+> - **Aspiration 預防**：**床頭抬高 30–45°**
+> - **GRV**：不常規反抽；若量 > 500 mL/6 h 或 vomiting、腹脹 → 暫停並通知醫師
+> - **Lab**：P、K、Mg、glucose；refeeding 高風險者前 48–72 h **每天 2 次**
+> - **Refeeding 高風險**：開始前 thiamine 100 mg
+> - **每天重算**：EN 實際量＋propofol＋D5W → kcal/kg、蛋白 g/kg
 
 ## 🗺️ 總綱：ICU 病人怎麼餵
 
@@ -72,6 +254,11 @@ tags:
 
 <div class="oc-note">依 Hall's Principles of Critical Care 5th ed, Chapter 19 整理，自製；🆕＝ASPEN 2022、ESPEN 2023、SSC 2026 與 2023–2025 新試驗已更新原書建議</div>
 </div>
+
+## 📚 原書深入
+
+> [!info] 以下依原書 Chapter 19 的順序整理
+> 上面的小白版是「怎麼做」；以下是「為什麼」：名詞、病生理、評估工具、每個建議背後的試驗。新版指引已用 🆕 標在對應段落。
 
 ## 1. 名詞定義
 
@@ -194,7 +381,7 @@ flowchart TB
 
 > [!warning] Albumin 不是營養指標
 > - Albumin、prealbumin（transthyretin）、transferrin、RBP 在 **infection／inflammation 時肝臟合成下降**，也受水分、肝病、蛋白流失影響
-> - ==重症病人的 albumin 低，反映的多半是疾病嚴重度，不是營養狀態==
+> - **重症病人的 albumin 低，反映的多半是疾病嚴重度，不是營養狀態**
 > - 體重也不可靠：輸液造成 fluid shift
 
 | 工具 | 內容 | 重點 |
@@ -323,9 +510,9 @@ flowchart TB
 
 | 成分 | 建議 |
 | --- | --- |
-| **Glucose** | 最少 2 g/kg/day，24 h 輸注；**==不超過 5 mg/kg/min==** |
+| **Glucose** | 最少 2 g/kg/day，24 h 輸注；**不超過 5 mg/kg/min** |
 | **Amino acid** | 均衡配方，常用 1.2–2.0 g/kg/day（依指引而異） |
-| **Lipid** | LCT 或 MCT emulsion，0.7–1.0 g/kg/day，12–24 h；**==上限 1.5 g/kg/day==**；可加 fish oil（EPA／DHA）0.1–0.2 g/kg/day |
+| **Lipid** | LCT 或 MCT emulsion，0.7–1.0 g/kg/day，12–24 h；**上限 1.5 g/kg/day**；可加 fish oil（EPA／DHA）0.1–0.2 g/kg/day |
 | **電解質（每 L）** | Na 100–150、K 50–100、Mg 8–24、Ca 10–20、P 15–30 mEq；依血中濃度調整 |
 | **維生素** | 商用綜合維他命；**vitamin K 要每週另外加一次**；部分病人要額外補（如透析者的 thiamine） |
 | **微量元素** | Copper、zinc、selenium、chromium |
@@ -342,7 +529,7 @@ flowchart TB
 | 試驗 | 設計 | 結果 |
 | --- | --- | --- |
 | **CALORIES** | 早期 EN vs 早期 PN（36 h 內） | 30 天死亡、感染**沒差** |
-| **NUTRIREA-2** | **Shock** 插管病人，24 h 內 EN vs PN，day 1 就給滿 | 28 天死亡沒差；==EN 組 bowel ischemia 與 colonic pseudo-obstruction 約 4 倍== |
+| **NUTRIREA-2** | **Shock** 插管病人，24 h 內 EN vs PN，day 1 就給滿 | 28 天死亡沒差；**EN 組 bowel ischemia 與 colonic pseudo-obstruction 約 4 倍** |
 | Swiss SPN | EN 不足者加 PN | 院內感染較少 |
 | **EPaNIC** | Supplemental PN 早（48 h 內）vs 晚（day 8 後），4,640 人 | **晚給 PN 較好**：較早活著離開 ICU、感染、cholestasis 較少、呼吸器與 RRT 較短 |
 | PEPaNIC | 兒童，同上 | 晚給 PN 感染較少、ICU 較短 |
@@ -441,7 +628,7 @@ flowchart TB
 >
 > | 試驗 | 比較 | 結果 |
 > | --- | --- | --- |
-> | **EFFORT Protein**（*Lancet* 2023） | 高營養風險呼吸器病人：**≥ 2.2 vs ≤ 1.2 g/kg/day** | 活著出院時間**沒改善**；==AKI 與器官衰竭分數高者，高蛋白可能有害== |
+> | **EFFORT Protein**（*Lancet* 2023） | 高營養風險呼吸器病人：**≥ 2.2 vs ≤ 1.2 g/kg/day** | 活著出院時間**沒改善**；**AKI 與器官衰竭分數高者，高蛋白可能有害** |
 > | **PRECISe**（*Lancet* 2024） | 呼吸器病人 EN：**2.0 vs 1.3 g/kg/day**（等熱量、雙盲） | 高蛋白組 180 天內**生活品質較差**，功能沒改善 |
 > | **TARGET Protein**（*JAMA* 2025） | 3,397 人，高蛋白配方（100 g/L）vs 一般（63 g/L） | **沒有好處** |
 >
@@ -527,7 +714,7 @@ flowchart TB
 
 | 營養素 | 證據 | 結論 |
 | --- | --- | --- |
-| **Arginine** | Severe sepsis／septic shock 用含 arginine 等的配方**死亡率較高** | **==Sepsis 不要用==** |
+| **Arginine** | Severe sepsis／septic shock 用含 arginine 等的配方**死亡率較高** | **Sepsis 不要用** |
 | **Glutamine** | **REDOXS**：多重器官衰竭給高劑量（0.6 g/kg/day，EN＋PN）**死亡增加**；一般 ICU 無益；**burn**、trauma 有益 | 只給 **burn（> 20% TBSA）、trauma** |
 | **Omega-3（EN）** | **OMEGA trial**（ALI）：沒好處、可能有害；meta-analysis 改善 ARDS 氧合與呼吸器天數，但死亡沒差；**bolus 給或配低蛋白時有害** | 不常規高劑量 |
 | **Fish oil（IV lipid）** | 49 個 RCT：感染少 40%、ICU 與住院天數較短，死亡沒差（低品質） | 可加在 PN（0.1–0.2 g/kg/day） |
@@ -602,7 +789,7 @@ flowchart TB
 - **血糖**：前 48 h 及穩定前每 **4–6 h** 測；目標 **145–180 mg/dL（8–10 mmol/L）**
   - 🆕 **SSC 2026**：sepsis／septic shock **glucose ≥ 180 mg/dL 才開始 insulin**（強建議、證據中等）；ESPEN 2023：**> 10 mmol/L（180 mg/dL）** 開始 insulin、前兩天至少每 4 h 測
 - **電解質**：Na、K、Mg、P；最佳頻率不明，**早期多數至少每天**；依 refeeding 風險、insulin、RRT 調整
-- **==肝指數異常、hypertriglyceridemia → 想到 overfeeding==**，重新評估熱量來源（含 propofol）
+- **肝指數異常、hypertriglyceridemia → 想到 overfeeding**，重新評估熱量來源（含 propofol）
 - 身體組成（BIA、超音波、CT）：有潛力但未證實
 - **拔管後 dysphagia**：拔管 3 h 內篩檢約 12% 異常，60% 持續到出院，是 28 及 90 天死亡的獨立預測因子 → **需要時繼續人工餵食直到吞嚥恢復**
 
@@ -783,6 +970,8 @@ flowchart TB
 - Bels JLM, Thiessen S, van Gassel RJJ, et al. Effect of high versus standard protein provision on functional recovery in people with critical illness (PRECISe). *Lancet*. 2024;404:659–669.
 - Summers MJ, Chapple LS, et al. Augmented enteral protein during critical illness: the TARGET Protein randomized clinical trial. *JAMA*. 2025;334:319–328.
 - Reignier J, Plantefeve G, Mira JP, et al. Low versus standard calorie and protein feeding in ventilated adults with shock (NUTRIREA-3). *Lancet Respir Med*. 2023;11:602–612.
+- Stoppe C, Ridley EJ, Lee ZY. Rethinking energy and protein provision for critically ill patients. *Intensive Care Med*. 2025;51:167–170.（專家建議，用於時間軸與「惡化就退回」）
+- da Silva JSV, Seres DS, Sabino K, et al. ASPEN consensus recommendations for refeeding syndrome. *Nutr Clin Pract*. 2020;35:178–195.
 - Singer P, Blaser AR, Berger MM, et al. ESPEN guideline on clinical nutrition in the intensive care unit. *Clin Nutr*. 2019;38:48–79.（原書引用版）
 - McClave SA, Taylor BE, Martindale RG, et al. Guidelines for the provision and assessment of nutrition support therapy in the adult critically ill patient: SCCM and ASPEN. *JPEN*. 2016;40:159–211.（原書引用版）
 - 內專考題：[內專刷題網站](http://imboard.dirty-wolf.com/)（106-059、109-061、110-060、108-024、114-145）
