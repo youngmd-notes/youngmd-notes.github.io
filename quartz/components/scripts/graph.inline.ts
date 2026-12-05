@@ -581,11 +581,37 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     cleanupLocalGraphs()
     const localGraphContainers = document.getElementsByClassName("graph-container")
     for (const container of localGraphContainers) {
+      // 收合中的圖譜不畫（寬度是 0，也省效能）
+      if ((container as HTMLElement).closest(".graph.collapsed")) continue
       localGraphCleanups.push(await renderGraph(container as HTMLElement, slug))
     }
   }
 
   await renderLocalGraph()
+
+  // 「關係圖譜」標題可點開／收合；展開狀態記在 localStorage
+  const toggles = [...document.getElementsByClassName("graph-toggle")] as HTMLElement[]
+  let graphOpen = false
+  try {
+    graphOpen = localStorage.getItem("graph-open") === "1"
+  } catch {}
+  for (const btn of toggles) {
+    const box = btn.closest(".graph") as HTMLElement | null
+    if (!box) continue
+    box.classList.toggle("collapsed", !graphOpen)
+    btn.setAttribute("aria-expanded", String(graphOpen))
+    const onToggle = async () => {
+      const collapsed = box.classList.toggle("collapsed")
+      btn.setAttribute("aria-expanded", String(!collapsed))
+      try {
+        localStorage.setItem("graph-open", collapsed ? "0" : "1")
+      } catch {}
+      await renderLocalGraph()
+    }
+    btn.addEventListener("click", onToggle)
+    window.addCleanup(() => btn.removeEventListener("click", onToggle))
+  }
+  if (graphOpen) await renderLocalGraph()
   const handleThemeChange = () => {
     void renderLocalGraph()
   }

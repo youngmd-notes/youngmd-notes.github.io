@@ -936,7 +936,6 @@ a.af-card {
 // ===== 左側欄（筆記分類）改版 2026-12 =====
 @media all and not (max-width: 800px) {
   .left.sidebar {
-    padding-top: 2.5rem;
     gap: 1rem;
   }
 }
@@ -1032,7 +1031,7 @@ a.af-card {
   & div > a {
     display: flex;
     align-items: baseline;
-    gap: 0.4rem;
+    gap: 0.05rem;
     width: 100%;
     min-width: 0;
     line-height: 1.4rem;
@@ -1066,6 +1065,7 @@ $cat-icons: (
   .explorer-content > ul.explorer-ul > li > .folder-container[data-folderpath="#{$slug}/index"] .folder-title::before {
     content: "#{$icon}";
     flex-shrink: 0;
+    margin-right: 0.35rem;
     font-size: 0.9rem;
   }
 }
@@ -1081,4 +1081,36 @@ $cat-icons: (
   display: block;
   white-space: normal;
   overflow-wrap: anywhere;
+}
+
+// ===== 右側欄：目錄在上、關係圖譜收在最下面（點開才顯示） =====
+@media all and (min-width: 1200px) {
+  .right.sidebar {
+    & > .toc { flex: 1 1 auto; min-height: 0; }
+    & > .graph { margin-top: auto; flex: 0 0 auto; }
+  }
+}
+.graph {
+  & > .graph-toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    width: 100%;
+    padding: 0.35rem 0;
+    background: none;
+    border: none;
+    border-top: 1px solid var(--lightgray);
+    cursor: pointer;
+    color: var(--dark);
+    font-family: var(--headerFont);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: left;
+    & svg { transition: transform 0.2s ease; color: var(--gray); }
+    &:hover { color: var(--secondary); }
+  }
+  &.collapsed {
+    & > .graph-toggle svg { transform: rotate(-90deg); }
+    & > .graph-outer { display: none; }
+  }
 }
