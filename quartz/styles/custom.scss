@@ -940,7 +940,8 @@ a.af-card {
   }
 }
 
-.explorer-content {
+.explorer-content,
+.explorer-content > ul.explorer-ul {
   // 細捲軸、不要上下箭頭
   scrollbar-width: thin;
   scrollbar-color: var(--lightgray) transparent;
@@ -949,14 +950,17 @@ a.af-card {
   &::-webkit-scrollbar-thumb { background: var(--lightgray); border-radius: 6px; }
   &::-webkit-scrollbar-track { background: transparent; }
   padding-right: 4px;
-  // 底部淡出，提示還可以往下捲
-  mask-image: linear-gradient(to bottom, #000 calc(100% - 1.5rem), transparent);
 
   & > ul.explorer-ul {
     display: flex;
     flex-direction: column;
     gap: 1px;
-    padding-bottom: 1.5rem;
+    padding-bottom: 0;
+    // 捲到底時不淡出；還沒到底才用 Quartz 的 gradient-active 淡出（淡出範圍縮小）
+    &.gradient-active {
+      mask-image: linear-gradient(to bottom, black calc(100% - 24px), transparent 100%);
+    }
+    & > li.overflow-end { height: 1rem; flex-shrink: 0; }
   }
 
   // 「內專考點總覽」移到最上面，做成按鈕
@@ -1031,7 +1035,7 @@ a.af-card {
   & div > a {
     display: flex;
     align-items: baseline;
-    gap: 0.05rem;
+    gap: 0;
     width: 100%;
     min-width: 0;
     line-height: 1.4rem;
@@ -1039,7 +1043,7 @@ a.af-card {
   // 分類列：英文接在中文後面，同一行
   & div > a.bilingual {
     .lbl-zh { display: inline; flex: 0 1 auto; min-width: 0; overflow-wrap: anywhere; }
-    .lbl-en { display: inline; flex: 1; min-width: 0; margin-top: 0; }
+    .lbl-en { display: inline; flex: 1; min-width: 0; margin-top: 0; margin-left: 0.4rem; }
   }
 }
 
