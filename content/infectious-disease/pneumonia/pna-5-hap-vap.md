@@ -297,6 +297,7 @@ flowchart TD
 
 ## 相關筆記
 
+- [[critical-care/icu-sedation|ICU 止痛、鎮靜與肌肉鬆弛劑]]（淺鎮靜、每日 SAT＋SBT）
 - [[infectious-disease/pneumonia/pna-1-definition-prevention|① 定義、分類與預防]]
 - [[infectious-disease/pneumonia/pna-3-cap-treatment|③ CAP 與 HCAP 治療]]（HCAP 照 HAP／VAP 治療的族群）
 - [[pulmonology/emergent-airway-management|緊急呼吸道處置]]

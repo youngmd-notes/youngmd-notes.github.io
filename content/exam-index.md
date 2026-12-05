@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **432 次考題**，分布在 **35 篇筆記、147 個考點**。
+目前共整理 **445 次考題**，分布在 **36 篇筆記、153 個考點**。
 
 ## 最常考的考點
 
@@ -52,6 +52,7 @@ title: 內專考點總覽
 | [[gastroenterology/ulcerative-colitis-acg/uc-exam#腸道外表現\|腸道外表現]] | [[gastroenterology/ulcerative-colitis-acg/uc-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 4 | 104、106、107、111 |
 | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#上下內視鏡都找不到出血點（small bowel bleeding）\|上下內視鏡都找不到出血點（small bowel bleeding）]] | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#🎯 內專考點\|③內專考點 Board Exam Review]] | 4 | 106、108、109、111 |
 | [[cardiology/dyslipidemia-esc/lipid-esc-exam#生活型態與次發性血脂異常\|生活型態與次發性血脂異常]] | [[cardiology/dyslipidemia-esc/lipid-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 4 | 105、107、109、110 |
+| [[critical-care/icu-sedation#鎮靜策略、每日中斷與 VAP\|鎮靜策略、每日中斷與 VAP]] | [[critical-care/icu-sedation#🎯 內專考點\|ICU 止痛、鎮靜與肌肉鬆弛劑 Pain Control, Sedation, and Neuromuscular Blockade]] | 4 | 104、106、110 |
 | [[infectious-disease/covid-19-idsa/covid-exam#冠狀病毒學與 MERS\|冠狀病毒學與 MERS]] | [[infectious-disease/covid-19-idsa/covid-exam#🎯 內專考點\|⑦內專考點 Board Exam Review]] | 4 | 105、108、109 |
 | [[gastroenterology/acute-pancreatitis#診斷與酵素判讀\|診斷與酵素判讀]] | [[gastroenterology/acute-pancreatitis#🎯 內專考點\|急性胰臟炎 Acute Pancreatitis]] | 4 | 106、108、109 |
 | [[cardiology/acs-esc-2023/acs23-exam#病理與 troponin\|病理與 troponin]] | [[cardiology/acs-esc-2023/acs23-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 4 | 105、106、107 |
@@ -70,9 +71,11 @@ title: 內專考點總覽
 | [[infectious-disease/pneumonia/pna-exam#重症 CAP 族群與治療\|重症 CAP 族群與治療]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 104、108、112 |
 | [[gastroenterology/acute-pancreatitis#慢性胰臟炎與 autoimmune pancreatitis\|慢性胰臟炎與 autoimmune pancreatitis]] | [[gastroenterology/acute-pancreatitis#🎯 內專考點\|急性胰臟炎 Acute Pancreatitis]] | 3 | 106、111、112 |
 | [[endocrinology/dka-hhs#酸鹼與電解質\|酸鹼與電解質]] | [[endocrinology/dka-hhs#🎯 內專考點\|糖尿病酮酸中毒與高血糖高滲透壓狀態 DKA & HHS]] | 3 | 110、112 |
+| [[critical-care/icu-sedation#ARDS 的 early NMBA\|ARDS 的 early NMBA]] | [[critical-care/icu-sedation#🎯 內專考點\|ICU 止痛、鎮靜與肌肉鬆弛劑 Pain Control, Sedation, and Neuromuscular Blockade]] | 3 | 105、112 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#Channelopathy 與心肌病變\|Channelopathy 與心肌病變]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 3 | 105、108、111 |
 | [[gastroenterology/abnormal-liver-tests/liver-exam#藥物性肝損傷（DILI）與 liver biopsy\|藥物性肝損傷（DILI）與 liver biopsy]] | [[gastroenterology/abnormal-liver-tests/liver-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 104、111 |
 | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#消化性潰瘍的藥物因素\|消化性潰瘍的藥物因素]] | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#🎯 內專考點\|③內專考點 Board Exam Review]] | 3 | 105、111 |
+| [[critical-care/icu-sedation#ICU delirium\|ICU delirium]] | [[critical-care/icu-sedation#🎯 內專考點\|ICU 止痛、鎮靜與肌肉鬆弛劑 Pain Control, Sedation, and Neuromuscular Blockade]] | 3 | 104、107、111 |
 | [[infectious-disease/covid-19-idsa/covid-exam#COVID-19 臨床與病理\|COVID-19 臨床與病理]] | [[infectious-disease/covid-19-idsa/covid-exam#🎯 內專考點\|⑦內專考點 Board Exam Review]] | 3 | 109、110 |
 | [[infectious-disease/infectious-diarrhea-idsa/dia-exam#*Salmonella*、*Campylobacter* 與傷寒\|*Salmonella*、*Campylobacter* 與傷寒]] | [[infectious-disease/infectious-diarrhea-idsa/dia-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 3 | 107、108、110 |
 | [[gastroenterology/acute-pancreatitis#嚴重度：BISAP\|嚴重度：BISAP]] | [[gastroenterology/acute-pancreatitis#🎯 內專考點\|急性胰臟炎 Acute Pancreatitis]] | 3 | 104、105、110 |
@@ -136,6 +139,7 @@ title: 內專考點總覽
 | [[nephrology/high-anion-gap-metabolic-acidosis#Lactic acidosis：Metformin\|Lactic acidosis：Metformin]] | [[nephrology/high-anion-gap-metabolic-acidosis#🎯 內專考點\|高陰離子間隙代謝性酸中毒 High Anion Gap Metabolic Acidosis]] | 1 | 110 |
 | [[endocrinology/dka-hhs#DKA 處置\|DKA 處置]] | [[endocrinology/dka-hhs#🎯 內專考點\|糖尿病酮酸中毒與高血糖高滲透壓狀態 DKA & HHS]] | 1 | 110 |
 | [[critical-care/icu-nutrition#Refeeding syndrome\|Refeeding syndrome]] | [[critical-care/icu-nutrition#🎯 內專考點\|重症營養 Nutrition for Critically Ill Patients]] | 1 | 110 |
+| [[critical-care/icu-sedation#ICU-acquired weakness\|ICU-acquired weakness]] | [[critical-care/icu-sedation#🎯 內專考點\|ICU 止痛、鎮靜與肌肉鬆弛劑 Pain Control, Sedation, and Neuromuscular Blockade]] | 1 | 110 |
 | [[nephrology/calcium-phosphate-disorders#高血鈣：Primary hyperparathyroidism\|高血鈣：Primary hyperparathyroidism]] | [[nephrology/calcium-phosphate-disorders#🎯 內專考點\|鈣磷鎂異常 Calcium, Phosphate and Magnesium Disorders]] | 1 | 109 |
 | [[nephrology/renal-tubular-acidosis#Normal AG acidosis 的下一步\|Normal AG acidosis 的下一步]] | [[nephrology/renal-tubular-acidosis#🎯 內專考點\|腎小管酸中毒 Renal Tubular Acidosis]] | 1 | 109 |
 | [[nephrology/skin-disorders-in-kidney-disease#Cutaneous lupus\|Cutaneous lupus]] | [[nephrology/skin-disorders-in-kidney-disease#🎯 內專考點\|腎臟病的皮膚疾病 Skin Disorders in Kidney Disease]] | 1 | 109 |
@@ -157,6 +161,8 @@ title: 內專考點總覽
 | [[gastroenterology/abnormal-liver-tests/liver-exam#胰臟癌造成的阻塞性黃疸\|胰臟癌造成的阻塞性黃疸]] | [[gastroenterology/abnormal-liver-tests/liver-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 1 | 106 |
 | [[critical-care/icu-book/icu-10-iv-fluids#HES 與 sepsis 輸液\|HES 與 sepsis 輸液]] | [[critical-care/icu-book/icu-10-iv-fluids#🎯 內專考點\|ICU Book 10｜靜脈輸液 Intravenous Fluids]] | 1 | 106 |
 | [[critical-care/icu-book/icu-10-iv-fluids#Albumin\|Albumin]] | [[critical-care/icu-book/icu-10-iv-fluids#🎯 內專考點\|ICU Book 10｜靜脈輸液 Intravenous Fluids]] | 1 | 106 |
+| [[critical-care/icu-sedation#Opioid 過量\|Opioid 過量]] | [[critical-care/icu-sedation#🎯 內專考點\|ICU 止痛、鎮靜與肌肉鬆弛劑 Pain Control, Sedation, and Neuromuscular Blockade]] | 1 | 105 |
+| [[critical-care/icu-sedation#抗精神病藥副作用鑑別\|抗精神病藥副作用鑑別]] | [[critical-care/icu-sedation#🎯 內專考點\|ICU 止痛、鎮靜與肌肉鬆弛劑 Pain Control, Sedation, and Neuromuscular Blockade]] | 1 | 105 |
 | [[emergency-medicine/poisoning-general-management#Opioid 過量處置\|Opioid 過量處置]] | [[emergency-medicine/poisoning-general-management#🎯 內專考點\|中毒病人的一般處置 General Management of Poisoned Patients]] | 1 | 105 |
 | [[nephrology/skin-disorders-in-kidney-disease#血管鈣化與 calciphylaxis 的藥物\|血管鈣化與 calciphylaxis 的藥物]] | [[nephrology/skin-disorders-in-kidney-disease#🎯 內專考點\|腎臟病的皮膚疾病 Skin Disorders in Kidney Disease]] | 1 | 104 |
 
@@ -1074,6 +1080,39 @@ title: 內專考點總覽
 **[[critical-care/icu-nutrition#Thiamine|Thiamine]]**（1 次）
 
 - 114-145｜胃癌長期 vomiting、confusion＋ataxia＋nystagmus → 優先處置
+
+### ICU 止痛、鎮靜與肌肉鬆弛劑 Pain Control, Sedation, and Neuromuscular Blockade
+
+**[[critical-care/icu-sedation#鎮靜策略、每日中斷與 VAP|鎮靜策略、每日中斷與 VAP]]**（4 次）
+
+- 106-096｜ICU 處置何者不正確（albumin、sedation、steroid）
+- 104-026｜VAP 機轉與預防配對，何者錯誤（「加強鎮靜」）
+- 106-113｜疾管署 VAP 組合式照護包含哪些（每日中止鎮靜）
+- 110-095｜VAP 預防措施何者為非（常規制酸劑）
+
+**[[critical-care/icu-sedation#ICU delirium|ICU delirium]]**（3 次）
+
+- 104-095｜呼吸器病人有 delirium 的預後
+- 111-155｜Delirium 敘述何者正確（危險因子、chemical restraint）
+- 107-188｜老年 delirium 藥物治療何者錯誤（haloperidol 上限 30 mg）
+
+**[[critical-care/icu-sedation#ARDS 的 early NMBA|ARDS 的 early NMBA]]**（3 次）
+
+- 105-029｜ARDS 敘述何者錯誤（low PEEP；early cisatracurium）
+- 105-040｜對 ARDS 存活沒有幫助的處置（inhaled NO）
+- 112-025｜可降低 ARDS 死亡率的處置（prone，不是 early NMBA）
+
+**[[critical-care/icu-sedation#ICU-acquired weakness|ICU-acquired weakness]]**（1 次）
+
+- 110-148｜Septic shock 兩週後四肢無力、萎縮，何者較不正確（CIP 的 NCS）
+
+**[[critical-care/icu-sedation#Opioid 過量|Opioid 過量]]**（1 次）
+
+- 105-189｜Opioid overdose 處置何者為非（naloxone 起效時間）
+
+**[[critical-care/icu-sedation#抗精神病藥副作用鑑別|抗精神病藥副作用鑑別]]**（1 次）
+
+- 105-182｜憂鬱症用藥後發燒、僵直、反射亢進 → serotonin syndrome
 
 ## 急診醫學 Emergency Medicine
 

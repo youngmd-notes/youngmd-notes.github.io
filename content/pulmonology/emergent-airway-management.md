@@ -415,6 +415,7 @@ flowchart TD
 
 ## 相關筆記
 
+- [[critical-care/icu-sedation|ICU 止痛、鎮靜與肌肉鬆弛劑]]（插管後鎮靜、NMBA 藥理）
 - [[critical-care/ards|ARDS]]（插管後的肺保護通氣）
 - 呼吸器、ARDS、休克等重症筆記建立後會連結到這裡
 - [[cardiology/resuscitation-aha-2025/index|心肺復甦與急救 CPR & ECC（2025 AHA 指引）]]

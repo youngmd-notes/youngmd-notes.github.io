@@ -952,6 +952,7 @@ flowchart TB
 
 ## 相關筆記
 
+- [[critical-care/icu-sedation|ICU 止痛、鎮靜與肌肉鬆弛劑]]（propofol 熱量與高 TG）
 - [[critical-care/icu-book/index|The ICU Book 總覽]]
 - [[critical-care/icu-book/icu-10-iv-fluids|ICU Book ⑩ 靜脈輸液]]（D5W、propofol 以外的熱量來源）
 - [[critical-care/ards|ARDS]]（EDEN、prone 時的 EN）
