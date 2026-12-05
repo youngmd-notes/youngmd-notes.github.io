@@ -20,6 +20,7 @@ tags:
 > - **誰要做**：==ROSC 後不能 obey command（不論院內／院外、不論初始節律）都要做==（AHA 2025，1, B-R）
 >   - 看 **GCS M**，不看 E：**睜眼也不算醒**
 > - **溫度**：原書 33 °C 或 36 °C，或 TTM2 的 < 37.8 °C；🆕 **AHA 2025：32–37.5 °C 選一個固定目標**；🆕 **ERC-ESICM 2025：主動預防發燒，≤ 37.5 °C**
+>   - **怎麼選**：有低溫禁忌（出血、外傷、凝血異常、ICH、難治性 shock）→ **常溫 ≤ 37.5 °C**；沒有 → **預設 36 °C**；腦傷很重又很穩 → 才考慮 33 °C（證據弱）
 >   - TTM（33 vs 36）、TTM2（33 vs 常溫＋預防發燒）死亡率都一樣 → ==好處主要來自避免發燒，不是把溫度壓低==
 > - **多久**（三個數字別搞混）：
 >   - **24 h**：在目標溫度停留，從**到溫**起算（原書）
@@ -264,14 +265,15 @@ tags:
 > - 院內照 72 h 做最穩：回溫後 48–72 h 是**反彈發燒**最常出現的時候
 
 <div class="oncall">
-<div class="oc-q"><span class="oc-n">3</span><div><span class="oc-qt">選溫度、開始控溫</span><small>🆕 AHA 2025、ERC-ESICM 2025</small></div></div>
+<div class="oc-q"><span class="oc-n">3</span><div><span class="oc-qt">選策略：33 °C、36 °C 還是常溫？</span><small>🆕 AHA 2025、ERC-ESICM 2025</small></div></div>
 <div class="oc-rx">
-<div class="oc-rxh">🌡️ 目標溫度與方法</div>
-<div class="oc-rr"><div class="oc-k k-g">建議</div><div class="oc-if">大部分病人</div><div class="oc-drug">🆕 <b>32–37.5 °C</b> 選一個<b>固定</b>目標（AHA 1, B-R）；ERC-ESICM：<b>≤ 37.5 °C</b> 主動預防發燒</div></div>
-<div class="oc-rr"><div class="oc-k k-b">可考慮</div><div class="oc-if">腦傷風險高（非電擊節律、低流量長）</div><div class="oc-drug"><b>33 °C</b>（原書、HYPERION）；AHA 2025 認為次族群是否受益仍不確定（2b）</div></div>
-<div class="oc-rr"><div class="oc-k k-a">方法</div><div class="oc-if">所有人</div><div class="oc-drug"><b>回饋式</b>表面或血管內裝置；冰袋只當起步；量<b>膀胱、食道或 PA 溫度</b>，誘導期 q15–30 min</div></div>
-<div class="oc-rr"><div class="oc-k k-r">不要</div><div class="oc-if">院前、急診</div><div class="oc-drug">大量 <b>4 °C 食鹽水</b>快速灌注（AHA 3: No Benefit）；目標 <b>&lt; 32 °C</b>；把自發性低溫病人主動加溫到常溫</div></div>
-<div class="oc-rf"><b>重點</b>：TTM、TTM2 中 33 °C 與 36 °C 或常溫死亡率相同 → <b>守住、不要發燒</b>最重要</div>
+<div class="oc-rxh">🌡️ 選哪個策略（先看低溫禁忌 → 預設 36 °C → 少數才 33 °C）</div>
+<div class="oc-rr"><div class="oc-k k-g">預設</div><div class="oc-if">沒有低溫禁忌的大部分病人</div><div class="oc-drug"><b>36 °C 固定目標</b>（回饋式裝置）：同時符合 AHA（32–37.5 °C）與 ERC（≤ 37.5 °C）；TTM 試驗與 33 °C 結果相同；寒顫、bradycardia、低血壓、凝血問題比 33 °C 少；離 37.7 °C 有緩衝，不容易發燒</div></div>
+<div class="oc-rr"><div class="oc-k k-b">改選</div><div class="oc-if">有低溫相對禁忌：出血、外傷、凝血異常、ICH、難治性 shock、反覆 arrhythmia、sepsis 造成的 arrest</div><div class="oc-drug"><b>常溫 ≤ 37.5 °C</b>（TTM2 常溫組做法，死亡率與 33 °C 相同）；裝置隨時待命，<b>&gt; 37.7 °C 立刻壓</b></div></div>
+<div class="oc-rr"><div class="oc-k k-a">少數考慮</div><div class="oc-if">腦傷風險很高（非電擊節律、no-flow／low-flow 很長）＋血行動力學穩定＋沒有出血或凝血問題</div><div class="oc-drug"><b>33 °C</b>：證據弱。HYPERION 正向，但 TTM2＋HYPERION 非電擊節律病人層級合併分析沒有差別；AHA 2025 只是 2b（不確定）</div></div>
+<div class="oc-rr"><div class="oc-k k-g">方法</div><div class="oc-if">所有人</div><div class="oc-drug"><b>回饋式</b>表面或血管內裝置；冰袋只當起步；量<b>膀胱、食道或 PA 溫度</b>，誘導期 q15–30 min；到院已 34–35 °C 不要主動加溫，讓它慢慢回到目標</div></div>
+<div class="oc-rr"><div class="oc-k k-r">不要</div><div class="oc-if">院前、急診、全程</div><div class="oc-drug">大量 <b>4 °C 食鹽水</b>快速灌注（AHA 3: No Benefit）；目標 <b>&lt; 32 °C</b>；選定後中途改來改去（AHA：選一個溫度<b>固定維持</b>）</div></div>
+<div class="oc-rf"><b>一句話</b>：有低溫禁忌 → 常溫 ≤ 37.5 °C；沒有 → <b>預設 36 °C</b>；腦傷很重又很穩 → 才討論 33 °C。三者死亡率在大型試驗中相同，<b>守住、不要發燒</b>才是重點</div>
 </div>
 
 <div class="oc-q"><span class="oc-n">4</span><div><span class="oc-qt">維持期照護</span><small>原書；ERC-ESICM 2025</small></div></div>
