@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **445 次考題**，分布在 **36 篇筆記、153 個考點**。
+目前共整理 **448 次考題**，分布在 **37 篇筆記、156 個考點**。
 
 ## 最常考的考點
 
@@ -130,6 +130,7 @@ title: 內專考點總覽
 | [[critical-care/icu-nutrition#Thiamine\|Thiamine]] | [[critical-care/icu-nutrition#🎯 內專考點\|重症營養 Nutrition for Critically Ill Patients]] | 1 | 114 |
 | [[nephrology/calcium-phosphate-disorders#低血鈣\|低血鈣]] | [[nephrology/calcium-phosphate-disorders#🎯 內專考點\|鈣磷鎂異常 Calcium, Phosphate and Magnesium Disorders]] | 1 | 113 |
 | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#嚴重下消化道出血\|嚴重下消化道出血]] | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#🎯 內專考點\|③內專考點 Board Exam Review]] | 1 | 113 |
+| [[critical-care/targeted-temperature-management#Sudden cardiac death 的綜合敘述（含 TTM）\|Sudden cardiac death 的綜合敘述（含 TTM）]] | [[critical-care/targeted-temperature-management#🎯 內專考點\|目標溫度管理 Targeted Temperature Management]] | 1 | 113 |
 | [[nephrology/hemodialysis-emergencies#透析中低血壓\|透析中低血壓]] | [[nephrology/hemodialysis-emergencies#🎯 內專考點\|血液透析急症 Hemodialysis Emergencies]] | 1 | 111 |
 | [[nephrology/hemodialysis-emergencies#Vascular access 理學檢查\|Vascular access 理學檢查]] | [[nephrology/hemodialysis-emergencies#🎯 內專考點\|血液透析急症 Hemodialysis Emergencies]] | 1 | 111 |
 | [[cardiology/atrial-fibrillation/af-exam#瓣膜性 AF 與機械瓣\|瓣膜性 AF 與機械瓣]] | [[cardiology/atrial-fibrillation/af-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 1 | 111 |
@@ -149,12 +150,14 @@ title: 內專考點總覽
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Cholecystitis 的影像\|Cholecystitis 的影像]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 1 | 108 |
 | [[critical-care/icu-book/icu-11-fluid-management#輸液的雙面刃\|輸液的雙面刃]] | [[critical-care/icu-book/icu-11-fluid-management#🎯 內專考點\|ICU Book 11｜輸液管理 Fluid Management]] | 1 | 108 |
 | [[critical-care/icu-nutrition#管灌與 aspiration\|管灌與 aspiration]] | [[critical-care/icu-nutrition#🎯 內專考點\|重症營養 Nutrition for Critically Ill Patients]] | 1 | 108 |
+| [[critical-care/targeted-temperature-management#ROSC 後找原因\|ROSC 後找原因]] | [[critical-care/targeted-temperature-management#🎯 內專考點\|目標溫度管理 Targeted Temperature Management]] | 1 | 108 |
 | [[nephrology/therapeutic-plasma-exchange#TTP：TPE 是救命治療\|TTP：TPE 是救命治療]] | [[nephrology/therapeutic-plasma-exchange#🎯 內專考點\|治療性血漿置換 Therapeutic Plasma Exchange]] | 1 | 107 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#Electrical storm\|Electrical storm]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 1 | 107 |
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Cholangitis：引流＋抗生素\|Cholangitis：引流＋抗生素]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 1 | 107 |
 | [[critical-care/ards#病因\|病因]] | [[critical-care/ards#🎯 內專考點\|急性呼吸窘迫症候群 Acute Respiratory Distress Syndrome (ARDS)]] | 1 | 107 |
 | [[critical-care/ards#肺保護通氣\|肺保護通氣]] | [[critical-care/ards#🎯 內專考點\|急性呼吸窘迫症候群 Acute Respiratory Distress Syndrome (ARDS)]] | 1 | 107 |
 | [[critical-care/icu-book/icu-11-fluid-management#輸液評估工具\|輸液評估工具]] | [[critical-care/icu-book/icu-11-fluid-management#🎯 內專考點\|ICU Book 11｜輸液管理 Fluid Management]] | 1 | 107 |
+| [[critical-care/targeted-temperature-management#OHCA 存活之後\|OHCA 存活之後]] | [[critical-care/targeted-temperature-management#🎯 內專考點\|目標溫度管理 Targeted Temperature Management]] | 1 | 107 |
 | [[nephrology/high-anion-gap-metabolic-acidosis#Toxic alcohol 與 osmolal gap\|Toxic alcohol 與 osmolal gap]] | [[nephrology/high-anion-gap-metabolic-acidosis#🎯 內專考點\|高陰離子間隙代謝性酸中毒 High Anion Gap Metabolic Acidosis]] | 1 | 106 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#Syncope vs seizure 的病史鑑別\|Syncope vs seizure 的病史鑑別]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 1 | 106 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#MI 後的心室心律不整\|MI 後的心室心律不整]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 1 | 106 |
@@ -1113,6 +1116,20 @@ title: 內專考點總覽
 **[[critical-care/icu-sedation#抗精神病藥副作用鑑別|抗精神病藥副作用鑑別]]**（1 次）
 
 - 105-182｜憂鬱症用藥後發燒、僵直、反射亢進 → serotonin syndrome
+
+### 目標溫度管理 Targeted Temperature Management
+
+**[[critical-care/targeted-temperature-management#Sudden cardiac death 的綜合敘述（含 TTM）|Sudden cardiac death 的綜合敘述（含 TTM）]]**（1 次）
+
+- 113-006｜急性猝死的新知，哪一組正確（IHCA 低溫治療）
+
+**[[critical-care/targeted-temperature-management#ROSC 後找原因|ROSC 後找原因]]**（1 次）
+
+- 108-004｜OHCA 反覆 VT/VF、ECMO 復甦後，冠狀動脈正常 → 最可能原因
+
+**[[critical-care/targeted-temperature-management#OHCA 存活之後|OHCA 存活之後]]**（1 次）
+
+- 107-018｜Anterior STEMI 後 LVEF 25%、OHCA 復甦清醒，何者不正確
 
 ## 急診醫學 Emergency Medicine
 

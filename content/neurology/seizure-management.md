@@ -639,6 +639,7 @@ tags:
 - [[cardiology/syncope/symptom-to-diagnosis/syncope-6-mimics|暈厥的模仿者（seizure）]]
 - [[critical-care/ccu-orientation/ccu-3-resuscitation|CCU：急救與 ROSC 後照護（post-arrest seizure）]]
 - [[nephrology/hyponatremia|低血鈉 Hyponatremia]]
+- [[critical-care/targeted-temperature-management|目標溫度管理 TTM]]（ROSC 後 EEG、seizure 20–25%）
 
 ## 參考資料
 

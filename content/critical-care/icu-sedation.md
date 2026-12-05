@@ -1099,6 +1099,7 @@ flowchart TB
 - [[emergency-medicine/poisoning-general-management|中毒的一般處置]]（opioid 過量、naloxone）
 - [[neurology/seizure-management|Seizure 處置]]（status epilepticus 的深鎮靜）
 - [[nephrology/high-anion-gap-metabolic-acidosis|High AG metabolic acidosis]]（propylene glycol 的 osmolal gap）
+- [[critical-care/targeted-temperature-management|目標溫度管理 TTM]]（TTM 寒顫時的鎮靜與 NMBA）
 
 ## 參考資料
 

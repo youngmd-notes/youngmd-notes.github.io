@@ -116,6 +116,7 @@ flowchart TD
 
 ## 相關筆記
 
+- [[critical-care/targeted-temperature-management|目標溫度管理 TTM]]（溫度、時長、寒顫、回溫的完整做法；Hall Ch24＋ICECAP 2026）
 - [[emergency-medicine/poisoning-general-management|中毒病人的一般處置]]（中毒的 antidote 與 decontamination）
 - [[cardiology/resuscitation-aha-2025/cpr25-2-adult-als|② 成人 ALS]]
 - [[cardiology/pulmonary-embolism-esc/index|肺栓塞 PE（ESC 2019）]]（arrest 時的 thrombolysis）
