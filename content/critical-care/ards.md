@@ -8,6 +8,8 @@ aliases:
   - Lung-protective ventilation
   - Prone positioning
   - 俯臥通氣
+  - PC mode 肺保護通氣
+  - Pressure control ARDS
 tags:
   - 重症
   - 胸腔
@@ -25,6 +27,7 @@ tags:
 > - **避免**：**持續高壓 recruitment maneuver**、**HFOV**；**iNO** 只在致命低血氧時短暫用
 > - **研究中**（NEJM 2026）：個人化 PEEP、類固醇（非 COVID）、新通氣模式；未插管病人的最佳支持方式也沒有答案
 > - 床邊個人化：**ΔP < 15**、ΔP 高先排除 **airway closure** 與**過度膨脹**再降 Vt；**不要只看氧合調 PEEP**
+> - **🫁 本院 ICU 用 PC mode**：你設的是**壓力**，Vt 是結果 → **==調 Pinsp（PEEP 以上的吸氣壓）讓 exhaled Vt ≈ 6 mL/kg PBW==**；每次看病人都看 **exhaled Vt**，並設好 **Vt 上限警報**；被動病人吸氣末流速歸零時 **ΔP ≈ Pinsp**
 > - 未來：依 **biologic／physiologic／radiologic subphenotype** 分流治療
 
 > [!info] 這篇的來源與讀法
@@ -32,6 +35,7 @@ tags:
 > - **老師補充的 7 篇 2026 回顧**融入各段，段落標題旁標出出處：床邊生理個人化（Wongtirawit, ICM）、俯臥（Ehrmann/Guérin, ICM）、輔助治療時間軸（Munshi/Rubenfeld/Wunsch, ICM）、類固醇（Daoud/Villar/Annane, ICM）、創傷 ARDS（Lassola/Bellani, ICM）、肺水腫（Schippers, *Crit Care*）
 > - 說法不同時以 NEJM 為準，另列其他回顧的觀點（例如類固醇）
 > - **呼吸器新手先讀「🔰 呼吸器小白先讀這段」**，再看總綱與「🧪 實戰演練」；細節在後面各節
+> - **🫁 PC mode 版**（2026-12 更新）：原文的教學多用 VC 描述（ARDSNet 也是在 VC 下做的）。本院 ICU 只用 **PC mode**，所以小白段、總綱、實戰演練都改成 **PC 的操作方式**；需要 VC 才能做的測量（低流速找 AOP、stress index）另外標出 **PC 的替代做法**
 
 ## 🔰 呼吸器小白先讀這段
 
@@ -61,64 +65,99 @@ tags:
 
 - 代價：小口氣會讓 **CO2 排得比較少** → 我們**接受 CO2 偏高**（permissive hypercapnia），只要 **pH 不要低於 7.20–7.25**
 
-### 螢幕上的數字：哪些是我設的、哪些是量到的
+### 先搞懂 PC mode：我設壓力，Vt 是「結果」
+
+> [!important] 一句話分清楚 VC 和 PC
+> - **VC**：我決定**每口多少量**（Vt），壓力是結果 → 肺變硬時**壓力警報會叫**
+> - **PC（本院）**：我決定**每口推多大的壓力、推多久**（Pinsp、Ti），**Vt 是結果** → 肺變硬時**壓力不會變，Vt 會悄悄變小**；肺變好或病人自己用力吸時，**Vt 會悄悄變大**
+> - 兩種模式**沒有誰死亡率比較低**（Cochrane 2015、Rittayamai *Chest* 2015）；肺保護靠的是 **Vt 和 ΔP 的數字**，不是模式名稱
+> - → 在 PC 下做肺保護，等於**用 Pinsp 去「瞄準」6 mL/kg PBW 的 Vt**，並且**每次都回頭看 exhaled Vt**
+
+### 螢幕上的數字：哪些是我設的、哪些是量到的（PC mode）
 
 | | 名稱 | 白話 | ARDS 的目標 |
 | --- | --- | --- | --- |
-| **我設的** | **Mode（VC／PC）** | VC：我決定每口**多少量**；PC：我決定每口**多少壓力** | 剛插管、被鎮靜的病人用 **VC**（量固定，壓力好監測） |
-| | **Vt（潮氣容積）** | 每一口打進去多少 mL | **6 mL/kg PBW**（4–8 之間調） |
-| | **RR（呼吸速率）** | 每分鐘打幾口 | 調到 pH 可接受；ARDSNet 上限 **35** |
+| **我設的** | **Pinsp（吸氣壓力）** | 每口在 PEEP 之上**再多推多少壓力**；這個數字**就是你設的 ΔP**（被動病人時） | 調到 **exhaled Vt ≈ 6 mL/kg PBW**；通常 **≤ 15**，且 **Pinsp ＋ PEEP ≤ 30** |
+| | **Ti（吸氣時間）**或 I:E | 每口推壓力推**多久** | 約 **0.8–1.2 秒**；看流速波形：**吸氣末流速剛好回到 0**（見下方波形） |
+| | **RR（呼吸速率）** | 每分鐘打幾口 | 調到 pH 可接受；上限約 **35**（RR 加太多會縮短吐氣時間 → auto-PEEP） |
 | | **PEEP** | 吐完氣後留在肺裡的底壓 | 依 FiO2 對照表或 P/F 起步 |
 | | **FiO2** | 吸入氧氣濃度 | 夠用就好（SpO2 92–96%） |
-| **機器量的** | **Ppeak（尖峰壓）** | 吹氣時最高的壓力＝**管子與氣道的阻力**＋**肺與胸壁的硬度** | 本身不是目標，用來和 Pplat 比 |
-| | **Pplat（高原壓）** | 按 **inspiratory hold**（吸氣末暫停）時的壓力＝**肺泡真正承受的壓力** | **≤ 30** |
-| | **Total PEEP** | 按 **expiratory hold**（吐氣末暫停）量到的底壓＝設定 PEEP＋沒吐完的氣（auto-PEEP） | 算 ΔP 用這個 |
-| | **ΔP（driving pressure）** | **Pplat − total PEEP**＝每一口把肺多撐開多少 | **< 15** |
-| | **Compliance（順應性）** | **Vt ÷ ΔP**＝肺有多好吹（數字越小肺越硬） | ARDS 常很低；越低越該小口 |
+| | **Rise time**（壓力上升時間） | 壓力多快爬到設定值 | 一般用預設；病人「搶氣」時可縮短 |
+| **機器量的** | **Exhaled Vt（Vte）** | 每口**實際吐出來**多少 mL＝**PC 最重要的監測值** | **≈ 6 mL/kg PBW**（4–8 之間） |
+| | **MV（分鐘通氣量）** | Vt × RR | 突然下降 → 找原因（見下方表） |
+| | **Ppeak** | PC 下**≈ 設定的 Pinsp ＋ PEEP**（壓力被機器鎖住） | 在 PC 下**幾乎不會變**，所以**不能靠壓力警報抓問題** |
+| | **Pplat（高原壓）** | 按 **inspiratory hold** 的壓力＝**肺泡真正承受的壓力** | **≤ 30**；被動、吸氣末流速歸零時 **≈ Ppeak** |
+| | **Total PEEP** | 按 **expiratory hold** 量到的底壓＝設定 PEEP＋auto-PEEP | 算 ΔP 用這個 |
+| | **ΔP（driving pressure）** | **Pplat − total PEEP** | **< 15** |
+| | **Compliance（順應性）** | **Vt ÷ ΔP**；PC 下最直覺：**同樣的 Pinsp，吹進去的 Vt 越少＝肺越硬** | ARDS 常很低 |
 
-> [!tip] 兩個暫停按鈕是 ARDS 呼吸器的靈魂
-> - **Inspiratory hold**（吸氣末暫停）：氣打進去後先停住、不讓它吐 → 氣流停了，阻力的壓力消失 → 剩下的就是**肺泡壓（Pplat）**；讀**停住後 0.2–0.3 秒**的值
-> - **Expiratory hold**（吐氣末暫停）：吐完氣先關住 → 看肺裡還剩多少壓力（**total PEEP**）
-> - 沒有按這兩個按鈕，你就**不知道 Pplat 和 ΔP**，等於不知道有沒有在傷肺
+> [!warning] 不同廠牌的「Pinsp」定義不一樣
+> - 有的呼吸器設定值是「**PEEP 以上**再加多少」（例如 PC above PEEP 15 → 總壓力＝15＋PEEP）
+> - 有的是「**總壓力**」（例如 Pinsp 25、PEEP 10 → 只多推 15）
+> - → **第一次用某台機器，先確認它是哪一種**（看螢幕上的 Ppeak，或問 RT）；本篇的 **Pinsp 一律指 PEEP 以上的壓力**
 
-### 一張圖看懂壓力波形（VC 模式）
+> [!tip] 兩個暫停按鈕在 PC 一樣能按，而且一樣重要
+> - **Inspiratory hold**（吸氣末暫停）：讀**停住後 0.2–0.3 秒**的 Pplat
+>   - 被動病人、吸氣末流速已歸零 → **Pplat ≈ Ppeak ≈ Pinsp＋PEEP** → 這時 **ΔP 直接 ≈ Pinsp**（前提：沒有 auto-PEEP）
+>   - 吸氣末**流速還沒歸零**（Ti 太短、阻力高）→ 肺泡還沒充到設定壓力 → **真正的 ΔP 比 Pinsp 小**
+>   - **病人自己用力吸** → hold 量到的 Pplat 可能**比 Ppeak 還高**（病人肌肉在幫忙撐）→ 真正的肺應力**比你設的大**
+> - **Expiratory hold**（吐氣末暫停）：量 **total PEEP**；**PC 下 auto-PEEP 不會讓壓力升高，而是讓 ΔP 變小 → Vt 變少**，所以更容易被忽略
+
+### 一張圖看懂 PC 的波形
 
 <div style="max-width:640px;margin:1em auto;">
-<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:sans-serif;font-size:13px">
-<rect x="0" y="0" width="720" height="300" fill="#f7f9fc" rx="10"/>
-<line x1="60" y1="250" x2="700" y2="250" stroke="#555" stroke-width="1.5"/>
-<line x1="60" y1="250" x2="60" y2="30" stroke="#555" stroke-width="1.5"/>
-<text x="20" y="40" fill="#333">壓力</text>
-<text x="640" y="275" fill="#333">時間 →</text>
-<line x1="60" y1="210" x2="700" y2="210" stroke="#999" stroke-dasharray="4 4"/>
-<text x="480" y="203" fill="#2e6da4">PEEP（底壓）</text>
-<polyline points="90,210 110,150 210,70 220,110 290,110 300,210 470,210" fill="none" stroke="#c0392b" stroke-width="3"/>
-<circle cx="210" cy="70" r="5" fill="#c0392b"/>
-<text x="150" y="60" fill="#c0392b" font-weight="bold">Ppeak 尖峰壓</text>
-<line x1="220" y1="110" x2="290" y2="110" stroke="#e67e22" stroke-width="4"/>
-<text x="225" y="135" fill="#e67e22" font-weight="bold">Pplat 高原壓</text><text x="225" y="152" fill="#e67e22">（按 inspiratory hold）</text>
-<line x1="380" y1="70" x2="380" y2="110" stroke="#8e44ad" stroke-width="2"/><line x1="210" y1="70" x2="380" y2="70" stroke="#8e44ad" stroke-dasharray="3 3"/>
-<line x1="370" y1="70" x2="390" y2="70" stroke="#8e44ad"/>
-<line x1="370" y1="110" x2="390" y2="110" stroke="#8e44ad"/>
-<text x="395" y="95" fill="#8e44ad">Peak − Plat ＝ 阻力</text>
-<line x1="580" y1="110" x2="580" y2="210" stroke="#27ae60" stroke-width="2"/>
-<line x1="570" y1="110" x2="590" y2="110" stroke="#27ae60"/>
-<line x1="570" y1="210" x2="590" y2="210" stroke="#27ae60"/>
-<text x="597" y="160" fill="#27ae60" font-weight="bold">ΔP</text>
-<text x="597" y="178" fill="#27ae60">＝Pplat − PEEP</text>
-<line x1="290" y1="110" x2="580" y2="110" stroke="#e67e22" stroke-dasharray="3 3"/>
-<text x="95" y="235" fill="#555">吸氣（打氣）</text>
-<text x="320" y="235" fill="#555">吐氣（被動吐出，回到 PEEP）</text>
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:sans-serif;font-size:13px">
+<rect x="0" y="0" width="720" height="420" fill="#f7f9fc" rx="10"/>
+<text x="20" y="30" fill="#333" font-weight="bold">壓力（PC：機器鎖住壓力 → 方波）</text>
+<line x1="60" y1="180" x2="700" y2="180" stroke="#555" stroke-width="1.5"/>
+<line x1="60" y1="180" x2="60" y2="40" stroke="#555" stroke-width="1.5"/>
+<line x1="60" y1="150" x2="700" y2="150" stroke="#999" stroke-dasharray="4 4"/>
+<text x="560" y="143" fill="#2e6da4">PEEP（底壓）</text>
+<polyline points="80,150 95,70 270,70 285,150 420,150 435,70 610,70 625,150 700,150" fill="none" stroke="#c0392b" stroke-width="3"/>
+<text x="120" y="62" fill="#c0392b" font-weight="bold">Ppeak ≈ Pinsp ＋ PEEP（固定）</text>
+<line x1="350" y1="70" x2="350" y2="150" stroke="#27ae60" stroke-width="2"/>
+<line x1="340" y1="70" x2="360" y2="70" stroke="#27ae60"/>
+<line x1="340" y1="150" x2="360" y2="150" stroke="#27ae60"/>
+<text x="300" y="105" fill="#27ae60" font-weight="bold">Pinsp</text>
+<text x="290" y="122" fill="#27ae60">≈ ΔP（被動時）</text>
+<text x="100" y="172" fill="#555">← Ti（吸氣時間）→</text>
+<text x="20" y="225" fill="#333" font-weight="bold">流速（PC：一開始很大，越吹越慢 → 遞減波）</text>
+<line x1="60" y1="320" x2="700" y2="320" stroke="#555" stroke-width="1.5"/>
+<line x1="60" y1="400" x2="60" y2="240" stroke="#555" stroke-width="1.5"/>
+<text x="20" y="324" fill="#555">0</text>
+<path d="M80,320 L85,250 Q170,300 270,320" fill="none" stroke="#2e86c1" stroke-width="3"/>
+<path d="M285,320 L290,395 Q340,330 420,320" fill="none" stroke="#2e86c1" stroke-width="3"/>
+<circle cx="270" cy="320" r="6" fill="none" stroke="#27ae60" stroke-width="2"/>
+<text x="150" y="272" fill="#27ae60">吸氣末回到 0 ✅</text>
+<text x="150" y="289" fill="#27ae60">→ Pplat ≈ Ppeak</text>
+<circle cx="420" cy="320" r="6" fill="none" stroke="#27ae60" stroke-width="2"/>
+<text x="300" y="412" fill="#27ae60">吐氣末回到 0 ✅ → 沒有 auto-PEEP</text>
+<path d="M435,320 L440,250 Q520,285 610,300" fill="none" stroke="#e67e22" stroke-width="3" stroke-dasharray="6 4"/>
+<line x1="610" y1="300" x2="625" y2="320" stroke="#e67e22" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="610" cy="300" r="6" fill="none" stroke="#e67e22" stroke-width="2"/>
+<text x="470" y="355" fill="#e67e22">吸氣末還沒回到 0 ⚠️</text>
+<text x="470" y="372" fill="#e67e22">→ Ti 太短或阻力高</text>
+<text x="470" y="389" fill="#e67e22">→ 真正 ΔP ＜ Pinsp</text>
 </svg>
 </div>
 
 （自製示意圖）
 
-| 看到什麼 | 代表什麼 | 常見原因 |
+- **吸氣流速**：PC 一開始流速很大，肺越充越滿、壓力差越小 → 流速**越來越慢**；**吸氣末剛好回到 0** 代表 Ti 設得剛好
+- **吐氣流速**：吐氣末**一定要回到 0**；沒回到 0 就送下一口 → **auto-PEEP**（PC 下表現為 Vt 下降，而不是壓力上升）
+
+### PC 下的警訊：看 Vt，不是看壓力
+
+| 看到什麼 | 代表什麼 | 怎麼分、常見原因 |
 | --- | --- | --- |
-| **Ppeak 高、Pplat 正常**（兩者差很多） | **阻力**問題：氣卡在管子或氣道 | 痰、咬管、管子折到、bronchospasm |
-| **Ppeak 和 Pplat 都高** | **肺或胸壁變硬** | ARDS 惡化、**pneumothorax**、插太深（單側肺）、肚子脹、肥胖、人機對抗 |
-| **ΔP 高** | 每口把肺撐開太多 → 傷肺 | Vt 對這個 baby lung 太大、過度膨脹、airway closure（見總綱 4） |
+| **Vt 突然變小**、MV 下降、CO2 上升 | 同樣壓力吹不進去 → **阻力變大**或**順應性變差** | **阻力**（痰、咬管、管子折到、bronchospasm）：吸氣流速**慢慢降、吸氣末還沒到 0**、吐氣流速拖很長<br/>**順應性**（ARDS 惡化、**pneumothorax**、插太深、肚子脹、去復張）：吸氣流速**很快就掉到 0**、整個 Vt 變小 |
+| **Vt 突然變大** | 同樣壓力吹進更多氣 | **病人自己用力吸**（看 P0.1、ΔPocc、呼吸型態）、**肺變軟**（復張、抽完痰、翻身後）→ **降 Pinsp**，不然就是 volutrauma |
+| **Inspired Vt ≫ exhaled Vt** | **漏氣** | cuff 漏、管子位置、bronchopleural fistula |
+| **ΔP 高**（hold 量到的 Pplat − total PEEP ≥ 15） | 每口把肺撐開太多 | Pinsp 對這個 baby lung 太大、過度膨脹、airway closure（見總綱 4） |
+
+> [!danger] PC 的兩個警報一定要設
+> - **Vt 上限**：約 **8 mL/kg PBW**（病人自己用力吸或肺變軟時，Vt 會在你沒注意時衝高）
+> - **Vt／MV 下限**：抓痰塞、管子問題、pneumothorax（PC 下**壓力警報不會叫**）
 
 ### Vt 一定要用「身高」算
 
@@ -134,23 +173,35 @@ tags:
 
 → **==矮小、肥胖的女性最容易被打太大口==**（內專 107-037 的病人就是 150 cm、80 kg）
 
-### 血氣出來了：該調哪個旋鈕？
+#### PC mode：怎麼「瞄準」目標 Vt
+
+1. 先算 **目標 Vt ＝ 6 × PBW**（例：66 kg → 約 400 mL），寫在床頭或交班單
+2. **Pinsp 從約 10–15 開始**（Pinsp ＋ PEEP ≤ 30），Ti 約 1 秒
+3. 看幾口 **exhaled Vt**：
+   - 太大 → **Pinsp 每次降 2**
+   - 太小 → **Pinsp 每次加 2**，但 **Pinsp ＋ PEEP 不超過 30**、Pinsp 最好不超過 15
+4. 調到 Vt ≈ 目標後，按 **inspiratory／expiratory hold** 確認 **Pplat、ΔP**
+5. 💡 **為什麼 PC 下 Pinsp 就是「劑量」**：Vt ≈ Pinsp × compliance。肺越硬（compliance 越低），同樣的 Pinsp 吹進去越少 → **Pinsp 15 還吹不到 6 mL/kg，代表肺很硬，這時寧可接受較小的 Vt，也不要把 Pinsp 往上推**
+
+### 血氣出來了：該調哪個旋鈕？（PC mode）
 
 記住一個分工：
 
 > [!important] 氧合 vs 通氣，是兩組不同的旋鈕
 > - **氧合（PaO2、SpO2）**：調 **FiO2 和 PEEP**（兩個一起往上或往下）
-> - **通氣（PaCO2、pH）**：調 **RR**（Vt 在 ARDS 幾乎鎖在 6，不太動它來排 CO2）
+> - **通氣（PaCO2、pH）**：調 **RR**（Vt 在 ARDS 幾乎鎖在 6，PC 下也就是**不要靠加 Pinsp 來排 CO2**）
+> - ⚠️ **PC 特有**：**改 PEEP 時，如果 Pinsp 是「總壓力」型的機器，ΔP 會跟著變** → 加 PEEP 後 Vt 可能變小；改完 PEEP **一定回頭看 Vt**
 
-| 問題 | 先做什麼 | 注意 |
+| 問題 | 先做什麼（PC） | 注意 |
 | --- | --- | --- |
-| **SpO2 太低**（< 88–92%） | **FiO2 和 PEEP 一起往上加**（照下方對照表） | 先確認不是痰、管子、pneumothorax；P/F < 150 要想到**俯臥** |
+| **SpO2 太低**（< 88–92%） | **FiO2 和 PEEP 一起往上加**（照下方對照表） | 先看 **Vt 有沒有突然變小**（痰、管子、pneumothorax）；P/F < 150 要想到**俯臥** |
 | **SpO2 太高**（> 96%） | **先降 FiO2**（氧氣太多也有害），再慢慢降 PEEP | 目標 SpO2 92–96%（ARDSNet 原始目標 88–95%） |
-| **pH < 7.30、PaCO2 高** | **加 RR**（ARDSNet 上限 35） | **pH ≥ 7.20–7.25 可以接受**；不要為了排 CO2 把 Vt 加大 |
-| **pH < 7.15** 且 RR 已 35 | 才可以把 Vt 每次加 1 mL/kg | 考慮 bicarbonate、找原因 |
-| **pH > 7.45、PaCO2 低** | **降 RR**；Vt 若 > 6 mL/kg PBW 也降 Vt | 內專 113-034 就是這題 |
-| **Pplat > 30** | **Vt 每次降 1 mL/kg**（最低 4），**同時加 RR** 補回分鐘通氣量 | 先看 ΔP 和總綱 4 的三步驟 |
-| **Pplat < 25 且 Vt < 6** | Vt 每次加 1 mL/kg，到 Pplat > 25 或 Vt = 6 | — |
+| **pH < 7.30、PaCO2 高** | **加 RR**（上限約 35） | **pH ≥ 7.20–7.25 可以接受**；**不要為了排 CO2 把 Pinsp 加大**；RR 加了要看**吐氣流速還有沒有回到 0**（PC 下 auto-PEEP 會讓 Vt 偷偷變小，反而更排不掉 CO2） |
+| **pH < 7.15** 且 RR 已 35 | 才可以加 Pinsp，讓 Vt 每次多約 1 mL/kg | 考慮 bicarbonate、找原因；**先確認 Vt 不是因為痰塞或 auto-PEEP 而變小** |
+| **pH > 7.45、PaCO2 低** | **降 RR**；Vt 若 > 6 mL/kg PBW → **降 Pinsp** | 內專 113-034 就是這題（考題是 VC，PC 下對應的動作是降 Pinsp） |
+| **Pplat > 30 或 ΔP ≥ 15** | **Pinsp 每次降約 2**（讓 Vt 每次少約 1 mL/kg，最低 4），**同時加 RR** | 先看總綱 4 的三步驟 |
+| **Vt < 6 且 Pplat < 25** | Pinsp 每次加約 2，到 Vt = 6 或 Pplat 到 25–30 | — |
+| **Vt 一直超標，但 Pinsp 已經很低** | **病人自己在用力吸** → 不是調 Pinsp 能解決 | 照總綱 9：先找原因（痛、發燒、酸中毒、低血氧），再加深鎮靜，最後 NMBA |
 
 #### ARDSNet 低 PEEP／FiO2 對照表（初學者起步用）
 
@@ -166,6 +217,9 @@ tags:
 
 | 名詞 | 白話 |
 | --- | --- |
+| **Pinsp**（PC above PEEP、ΔPinsp） | PC 下每口在 PEEP 之上多推的壓力；被動病人時 ≈ ΔP |
+| **Ti** | 吸氣時間；PC 下決定壓力推多久 |
+| **Exhaled Vt（Vte）** | 每口實際吐出的量；PC 下 Vt 是結果，要一直看它 |
 | **P/F ratio** | PaO2 ÷ FiO2；**越低越嚴重**（≤ 300 輕、≤ 200 中、≤ 100 重） |
 | **S/F ratio** | SpO2 ÷ FiO2；沒有動脈血時用（SpO2 要 ≤ 97% 才準） |
 | **Recruitment／recruitability** | 把塌掉的肺泡重新打開／這個肺「能不能」被打開 |
@@ -206,23 +260,23 @@ tags:
 <div class="oc-q"><span class="oc-n">3</span><div><span class="oc-qt">剛插管：第一小時怎麼設？</span><small>指引給的是安全起點，下一步再個人化</small></div></div>
 <div class="oc-rx">
 <div class="oc-rxh">🫁 ARDS 呼吸器初始設定</div>
-<div class="oc-rr"><div class="oc-k k-b">模式</div><div class="oc-if">被動病人</div><div class="oc-drug"><b>VCV</b>（Vt 固定、可做吸氣末暫停隨時量 <b>Pplat、ΔP</b>）；PCV 在早期 ARDS 遇到強吸氣努力時 Vt 失控</div></div>
-<div class="oc-rr"><div class="oc-k k-r">Vt</div><div class="oc-if">潮氣容積</div><div class="oc-drug"><b>6 mL/kg PBW</b>（PBW：男 50＋0.91 ×〔身高 cm − 152.4〕；女 45.5＋0.91 ×〔身高 cm − 152.4〕）<br/>用<b>身高</b>算，不是實際體重</div></div>
-<div class="oc-rr"><div class="oc-k k-r">壓力</div><div class="oc-if">Pplat／ΔP</div><div class="oc-drug"><b>Pplat ≤ 30</b>（個人化目標 28–30）｜<b>ΔP（Pplat − total PEEP）&lt; 15</b>｜Pplat 在吸氣閉合後 <b>0.2–0.3 秒</b>讀；ΔP 要用<b>吐氣末閉合量的 total PEEP</b></div></div>
+<div class="oc-rr"><div class="oc-k k-b">模式</div><div class="oc-if">本院 PC</div><div class="oc-drug"><b>PC（A/C）</b>：設 <b>Pinsp、Ti 約 1 秒、RR、PEEP、FiO2</b>｜Vt 是結果 → <b>每次看 exhaled Vt</b>｜設 <b>Vt 上限警報約 8 mL/kg PBW</b>、Vt／MV 下限警報｜病人強吸氣努力時 Vt 會失控（見 9）</div></div>
+<div class="oc-rr"><div class="oc-k k-r">Vt</div><div class="oc-if">用 Pinsp 瞄準</div><div class="oc-drug">目標 <b>6 mL/kg PBW</b>（PBW：男 50＋0.91 ×〔身高 cm − 152.4〕；女 45.5＋0.91 ×〔身高 cm − 152.4〕），用<b>身高</b>算<br/><b>Pinsp 從 10–15 起</b>，每次 ±2 調到 exhaled Vt ≈ 目標；<b>Pinsp＋PEEP ≤ 30</b></div></div>
+<div class="oc-rr"><div class="oc-k k-r">壓力</div><div class="oc-if">Pplat／ΔP</div><div class="oc-drug"><b>Pplat ≤ 30</b>（個人化目標 28–30）｜<b>ΔP（Pplat − total PEEP）&lt; 15</b>｜PC 被動病人、吸氣末流速歸零 → <b>ΔP ≈ Pinsp</b>，但仍要按 <b>inspiratory／expiratory hold</b> 確認（流速沒歸零、auto-PEEP、病人用力都會讓兩者不同）</div></div>
 <div class="oc-rr"><div class="oc-k k-a">末壓</div><div class="oc-if">起點</div><div class="oc-drug">Low PEEP/FiO2 表，或依 P/F：<b>輕 5–10、中 10–15、重 &gt; 15</b>｜或 EXPRESS：往上加到 Pplat 28｜之後依 recruitability 調（見 6）</div></div>
 <div class="oc-rr"><div class="oc-k k-g">O2</div><div class="oc-if">目標</div><div class="oc-drug"><b>SpO2 92–96%</b>（或 90–95%）；&gt; 97% 會掩蓋惡化</div></div>
 <div class="oc-rr"><div class="oc-k k-g">CO2</div><div class="oc-if">RR</div><div class="oc-drug">調 RR 維持安全 pH；<b>permissive hypercapnia 可接受（pH &gt; 7.20–7.25）</b>；避免 CO2 劇烈變動（右心、ICP）</div></div>
 <div class="oc-rr"><div class="oc-k k-b">管路</div><div class="oc-if">死腔</div><div class="oc-drug">低 Vt 時用 <b>heated humidifier 取代 HME</b>，減少器械死腔</div></div>
-<div class="oc-rf"><b>不要</b>：用實際體重算 Vt｜看設定的 PEEP 算 ΔP（要用 total PEEP）｜把 SpO2 目標放在 &gt; 97%</div>
+<div class="oc-rf"><b>不要</b>：用實際體重算 Vt｜<b>設好 Pinsp 就不再看 Vt</b>｜為了排 CO2 加 Pinsp｜看設定的 PEEP 算 ΔP（要用 total PEEP）｜把 SpO2 目標放在 &gt; 97%</div>
 </div>
 
-<div class="oc-foot">💡 <b>白話</b>：ARDS 的肺是「只剩小孩大小的濕海綿」：每一口要小（6 mL/kg，用身高算）、肺泡壓要低（Pplat ≤ 30）、吐完氣留一點底壓（PEEP）不讓肺泡塌掉。氧氣夠用就好，CO2 稍高可以接受。</div>
+<div class="oc-foot">💡 <b>白話</b>：ARDS 的肺是「只剩小孩大小的濕海綿」：每一口要小（6 mL/kg，用身高算；PC 下就是把 Pinsp 調到吹出這個量）、肺泡壓要低（Pplat ≤ 30）、吐完氣留一點底壓（PEEP）不讓肺泡塌掉。氧氣夠用就好，CO2 稍高可以接受。</div>
 
 <div class="oc-q"><span class="oc-n">4</span><div><span class="oc-qt">ΔP ≥ 15：先別急著降 Vt</span><small>照順序排除，最後才動 Vt</small></div></div>
 <div class="oc-split three">
-<div class="oc-box a"><span class="oc-ans">① Airway closure？</span><br/>最多 <b>1/3</b> ARDS，<b>肥胖</b>特別常見<br/>低流速吹氣看壓力-時間曲線的轉折 → 找出 <b>AOP</b><br/>真正 ΔP ＝ <b>Pplat − AOP</b><br/>處置：<b>PEEP 設在 AOP 以上</b></div>
-<div class="oc-box r"><span class="oc-ans">② 過度膨脹？</span><br/>VCV 壓力波形吹氣末段<b>往上翹</b>（stress index &gt; 1）<br/>床邊：<b>持續輕壓胸部或腹部</b> → 若 <b>Pplat、ΔP 反而下降</b> → 過度膨脹<br/>處置：<b>降 PEEP</b>，甚至降 Vt</div>
-<div class="oc-box b"><span class="oc-ans">③ 才降 Vt</span><br/>可降到 <b>4 mL/kg PBW</b>（減死腔＋加 RR）<br/>算 <b>VI ＝ 4 × ΔP ＋ RR</b>：ΔP 每降 1 抵 RR 加 4 次<br/>反過來：6 mL/kg 時 ΔP ≤ 10 → 可放寬到 8 mL/kg</div>
+<div class="oc-box a"><span class="oc-ans">① Airway closure？</span><br/>最多 <b>1/3</b> ARDS，<b>肥胖</b>特別常見<br/>標準做法：<b>低流速 VC 吹氣</b>看壓力曲線轉折 → <b>AOP</b>；真正 ΔP ＝ <b>Pplat − AOP</b><br/><b>PC 下</b>：請 RT <b>短暫切 VC 量完再切回</b>；或做 <b>PEEP 遞減試驗</b>（固定 Pinsp，PEEP 每 2 往下）：Vt 在某個 PEEP 以下<b>突然掉</b> → 最低 PEEP 不要低於那裡<br/>處置：<b>PEEP 設在 AOP 以上</b></div>
+<div class="oc-box r"><span class="oc-ans">② 過度膨脹？</span><br/>（stress index 只能在 VC 定流速看，<b>PC 不適用</b>）<br/>床邊：<b>持續輕壓胸部或腹部</b><br/>VC：Pplat、ΔP 反而下降<br/><b>PC：同樣 Pinsp，exhaled Vt 反而變大</b>（肺變好吹）→ 過度膨脹<br/>處置：<b>降 PEEP</b>，甚至降 Pinsp</div>
+<div class="oc-box b"><span class="oc-ans">③ 才降 Vt（降 Pinsp）</span><br/>PC 下 <b>ΔP ≈ Pinsp</b> → 降 Pinsp 就是同時降 ΔP 和 Vt<br/>Vt 可降到 <b>4 mL/kg PBW</b>（減死腔＋加 RR）<br/>算 <b>VI ＝ 4 × ΔP ＋ RR</b>：ΔP 每降 1 抵 RR 加 4 次<br/>反過來：6 mL/kg 時 ΔP ≤ 10 → 可放寬到 8 mL/kg</div>
 </div>
 
 <div class="oc-foot">💡 <b>白話</b>：ΔP＝每一口把肺多撐開多少，越高越傷。但數字高不一定是肺被撐太大：可能是小氣道關起來了（PEEP 太低），也可能是 PEEP 太高把肺吹過頭。先找原因，最後才把每口氣再變小。</div>
@@ -241,7 +295,7 @@ tags:
 
 <div class="oc-q"><span class="oc-n">6</span><div><span class="oc-qt">PEEP 要不要再加？</span><small>先排除 airway closure，再估 recruitability；氧合變好不代表 PEEP 對</small></div></div>
 <div class="oc-split">
-<div class="oc-box g"><span class="oc-ans">R/I ratio（不需額外設備）</span><br/>PEEP 15 維持 10 分鐘 → RR 暫降 6–8 → 記錄吐氣 Vt → <b>單次呼吸內 PEEP 降到 5</b>（若 AOP &gt; 5 用 AOP）→ 量釋放的容積<br/><b>R/I &lt; 0.5</b>：可復張性低 → <b>PEEP 8–12</b>、避免 recruitment maneuver<br/><b>R/I 高</b>：較高 PEEP 可能有益、右心負擔小<br/>俯臥後 → <b>重新調 PEEP</b></div>
+<div class="oc-box g"><span class="oc-ans">R/I ratio（不需額外設備）</span><br/>PEEP 15 維持 10 分鐘 → RR 暫降 6–8 → 記錄吐氣 Vt → <b>單次呼吸內 PEEP 降到 5</b>（若 AOP &gt; 5 用 AOP）→ 量釋放的容積（<b>PC 下也能做</b>：病人要完全被動，用 hold 量 Pplat；不熟可請 RT 協助）<br/><b>PC 簡易版</b>：固定 Pinsp 做 PEEP 遞減，<b>Vt 最大的那一階＝順應性最好</b><br/><b>R/I &lt; 0.5</b>：可復張性低 → <b>PEEP 8–12</b>、避免 recruitment maneuver<br/><b>R/I 高</b>：較高 PEEP 可能有益、右心負擔小<br/>俯臥後 → <b>重新調 PEEP</b></div>
 <div class="oc-box r"><span class="oc-ans">氧合陷阱</span><br/>不可復張的肺加 PEEP → 過度膨脹 → <b>CO 下降 → shunt fraction 下降 → PaO2 假性變好</b>，但 <b>DO2 變差</b><br/>→ 看 PEEP 效果要<b>同時看 ΔP 與血行動力學</b><br/>PEEP 太高或太低都會 <b>↑ PVR、傷右心</b></div>
 </div>
 
@@ -250,7 +304,7 @@ tags:
 <div class="oc-q"><span class="oc-n">7</span><div><span class="oc-qt">血壓、液體、右心</span><small>右心保護優先；沒有低灌流就不給水</small></div></div>
 <div class="oc-split three">
 <div class="oc-box r"><span class="oc-ans">右心（acute cor pulmonale）</span><br/>中重度 ARDS 常見、與死亡相關<br/>氧合、PaCO2、PEEP、升壓劑惡化 → <b>放低心臟超音波門檻</b><br/>看 <b>RV/LV 舒張末面積比</b>、<b>TAPSE</b>、<b>室中膈矛盾運動</b></div>
-<div class="oc-box a"><span class="oc-ans">要給水嗎？</span><br/>必須<b>同時有</b>：<b>全身低灌流</b>（CRT、lactate 趨勢、尿量）＋<b>fluid responsiveness</b><br/>低 Vt 時 <b>PPV 假性偏低</b> → <b>Vt challenge</b>：6 → 8 mL/kg，<b>PPV 絕對值 ↑ ≥ 3.5%</b> → 有反應<br/>嚴重右心衰 → PPV <b>假性偏高</b>，更不要給水</div>
+<div class="oc-box a"><span class="oc-ans">要給水嗎？</span><br/>必須<b>同時有</b>：<b>全身低灌流</b>（CRT、lactate 趨勢、尿量）＋<b>fluid responsiveness</b><br/>低 Vt 時 <b>PPV 假性偏低</b> → <b>Vt challenge</b>：6 → 8 mL/kg（<b>PC：暫時加 Pinsp 到 Vt ≈ 8 mL/kg 約 1 分鐘</b>，量完調回），<b>PPV 絕對值 ↑ ≥ 3.5%</b> → 有反應<br/>嚴重右心衰 → PPV <b>假性偏高</b>，更不要給水</div>
 <div class="oc-box g"><span class="oc-ans">休克解除後</span><br/><b>保守／de-resuscitation</b>：利尿或 RRT 主動移除<br/>沒有前負荷依賴再脫水<br/>FACTT：保守組 7 天平衡約 0，寬鬆組約 +7 L</div>
 </div>
 
@@ -270,12 +324,12 @@ tags:
 
 <div class="oc-q"><span class="oc-n">9</span><div><span class="oc-qt">鎮靜、自主呼吸、準備脫離</span><small>病人的努力是呼吸器看不到的那一半肺應力</small></div></div>
 <div class="oc-split three">
-<div class="oc-box r"><span class="oc-ans">努力過度</span><br/><b>P0.1 ≥ 3.5–4（輔助通氣 ≥ 4–5）cmH2O</b><br/><b>ΔPocc 比 −20 cmH2O 更負</b><br/>（用 opioid 時可能沒有呼吸急促）<br/>先矯正：低血氧、高碳酸、酸中毒、發燒、疼痛、焦慮、去復張、不同步<br/>再調呼吸器（流速、吸氣時間、FiO2、PEEP）→ 才加深鎮靜 → 最後 NMBA</div>
+<div class="oc-box r"><span class="oc-ans">努力過度</span><br/><b>P0.1 ≥ 3.5–4（輔助通氣 ≥ 4–5）cmH2O</b><br/><b>ΔPocc 比 −20 cmH2O 更負</b><br/>（用 opioid 時可能沒有呼吸急促）<br/><b>PC 線索</b>：<b>Pinsp 不高但 Vt 一直超標</b>；hold 量到 <b>Pplat 比 Ppeak 還高</b><br/>先矯正：低血氧、高碳酸、酸中毒、發燒、疼痛、焦慮、去復張、不同步<br/>再調呼吸器（PC：<b>rise time</b>、吸氣時間、FiO2、PEEP）→ 才加深鎮靜 → 最後 NMBA</div>
 <div class="oc-box g"><span class="oc-ans">努力不足</span><br/><b>P0.1、ΔPocc 低</b>，<b>PMI 負值</b>（Pplat &lt; peak）<br/>波形看到無效努力、睡眠時無呼吸<br/>→ <b>減少支持與鎮靜</b>、矯正鹼血症<br/>降 PS 後 RR 上升 ≠ 不耐受（那是病人真正的速率）</div>
 <div class="oc-box b"><span class="oc-ans">鎮靜原則</span><br/>目標是<b>呼吸驅動與努力</b>，不是 RASS<br/><b>Propofol 優於 BZD</b><br/>Opioid：抑制 RR 但增強吐氣肌 → 吸氣努力反而變大<br/><b>Reverse triggering</b> 沒有傷害性力學 → 可試轉輔助通氣</div>
 </div>
 
-<div class="oc-foot">💡 <b>白話</b>：病人自己吸氣的力量，呼吸器螢幕看不到，但一樣會傷肺。用 P0.1、ΔPocc 兩個按鈕量出來：太用力 → 先找原因再壓下來；太不用力 → 減少鎮靜和支持，準備脫離。</div>
+<div class="oc-foot">💡 <b>白話</b>：病人自己吸氣的力量，呼吸器螢幕看不到，但一樣會傷肺。PC 下更要小心：機器只鎖壓力、不鎖量，病人一用力，Vt 就跟著衝高。用 P0.1、ΔPocc 兩個按鈕量出來：太用力 → 先找原因再壓下來；太不用力 → 減少鎮靜和支持，準備脫離。</div>
 
 <div class="oc-q"><span class="oc-n">10</span><div><span class="oc-qt">特殊族群：同樣的數字，不同意義</span></div></div>
 <div class="oc-check">
@@ -297,38 +351,51 @@ tags:
 > [!example] 情境
 > 65 歲男性，**170 cm、80 kg**，嚴重 CAP，HFNC 60 L/min、FiO2 0.8 下 SpO2 88%、RR 36、很喘 → 決定插管。
 
-**Step 1｜設定呼吸器**
-- PBW ＝ 50 ＋ 0.91 ×（170 − 152.4）≈ **66 kg** → Vt **6 × 66 ≈ 400 mL**
-- Mode **VC**、RR **20**、FiO2 **0.8**
+**Step 1｜設定呼吸器（PC mode）**
+- PBW ＝ 50 ＋ 0.91 ×（170 − 152.4）≈ **66 kg** → **目標 Vt 6 × 66 ≈ 400 mL**（寫在床頭）
+- Mode **PC**、RR **20**、Ti **1.0 秒**、FiO2 **0.8**
 - PEEP：查對照表，FiO2 0.8 → **PEEP 14**
-- 💡 為什麼不用 80 kg 算？會變成 480 mL ≈ 7.3 mL/kg PBW，已經超過目標
+- **Pinsp 先給 14** → 看幾口 exhaled Vt：約 **350 mL**（偏少）→ **Pinsp 加到 16** → Vt 約 **400 mL** ✅
+- 警報：**Vt 上限約 530 mL**（8 mL/kg PBW）、MV 下限
+- 💡 為什麼不用 80 kg 算？目標會變成 480 mL ≈ 7.3 mL/kg PBW，你會一直把 Pinsp 往上加去「追」一個太大的 Vt
+- 💡 順便估 compliance：400 ÷ 16 ≈ **25 mL/cmH2O**（很硬的肺）
 
-**Step 2｜1 小時後：按兩個暫停鍵、抽血氣**
-- Inspiratory hold：**Pplat 30**；expiratory hold：**total PEEP 14**（沒有 auto-PEEP）
-- **ΔP ＝ 30 − 14 ＝ 16**（≥ 15，偏高）
+**Step 2｜1 小時後：按兩個暫停鍵、看流速波形、抽血氣**
+- 流速波形：吸氣末**有回到 0**、吐氣末**有回到 0** → Pplat 應該 ≈ Ppeak、沒有 auto-PEEP
+- Inspiratory hold：**Pplat 30**（＝16 ＋ 14，符合預期）；expiratory hold：**total PEEP 14**
+- **ΔP ＝ 30 − 14 ＝ 16**（≥ 15，偏高）→ PC 被動病人，**ΔP 就是你設的 Pinsp**
 - ABG：pH 7.31、PaCO2 50、**PaO2 64** → **P/F ＝ 64 ÷ 0.8 ＝ 80**（重度）
 - 💡 判讀：氧合很差（重度 ARDS）、CO2 稍高但 pH 可接受、ΔP 偏高
 
 **Step 3｜ΔP 高：照總綱 4 的順序**
-1. Airway closure？低流速看壓力曲線沒有明顯轉折 → 不像
-2. 過度膨脹？**輕壓胸部 → Pplat 反而降到 28** → **有過度膨脹** → 先把 **PEEP 降到 12**
-3. 重新量：Pplat 28、PEEP 12 → **ΔP 16**，仍高 → **Vt 降到 5 mL/kg（330 mL）**、**RR 加到 24**
-- 再量：Pplat 26 → **ΔP 14** ✅
+1. Airway closure？請 RT 短暫切 VC 低流速吹一口，壓力曲線沒有明顯轉折 → 不像（量完切回 PC）
+2. 過度膨脹？**Pinsp 固定 16，輕壓胸部 → exhaled Vt 反而從 400 變 440** → 同樣壓力吹進更多＝肺變好吹 → **有過度膨脹** → 先把 **PEEP 降到 12**
+   - ⚠️ 降 PEEP 時，如果你的機器 Pinsp 是「總壓力」型，ΔP 會自動變大 → 確認 **Pinsp（PEEP 以上）仍是 16**
+3. 重新量：Pplat 28、PEEP 12 → **ΔP 16**，仍高 → **Pinsp 降到 14** → Vt 約 **340 mL（≈ 5 mL/kg）**、**RR 加到 24**
+- 再量：Pplat 26 → **ΔP 14** ✅；RR 加了以後再看一次**吐氣流速有沒有回到 0**
 - 💡 划不划算：VI ＝ 4 × ΔP ＋ RR，從 4 × 16 ＋ 20 ＝ **84** → 4 × 14 ＋ 24 ＝ **80**，有變好
 - 💡 降 PEEP 後 SpO2 掉了一點，不代表錯了：過度膨脹時 PaO2 常常是「假性好看」
 
 **Step 4｜接下來 12–24 小時**
-- ABG：pH 7.27、PaCO2 56 → 可接受（**> 7.20–7.25**），不硬拉 CO2
+- ABG：pH 7.27、PaCO2 56 → 可接受（**> 7.20–7.25**），**不加 Pinsp 去拉 CO2**
 - 優化後 FiO2 0.7、PEEP 12，**P/F 仍 < 150** → **開始俯臥，每次 ≥ 16 小時**
-- 病人一直和機器打架、氧合越來越差 → **cisatracurium 約 48 小時**（要先深度鎮靜）
-- 翻身後 → **重新調一次 PEEP**
+- 病人一直和機器打架、**Pinsp 14 但 Vt 一直衝到 500–550 mL**（病人自己用力吸）、氧合越來越差 → 先處理痛、發燒、酸中毒 → 加深鎮靜 → **cisatracurium 約 48 小時**（要先深度鎮靜）
+- 翻身後 → 胸壁變硬、肺的分布改變 → **Vt 會跟著變，重新看 Vt、重新調一次 PEEP 和 Pinsp**
 - 💡 第一次趴了氧合沒什麼改善 → **不要放棄**，PROSEVA 的好處不靠第一次的氧合反應
+
+**Step 4.5｜半夜護理師打電話：「Vt 變好小」**
+- Pinsp、PEEP 沒動，但 **exhaled Vt 從 340 掉到 220 mL**、MV 下降、SpO2 掉到 86%
+- PC 下**壓力警報不會叫**，只有 Vt／MV 警報會叫 → 這就是為什麼要設下限警報
+- 看流速波形：吸氣流速**慢慢降、吸氣末還沒回到 0**、吐氣流速拖很長 → **阻力問題** → 抽痰抽出一大塊痰 → Vt 回到 340 ✅
+- 如果流速**很快就掉到 0**、整個 Vt 變小 → 想**順應性**問題：**pneumothorax**（聽診、超音波）、管子滑進右主支氣管、肚子脹
+- 💡 **千萬不要**看到 Vt 變小就直接加 Pinsp：痰塞解除那一刻，Vt 會一口氣衝很大
 
 **Step 5｜血壓與液體**
 - 開始俯臥時 MAP 60、lactate 3.5 → 有低灌流
-- Vt 6 時 PPV 只有 6%（低 Vt 會讓 PPV 假性偏低）→ **Vt challenge**：暫時 6 → 8 mL/kg，PPV 升到 11%（**↑ 5% ≥ 3.5%**）→ 有 fluid responsiveness → 給 bolus
+- Vt 6 時 PPV 只有 6%（低 Vt 會讓 PPV 假性偏低）→ **Vt challenge（PC 版）**：暫時把 **Pinsp 加到 Vt ≈ 530 mL**（約 8 mL/kg），**1 分鐘**後 PPV 升到 11%（**↑ 5% ≥ 3.5%**）→ 有 fluid responsiveness → **Pinsp 立刻調回** → 給 bolus
 - 心臟超音波：RV 不大、TAPSE 正常
 - 第 3 天休克解除 → **開始利尿，目標中性到負平衡**
+- 💡 肺水減少、肺變軟後，**同樣的 Pinsp 會吹出更大的 Vt** → 每天看 Vt，必要時降 Pinsp
 
 **Step 6｜類固醇**
 - 嚴重 CAP → **hydrocortisone 200 mg/d 持續輸注**（入 ICU 24 h 內開始）
@@ -336,7 +403,7 @@ tags:
 
 **Step 7｜好轉後**
 - 回仰臥 4 小時後 P/F ≥ 150、PEEP ≤ 10、FiO2 ≤ 0.6 → 停止俯臥
-- 停 NMBA、減鎮靜，看到 **reverse triggering** 且沒有傷害性力學 → 試轉 PS
+- 停 NMBA、減鎮靜，看到 **reverse triggering** 且沒有傷害性力學（Vt 沒有衝高、沒有 breath stacking）→ 試轉 PS
 - 轉 PS 後量 **P0.1 2.5、ΔPocc −12** → 努力適中 ✅；如果 P0.1 ≥ 4–5 或 ΔPocc 比 −20 更負 → 先找原因（痛、發燒、酸中毒、去復張）
 
 （自編教學案例，數字為示意）
@@ -546,6 +613,16 @@ tags:
 | 監測 | 加短暫吸氣末暫停 → 隨時量 **Pplat、ΔP**；暫停還能改善 CO2 排除且不增加 auto-PEEP | 吸氣末仍有流速時，設定壓力 ≠ 真正 ΔP |
 | 其他 | 固定流速可縮短吹氣時間，高 RR 時減少動態過度充氣 | 較少 **flow starvation**，**脫離期**可能有利 |
 
+（以上依原文整理；原文作者偏好 VCV）
+
+> [!info] 🫁 本院只用 PC：證據上可以，但要補上 PC 的三個弱點
+> - **證據**：PCV vs VCV 在 ALI／ARDS 的 RCT（3 篇、1089 人）**不足以證明哪個模式死亡率較低**（Cochrane 2015）；生理與系統性回顧也看不出兩者在氣體交換、力學上有一致差異（Rittayamai, *Chest* 2015）→ **重點是 Vt 與 ΔP 有沒有守住，不是模式**
+> - **PC 的優點**：壓力被鎖住，**Pplat 不容易超過設定**（被動病人時 ΔP ≈ Pinsp，等於直接設 ΔP）；遞減流速較少 flow starvation
+> - **PC 的三個弱點與對策**：
+>   1. **Vt 不保證** → 肺變好、病人用力時 **Vt 偷偷變大** → **每次看 exhaled Vt＋設 Vt 上限警報**
+>   2. **壓力警報抓不到問題**（痰塞、pneumothorax 時只會 Vt 變小）→ **設 Vt／MV 下限警報**
+>   3. **病人用力時，真正的肺應力 ＞ 設定壓力**（呼吸器看不到肌肉的力）→ 看 **P0.1、ΔPocc**，hold 量到 Pplat > Ppeak 就是警訊（見第 16 節）
+
 #### 控制通氣期間監測什麼
 
 - **Vt、RR、total PEEP、Pplat、ΔP**
@@ -564,14 +641,16 @@ tags:
    - PEEP 設在 **airway opening pressure（AOP）** 以下 → **absorption atelectasis**
    - 此時真正 **ΔP ＝ Pplat − AOP**
    - 找 AOP：**低流速吹氣**的壓力-時間曲線出現**斜率突然轉折**；一般流速下也可從初期壓力上升型態懷疑
+   - 🫁 **PC 下**：這個測量需要 **VC 定流速**；可請 RT **短暫切 VC 量完再切回**（只是量，不是改通氣策略）；若不切模式，可用**固定 Pinsp 的 PEEP 遞減試驗**粗估：Vt 在某個 PEEP 以下突然掉 → 最低 PEEP 不要低於那裡（實務替代，不等於 AOP）
    - 處置：**PEEP 設在 AOP 或以上**
 2. **Overdistension**
    - 沒有 airway closure 時，ΔP 高＝肺應力真的大
    - 可復張者加 PEEP 可能改善；其他人過度膨脹才是元凶
-   - 線索：VCV 固定流速時壓力波形**吹氣末段往上翹**（**stress index > 1**）
+   - 線索：VCV 固定流速時壓力波形**吹氣末段往上翹**（**stress index > 1**）；**PC 是遞減流速，stress index 不能用**
    - **==床邊輕壓胸部或腹部==**：正常應讓氣道壓上升；**若 Pplat、ΔP 反而下降** → 過度膨脹（暫時降低肺容積緩解了過度膨脹）→ **降 PEEP，甚至降 Vt**
+   - 🫁 **PC 下怎麼看**：Pinsp 固定，輕壓胸腹 → **exhaled Vt 反而變大**（同樣壓力吹進更多＝順應性變好）→ 同樣代表過度膨脹（依同一生理推論；原文以 VC 描述）
    - 仰臥相對於半坐臥會降低肺容積，可能有類似效果
-3. **最後才降 Vt**
+3. **最後才降 Vt**（🫁 PC：**降 Pinsp**，ΔP 與 Vt 一起下降）
    - 要提高 RR 維持肺泡通氣，但會**惡化動態過度充氣、增加 auto-PEEP**、提高 **VD/Vt**
 
 #### Ventilation intensity
@@ -631,6 +710,17 @@ tags:
 | **< 0.5** | 可復張性有限 | **低到中等 PEEP（8–12）**，**避開 recruitment maneuver**（氣壓傷、血行動力學不穩） |
 | 高 | 較高 PEEP 可能改善肺保護、對右心影響小 | 再用其他方法優化 PEEP |
 
+- 🫁 **PC 下做 R/I**：關鍵步驟是「單次呼吸 PEEP 下降時量吐氣容積」和「用 hold 量 Pplat」，病人**完全被動**時在 PC 也能做；不熟悉時請 RT 協助
+
+> [!tip] 🫁 PC 最順手的床邊工具：固定 ΔP 的 PEEP 試驗
+> - 原理：PC 被動病人 **ΔP ≈ Pinsp 固定** → **Vt ÷ Pinsp ＝ compliance**，螢幕上的 Vt 直接反映肺好不好吹
+> - 做法：**Pinsp 固定**（例如 14），PEEP 從較高（例如 16–18）**每 2 往下降**，每階等幾分鐘、記錄 **exhaled Vt、SpO2、血壓**
+> - 解讀：
+>   - **Vt 最大的那一階**＝順應性最好 → PEEP 可設在這一階或上一階（decremental PEEP 的常見做法）
+>   - PEEP 往上加 Vt **反而變小** → 過度膨脹
+>   - PEEP 往下降到某階 Vt **突然掉** → 開始塌陷（或 airway closure）
+> - 限制：PEEP 調整的試驗（例如依 compliance 選 PEEP）**沒有證實降死亡**；ART 試驗把「recruitment maneuver＋依 compliance 選 PEEP」合在一起，結果死亡增加 → **不要先做高壓 recruitment**，只做溫和的 PEEP 階梯，並盯著血壓與右心
+
 - 目標不變：足夠 PEEP 防塌陷、維持復張，同時**不惡化過度膨脹、死腔、低血壓或右心**
 - **俯臥後最佳 PEEP 可能改變 → 翻身後重新調**
 
@@ -665,6 +755,7 @@ tags:
 - 給水要**兩個條件都成立**：**全身低灌流**（微循環 CRT、lactate 趨勢、尿量）＋**fluid responsiveness**
 - **PPV 陷阱**：
   - 低 Vt、低順應性時 PPV **假性偏低** → 做 **Vt challenge**：Vt 從 6 暫時升到 8 mL/kg PBW，**PPV 絕對值上升 ≥ 3.5%** → 有反應
+    - 🫁 **PC 下**：暫時加 Pinsp 到 exhaled Vt ≈ 8 mL/kg PBW，約 1 分鐘後量 PPV，**量完立刻調回**；PPV 本身也要求病人**完全被動、規則心律**
   - **嚴重右心衰**時 PPV **假性偏高** → 更不該給水（惡化心室互賴、降低 CO）
 - 詳細 fluid responsiveness → [[critical-care/icu-book/icu-11-fluid-management|ICU Book 11｜輸液管理]]
 
@@ -900,7 +991,7 @@ tags:
 
 1. **先處理可逆原因**：低血氧、高碳酸、代謝性酸中毒、疼痛、焦慮、發燒
 2. **再調呼吸器**：
-   - 提高吸氣流速緩解 flow starvation（但可能縮短吹氣時間、促成 double triggering）
+   - 提高吸氣流速緩解 flow starvation（但可能縮短吹氣時間、促成 double triggering）；🫁 **PC 下**流速由壓力決定，對應的旋鈕是**縮短 rise time**；但 PC 給的流速是「病人要多少給多少」→ **病人越用力，Vt 越大**，這時加鎮靜或降驅動才是重點
    - 調吸氣時間、改遞減流速、改 cycling 條件 → 減少早期切換與 double triggering
    - **提高 FiO2** 在某些人可降低驅動（即使沒有明顯低血氧）
    - **重新評估 PEEP**：去復張會放大驅動；較高 PEEP 伴隨較好順應性時可降低努力
@@ -1078,7 +1169,9 @@ tags:
 > [!tip] Pearl
 > - Vt 用**身高算 PBW**；6 mL/kg 時還要看 **ΔP < 15**
 > - ΔP 用 **total PEEP**（吐氣末閉合），Pplat 在閉合後 **0.2–0.3 秒**讀
-> - **輕壓胸腹 → Pplat 下降＝過度膨脹**（不花錢的床邊測試）
+> - **輕壓胸腹 → Pplat 下降（VC）／Vt 變大（PC）＝過度膨脹**（不花錢的床邊測試）
+> - 🫁 **PC 下 Pinsp 就是 ΔP 的旋鈕**：被動病人 ΔP ≈ Pinsp → **Pinsp 最好 ≤ 15、Pinsp＋PEEP ≤ 30**，再看 Vt 有沒有 ≈ 6 mL/kg
+> - 🫁 **PC 的 Vt 是結果**：肺變好、翻身後、病人用力 → Vt 變大；痰塞、PNX、auto-PEEP → Vt 變小
 > - **R/I < 0.5 → PEEP 8–12**、避免 recruitment
 > - **PROSEVA 三要素**：對的病人（P/F < 150、已優化）、對的時機（插管後早期）、對的劑量（≥ 16 h）
 > - **ACURASYS vs ROSE**：差在對照組有沒有深度鎮靜
@@ -1088,6 +1181,9 @@ tags:
 
 > [!warning] Pitfall
 > - 用**實際體重**設 Vt（肥胖、矮小女性特別危險）
+> - 🫁 PC 下**設好 Pinsp 就不再看 Vt**；沒設 **Vt 上限／下限警報**
+> - 🫁 PC 下 Vt 變小就**直接加 Pinsp**（先找痰、管子、PNX、auto-PEEP）；為了排 CO2 加 Pinsp
+> - 🫁 「總壓力」型 Pinsp 的機器，**改 PEEP 忘了 ΔP 會跟著變**
 > - 看到 ΔP 高**直接降 Vt**，沒先排除 airway closure 與過度膨脹
 > - **只看氧合**判斷 PEEP 好不好（過度膨脹會讓 PaO2 假性變好）
 > - SpO2 目標設 > 97%
@@ -1307,6 +1403,7 @@ tags:
 >
 > **重點**：
 > - Vt 600 mL ≈ **10 mL/kg**，遠超過保護範圍（依身高的 PBW 通常更低）
+> - 🫁 本院 PC mode 對應的動作：**降 Pinsp** 讓 exhaled Vt 回到約 6 mL/kg PBW
 > - pH 7.34、PaCO2 51 是可接受的 **permissive hypercapnia** → 不用加 RR
 > - PaO2 72 不宜降 FiO2 或 PEEP
 
@@ -1323,6 +1420,7 @@ tags:
 > - 問題是**低血氧**（P/F ≈ 65，重度），FiO2 已 0.85 但 **PEEP 只有 6** → 依 PEEP/FiO2 表應搭配較高 PEEP
 > - PaCO2 41 通氣尚可，不需調 RR；PIP 20 不高，不需降 Vt
 > - 加吸氣壓力會增加 Vt 與 ΔP，不是改善氧合的首選
+> - 🫁 PC 小提醒：PEEP 從 6 往上加時，若機器的 Pinsp 是「總壓力」型，ΔP 會被吃掉、Vt 變小 → 加完 PEEP 要回頭看 Vt
 
 > [!note]- 113-034、114-032｜VC mode，Vt 560 mL（80 kg），pH 7.47、PaCO2 31：該調哪個？
 > **情境**：70 歲男性、體重 80 kg，ARDS，VC mode
@@ -1337,14 +1435,15 @@ tags:
 > - **呼吸性鹼中毒** → 分鐘通氣量過多
 > - Vt 560 mL 以實際體重算是 7 mL/kg，但要用 **PBW**（依身高），一般身高的 70 歲男性 PBW 低於 80 kg → 很可能 **> 8 mL/kg PBW**
 > - 降 Vt 同時符合肺保護並矯正過度通氣；氧合尚可不需動 FiO2、PEEP
+> - 🫁 本院 PC mode 對應的動作：**降 Pinsp**（Vt 跟著變小）
 
 ### 模擬題
 
 > [!question]- 模擬題 1（點開作答）
-> 一位 ARDS 病人插管第 2 天，VC mode：Vt 6 mL/kg PBW、PEEP 14、Pplat 31、FiO2 0.5、SpO2 95%。下列處置何者**最適當**？
+> 一位 ARDS 病人插管第 2 天，**PC mode**（被動、無自主呼吸）：Pinsp 17（PEEP 以上）、PEEP 14、FiO2 0.5、SpO2 95%，exhaled Vt 約 6 mL/kg PBW；吸氣末流速有回到 0。下列處置何者**最適當**？
 >
-> (A) Pplat 超過 30，立即把 Vt 降到 4 mL/kg
-> (B) 先做吐氣末閉合確認 total PEEP，並在持續輕壓胸腹時觀察 Pplat 變化
+> (A) ΔP 約 17，立即把 Pinsp 降到 Vt 4 mL/kg
+> (B) 先做吐氣末閉合確認 total PEEP，並在持續輕壓胸腹時觀察 exhaled Vt 的變化
 > (C) 做 40 cmH2O 持續 40 秒的 recruitment maneuver，再把 PEEP 加到 18
 > (D) 因為 SpO2 不錯，表示 PEEP 14 是最佳設定
 > (E) 開始 inhaled nitric oxide 降低 PVR
@@ -1352,8 +1451,9 @@ tags:
 > > [!success]- 答案與詳解
 > > **答案：(B)**
 > >
-> > - ΔP 用 **total PEEP** 算；**輕壓胸腹若 Pplat、ΔP 反而下降 → 過度膨脹** → 應**降 PEEP**，而不是直接降 Vt
-> > - (A) 降 Vt 是最後一步，要先排除 airway closure 與過度膨脹
+> > - 被動、吸氣末流速歸零 → Pplat ≈ 17 ＋ 14 ＝ 31、ΔP ≈ 17（偏高）；但 ΔP 要用 **total PEEP** 算，先確認有沒有 auto-PEEP
+> > - PC 下**輕壓胸腹若 exhaled Vt 反而變大**（同樣壓力吹進更多）→ **過度膨脹** → 應先**降 PEEP**，而不是直接降 Pinsp
+> > - (A) 降 Vt（降 Pinsp）是最後一步，要先排除 airway closure 與過度膨脹
 > > - (C) 持續高壓 recruitment maneuver 屬「避免」（ART 死亡增加）
 > > - (D) 氧合好不代表 PEEP 對：過度膨脹讓 CO 下降，PaO2 可能假性改善
 > > - (E) iNO 只在致命低血氧短暫使用
@@ -1399,4 +1499,6 @@ tags:
 - Daoud T, Villar J, Annane D. Corticosteroids in ARDS: old controversies, new insights, and future directions. *Intensive Care Med*. 2026.（老師補充）
 - Lassola S, Cipulli F, Balzani E, et al. ARDS management in trauma patients. *Intensive Care Med*. 2026. doi:10.1007/s00134-026-08581-5（老師補充）
 - Schippers JR, Bogaard HJ, Aman J. Measuring and managing pulmonary edema in ARDS: a narrative review. *Crit Care*. 2026;30:258.（老師補充）
+- Chacko B, Peter JV, Tharyan P, John G, Jeyaseelan L. Pressure-controlled versus volume-controlled ventilation for acute respiratory failure due to acute lung injury (ALI) or acute respiratory distress syndrome (ARDS). *Cochrane Database Syst Rev*. 2015;(1):CD008807. doi:10.1002/14651858.CD008807.pub2（PC mode 段落）
+- Rittayamai N, Katsios CM, Beloncle F, Friedrich JO, Mancebo J, Brochard L. Pressure-controlled vs volume-controlled ventilation in acute respiratory failure: a physiology-based narrative and systematic review. *Chest*. 2015;148(2):340–355. doi:10.1378/chest.14-3169（PC mode 段落）
 - 內專考題：[內專刷題網站](http://imboard.dirty-wolf.com/)（105-029、105-040、107-027、107-037、108-026、108-027、109-029、109-039、111-025、111-033、112-025、112-033、113-024、113-034、114-032、114-074）
