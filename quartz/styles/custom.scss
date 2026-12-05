@@ -1181,3 +1181,16 @@ $cat-icons: (
   max-width: 100%;
 }
 .page > #quartz-body > .top-header { overflow: hidden; }
+
+// 首頁：沒有右欄，內容往右延伸
+@media all and (min-width: 1200px) {
+  body[data-slug="index"] .page > #quartz-body {
+    & > .center { grid-column: 2 / 4; box-sizing: border-box; padding-right: 2rem; }
+    & > .sidebar.right { display: none; }
+  }
+}
+
+// 首頁桌機版：頂端已有分類列與分類卡片，左側分類清單收起來
+@media all and (min-width: 801px) {
+  body[data-slug="index"] .sidebar.left .explorer { display: none; }
+}

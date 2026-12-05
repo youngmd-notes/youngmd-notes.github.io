@@ -80,7 +80,6 @@ function toggleFolder(evt: MouseEvent) {
 }
 
 // 把「中文 English」拆成兩段，側欄可分別排版（中文為主、英文小字）
-const CJK = /[\u3400-\u9fff\uf900-\ufaff]/
 const NON_EN = /[\u3000-\u9fff\uf900-\ufaff\uff00-\uffef]/
 function setBilingualLabel(el: HTMLElement, name: string) {
   el.textContent = ""

@@ -11,6 +11,7 @@ import ClinicalCalc from "./ClinicalCalc"
 import QuizMode from "./QuizMode"
 import InstallApp from "./InstallApp"
 import TopNav from "./TopNav"
+import HomeDashboard from "./HomeDashboard"
 import OrigFig from "./OrigFig"
 import Head from "./Head"
 import PageTitle from "./PageTitle"
@@ -44,6 +45,7 @@ export {
   QuizMode,
   InstallApp,
   TopNav,
+  HomeDashboard,
   OrigFig,
   Head,
   PageTitle,
