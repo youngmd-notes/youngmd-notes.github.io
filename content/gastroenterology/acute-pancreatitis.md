@@ -772,6 +772,7 @@ flowchart TB
 - [[gastroenterology/abnormal-liver-tests/liver-4-others|肝功能異常④：Pancreatic cancer]]：無痛性黃疸與胰臟腫瘤的影像選擇
 - [[nephrology/calcium-phosphate-disorders|鈣磷鎂異常]]：hypercalcemia 是 AP 病因；AP 會造成 hypocalcemia（JSS 的 Ca ≤ 7.5 mg/dL）
 - [[endocrinology/dka-hhs|DKA 與 HHS]]：AP 是 DKA 誘因之一；DKA 腹痛要和 AP 鑑別
+- [[critical-care/icu-nutrition|重症營養]]：ICU 的 EN 時機、劑量，EN 優於 TPN
 
 ## 參考資料
 

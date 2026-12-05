@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **427 次考題**，分布在 **34 篇筆記、143 個考點**。
+目前共整理 **432 次考題**，分布在 **35 篇筆記、147 個考點**。
 
 ## 最常考的考點
 
@@ -113,6 +113,7 @@ title: 內專考點總覽
 | [[infectious-disease/influenza-idsa/flu-exam#抗病毒藥物與預防性投藥\|抗病毒藥物與預防性投藥]] | [[infectious-disease/influenza-idsa/flu-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 106、109 |
 | [[gastroenterology/acute-pancreatitis#處置\|處置]] | [[gastroenterology/acute-pancreatitis#🎯 內專考點\|急性胰臟炎 Acute Pancreatitis]] | 2 | 106、109 |
 | [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-exam#解毒劑配對\|解毒劑配對]] | [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-exam#🎯 內專考點\|④內專考點 Board Exam Review]] | 2 | 107、109 |
+| [[critical-care/icu-nutrition#EN 優於 TPN\|EN 優於 TPN]] | [[critical-care/icu-nutrition#🎯 內專考點\|重症營養 Nutrition for Critically Ill Patients]] | 2 | 106、109 |
 | [[gastroenterology/abnormal-liver-tests/liver-exam#Hyperbilirubinemia 與 Gilbert\|Hyperbilirubinemia 與 Gilbert]] | [[gastroenterology/abnormal-liver-tests/liver-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 107、108 |
 | [[critical-care/ards#定義\|定義]] | [[critical-care/ards#🎯 內專考點\|急性呼吸窘迫症候群 Acute Respiratory Distress Syndrome (ARDS)]] | 2 | 105、108 |
 | [[infectious-disease/influenza-idsa/flu-exam#禽流感與新型 A 型流感\|禽流感與新型 A 型流感]] | [[infectious-disease/influenza-idsa/flu-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 104、106 |
@@ -123,6 +124,7 @@ title: 內專考點總覽
 | [[infectious-disease/infectious-diarrhea-idsa/dia-exam#阿米巴\|阿米巴]] | [[infectious-disease/infectious-diarrhea-idsa/dia-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 1 | 114 |
 | [[gastroenterology/acute-pancreatitis#病因\|病因]] | [[gastroenterology/acute-pancreatitis#🎯 內專考點\|急性胰臟炎 Acute Pancreatitis]] | 1 | 114 |
 | [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-exam#擇期處置前後的 DOAC\|擇期處置前後的 DOAC]] | [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-exam#🎯 內專考點\|④內專考點 Board Exam Review]] | 1 | 114 |
+| [[critical-care/icu-nutrition#Thiamine\|Thiamine]] | [[critical-care/icu-nutrition#🎯 內專考點\|重症營養 Nutrition for Critically Ill Patients]] | 1 | 114 |
 | [[nephrology/calcium-phosphate-disorders#低血鈣\|低血鈣]] | [[nephrology/calcium-phosphate-disorders#🎯 內專考點\|鈣磷鎂異常 Calcium, Phosphate and Magnesium Disorders]] | 1 | 113 |
 | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#嚴重下消化道出血\|嚴重下消化道出血]] | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#🎯 內專考點\|③內專考點 Board Exam Review]] | 1 | 113 |
 | [[nephrology/hemodialysis-emergencies#透析中低血壓\|透析中低血壓]] | [[nephrology/hemodialysis-emergencies#🎯 內專考點\|血液透析急症 Hemodialysis Emergencies]] | 1 | 111 |
@@ -133,6 +135,7 @@ title: 內專考點總覽
 | [[nephrology/calcium-phosphate-disorders#高血磷\|高血磷]] | [[nephrology/calcium-phosphate-disorders#🎯 內專考點\|鈣磷鎂異常 Calcium, Phosphate and Magnesium Disorders]] | 1 | 110 |
 | [[nephrology/high-anion-gap-metabolic-acidosis#Lactic acidosis：Metformin\|Lactic acidosis：Metformin]] | [[nephrology/high-anion-gap-metabolic-acidosis#🎯 內專考點\|高陰離子間隙代謝性酸中毒 High Anion Gap Metabolic Acidosis]] | 1 | 110 |
 | [[endocrinology/dka-hhs#DKA 處置\|DKA 處置]] | [[endocrinology/dka-hhs#🎯 內專考點\|糖尿病酮酸中毒與高血糖高滲透壓狀態 DKA & HHS]] | 1 | 110 |
+| [[critical-care/icu-nutrition#Refeeding syndrome\|Refeeding syndrome]] | [[critical-care/icu-nutrition#🎯 內專考點\|重症營養 Nutrition for Critically Ill Patients]] | 1 | 110 |
 | [[nephrology/calcium-phosphate-disorders#高血鈣：Primary hyperparathyroidism\|高血鈣：Primary hyperparathyroidism]] | [[nephrology/calcium-phosphate-disorders#🎯 內專考點\|鈣磷鎂異常 Calcium, Phosphate and Magnesium Disorders]] | 1 | 109 |
 | [[nephrology/renal-tubular-acidosis#Normal AG acidosis 的下一步\|Normal AG acidosis 的下一步]] | [[nephrology/renal-tubular-acidosis#🎯 內專考點\|腎小管酸中毒 Renal Tubular Acidosis]] | 1 | 109 |
 | [[nephrology/skin-disorders-in-kidney-disease#Cutaneous lupus\|Cutaneous lupus]] | [[nephrology/skin-disorders-in-kidney-disease#🎯 內專考點\|腎臟病的皮膚疾病 Skin Disorders in Kidney Disease]] | 1 | 109 |
@@ -141,6 +144,7 @@ title: 內專考點總覽
 | [[infectious-disease/pneumonia/pna-exam#疫苗\|疫苗]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 1 | 108 |
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Cholecystitis 的影像\|Cholecystitis 的影像]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 1 | 108 |
 | [[critical-care/icu-book/icu-11-fluid-management#輸液的雙面刃\|輸液的雙面刃]] | [[critical-care/icu-book/icu-11-fluid-management#🎯 內專考點\|ICU Book 11｜輸液管理 Fluid Management]] | 1 | 108 |
+| [[critical-care/icu-nutrition#管灌與 aspiration\|管灌與 aspiration]] | [[critical-care/icu-nutrition#🎯 內專考點\|重症營養 Nutrition for Critically Ill Patients]] | 1 | 108 |
 | [[nephrology/therapeutic-plasma-exchange#TTP：TPE 是救命治療\|TTP：TPE 是救命治療]] | [[nephrology/therapeutic-plasma-exchange#🎯 內專考點\|治療性血漿置換 Therapeutic Plasma Exchange]] | 1 | 107 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#Electrical storm\|Electrical storm]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 1 | 107 |
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Cholangitis：引流＋抗生素\|Cholangitis：引流＋抗生素]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 1 | 107 |
@@ -1051,6 +1055,25 @@ title: 內專考點總覽
 **[[critical-care/icu-book/icu-11-fluid-management#輸液的雙面刃|輸液的雙面刃]]**（1 次）
 
 - 108-083｜哪一種情況大量輸液仍要小心造成缺血性腎傷害
+
+### 重症營養 Nutrition for Critically Ill Patients
+
+**[[critical-care/icu-nutrition#EN 優於 TPN|EN 優於 TPN]]**（2 次）
+
+- 106-059｜酒精性 acute pancreatitis、暫時無法進食 → 下一步治療
+- 109-061｜輕症 gallstone pancreatitis 的處置（TPN 是干擾選項）
+
+**[[critical-care/icu-nutrition#Refeeding syndrome|Refeeding syndrome]]**（1 次）
+
+- 110-060｜T1DM 體重減輕後給 PN，第 3 天 P 0.8 → 機轉
+
+**[[critical-care/icu-nutrition#管灌與 aspiration|管灌與 aspiration]]**（1 次）
+
+- 108-024｜Aspiration pneumonia 何者錯誤（管灌可避免吸入？）
+
+**[[critical-care/icu-nutrition#Thiamine|Thiamine]]**（1 次）
+
+- 114-145｜胃癌長期 vomiting、confusion＋ataxia＋nystagmus → 優先處置
 
 ## 急診醫學 Emergency Medicine
 

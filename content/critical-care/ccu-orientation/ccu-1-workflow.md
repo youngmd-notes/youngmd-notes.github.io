@@ -153,6 +153,7 @@ tags:
 
 - [[nephrology/calcium-phosphate-disorders|鈣磷異常]]
 - [[nephrology/hemodialysis-emergencies|血液透析急症]]
+- [[critical-care/icu-nutrition|重症營養]]（refeeding、EN 時機與劑量）
 - [[cardiology/heart-failure-esc-2026/index|Heart failure（ESC 2026）]]
 
 ## 參考資料

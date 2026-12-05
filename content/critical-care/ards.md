@@ -1381,6 +1381,7 @@ tags:
 - [[critical-care/index|重症醫學]]
 - [[critical-care/icu-book/icu-11-fluid-management|ICU Book 11｜輸液管理]]（fluid responsiveness、de-resuscitation）
 - [[critical-care/icu-book/icu-10-iv-fluids|ICU Book 10｜靜脈輸液]]
+- [[critical-care/icu-nutrition|重症營養]]（EDEN trophic feeding、prone 時的 EN）
 - [[critical-care/ccu-orientation/ccu-4-shock-hf|CCU：休克、MCS、急性心衰]]
 - [[pulmonology/emergent-airway-management|緊急呼吸道處置]]（插管）
 - [[infectious-disease/pneumonia/pna-3-cap-treatment|CAP 治療]]（嚴重 CAP 的類固醇）

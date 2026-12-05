@@ -625,6 +625,7 @@ flowchart LR
 - [[gastroenterology/acute-pancreatitis|急性胰臟炎]]（hypercalcemia 是病因；AP 造成 hypocalcemia，Ca ≤ 7.5 mg/dL 是 JSS 預後因子）
 - [[nejm-cases/endocrinology/parathyroid-crisis-aortic-occlusion|NEJM 個案：Parathyroid crisis]]
 - [[nejm-cases/endocrinology/men1-syndrome|NEJM 個案：MEN1]]
+- [[critical-care/icu-nutrition|重症營養]]（refeeding syndrome 的定義、監測與熱量限制）
 
 ## 參考資料
 
