@@ -79,6 +79,38 @@ function toggleFolder(evt: MouseEvent) {
   localStorage.setItem("fileTree", stringifiedFileTree)
 }
 
+// 把「中文 English」拆成兩段，側欄可分別排版（中文為主、英文小字）
+const CJK = /[\u3400-\u9fff\uf900-\ufaff]/
+const NON_EN = /[\u3000-\u9fff\uf900-\ufaff\uff00-\uffef]/
+function setBilingualLabel(el: HTMLElement, name: string) {
+  el.textContent = ""
+  el.title = name
+  // 從左邊找第一個「後面全是英文」的空白當分界
+  let m: string[] | null = null
+  const re = /\s+/g
+  let hit: RegExpExecArray | null
+  while ((hit = re.exec(name)) !== null) {
+    const head = name.slice(0, hit.index)
+    const tail = name.slice(hit.index + hit[0].length)
+    if (NON_EN.test(head.slice(-1)) && /^[A-Za-z(]/.test(tail) && !NON_EN.test(tail)) {
+      m = [name, head, tail]
+      break
+    }
+  }
+  if (!m) {
+    el.textContent = name
+    return
+  }
+  const zh = document.createElement("span")
+  zh.className = "lbl-zh"
+  zh.textContent = m[1]
+  const en = document.createElement("span")
+  en.className = "lbl-en"
+  en.textContent = m[2]
+  el.append(zh, en)
+  el.classList.add("bilingual")
+}
+
 function createFileNode(currentSlug: FullSlug, node: FileTrieNode): HTMLLIElement {
   const template = document.getElementById("template-file") as HTMLTemplateElement
   const clone = template.content.cloneNode(true) as DocumentFragment
@@ -86,7 +118,7 @@ function createFileNode(currentSlug: FullSlug, node: FileTrieNode): HTMLLIElemen
   const a = li.querySelector("a") as HTMLAnchorElement
   a.href = resolveRelative(currentSlug, node.slug)
   a.dataset.for = node.slug
-  a.textContent = node.displayName
+  setBilingualLabel(a, node.displayName)
 
   if (currentSlug === node.slug) {
     a.classList.add("active")
@@ -118,11 +150,11 @@ function createFolderNode(
     a.href = resolveRelative(currentSlug, folderPath)
     a.dataset.for = folderPath
     a.className = "folder-title"
-    a.textContent = node.displayName
+    setBilingualLabel(a, node.displayName)
     button.replaceWith(a)
   } else {
     const span = titleContainer.querySelector(".folder-title") as HTMLElement
-    span.textContent = node.displayName
+    setBilingualLabel(span, node.displayName)
   }
 
   // if the saved state is collapsed or the default state is collapsed
