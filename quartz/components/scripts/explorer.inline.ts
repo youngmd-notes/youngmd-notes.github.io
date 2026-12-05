@@ -248,6 +248,19 @@ async function setupExplorer(currentSlug: FullSlug) {
     }
     explorerUl.insertBefore(fragment, explorerUl.firstChild)
 
+    // 只列目前分類的筆記（頂端已有分類列）；首頁等不屬於分類的頁面照常列全部
+    const topCat = currentSlug.split("/")[0]
+    const catFolder = explorerUl.querySelector(
+      `:scope > li > .folder-container[data-folderpath="${topCat}/index"]`,
+    )
+    explorerUl.classList.remove("scoped")
+    if (catFolder && currentSlug.includes("/")) {
+      const catLi = catFolder.parentElement as HTMLLIElement
+      catLi.classList.add("current-cat")
+      explorerUl.classList.add("scoped")
+      catLi.querySelector(":scope > .folder-outer")?.classList.add("open")
+    }
+
     // restore explorer scrollTop position if it exists
     const scrollTop = sessionStorage.getItem("explorerScrollTop")
     if (scrollTop) {

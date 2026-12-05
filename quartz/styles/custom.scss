@@ -1118,3 +1118,66 @@ $cat-icons: (
     & > .graph-outer { display: none; }
   }
 }
+
+// ===== 頂端分類列（跨三欄） =====
+.page > #quartz-body {
+  & > .top-header {
+    grid-area: grid-header;
+    padding: 1rem 2rem 0.6rem 2rem;
+    border-bottom: 1px solid var(--lightgray);
+    & > header {
+      margin: 0;
+    }
+    @media all and (max-width: 800px) {
+      padding: 0.4rem 0 0.4rem 0;
+    }
+  }
+  & > .center {
+    grid-area: grid-center;
+  }
+}
+
+// 只列目前分類：其他分類與已移到頂端的「內專考點總覽」藏起來
+.explorer-content > ul.explorer-ul.scoped > li:not(.current-cat):not(.overflow-end) {
+  display: none;
+}
+
+// 桌機／平板：分類列固定在頂端，兩側欄接在它下面
+@media all and (min-width: 801px) {
+  :root { --topnav-h: 3.4rem; }
+  .page > #quartz-body {
+    & > .top-header {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      height: var(--topnav-h);
+      box-sizing: border-box;
+      padding-top: 0;
+      padding-bottom: 0;
+      display: flex;
+      align-items: center;
+      background: var(--light);
+      & > header { width: 100%; }
+    }
+    & .sidebar {
+      top: var(--topnav-h);
+      height: calc(100vh - var(--topnav-h));
+    }
+  }
+  .topnav ul {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    &::-webkit-scrollbar { display: none; }
+  }
+}
+
+// 分類列不要撐寬整個版面（太窄時在列內橫向滑動）
+.page > #quartz-body > .top-header,
+.page > #quartz-body > .top-header > header,
+.topnav,
+.topnav ul {
+  min-width: 0;
+  max-width: 100%;
+}
+.page > #quartz-body > .top-header { overflow: hidden; }
