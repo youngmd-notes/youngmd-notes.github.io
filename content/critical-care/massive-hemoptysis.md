@@ -60,7 +60,7 @@ tags:
 <div class="ov-card"><div class="ov-t">① 真的是咳血？</div><ul><li>看<b>鼻咽、口腔</b>（必要時 rhinoscopy、laryngoscopy）</li><li>肺：<b>鮮紅、起泡、鹼性</b></li><li>胃：<b>暗紅、咖啡渣、酸性</b></li><li>大量？看<b>後果</b>：氣道、SpO₂、BP、心肺儲備</li></ul></div>
 <div class="ov-card"><div class="ov-t">② 氣道穩嗎？</div><ul><li><b>出血側朝下</b>；讓他咳</li><li>咳不出來、SpO₂ 掉 → <b>插管</b></li><li><b>ETT ≥ 8.0</b>；❌ double-lumen tube</li><li>要隔離 → <b>blocker 塞流血側</b></li><li>先叫 <b>IP（硬式鏡）</b>、麻醉、IR</li></ul></div>
 <div class="ov-card"><div class="ov-t">③ 哪一邊、為什麼？</div><ul><li>問病人<b>覺得從哪邊出來</b></li><li>CXR：定位約 60%、找原因 &lt; 35%</li><li>穩定 → <b>MDCT／CTA</b>；不穩 → <b>支氣管鏡</b></li><li>瀰漫浸潤 → <b>DAH</b>？驗 UA、ANCA、anti-GBM</li></ul></div>
-<div class="ov-card"><div class="ov-t">④ 怎麼止血？</div><ul><li><b>凝血矯正</b>、抗凝反轉、TXA</li><li>支氣管鏡：<b>冰水、epinephrine、氣球填塞</b></li><li>局部 → <b>BAE</b>（首選）</li><li>BAE 失敗、反覆 → <b>手術</b></li></ul></div>
+<div class="ov-card"><div class="ov-t">④ 怎麼止血？</div><ul><li><b>凝血矯正</b>、抗凝反轉、TXA</li><li>支氣管鏡：<b>冰水、epinephrine、氣球填塞</b></li><li>局部 → <b>BAE</b>（首選；見下方 🩻）</li><li>BAE 失敗、反覆 → <b>手術</b></li></ul></div>
 </div>
 </div>
 
@@ -71,57 +71,66 @@ tags:
 > 口訣：**「塞壞的、通好的」**
 
 <div class="ad-fig" style="overflow-x:auto;margin:1rem 0">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="100%" style="min-width:600px;max-width:900px;font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;background:#fff" role="img" aria-label="Bronchial blocker 放置位置示意圖"><rect x="8" y="8" width="284" height="544" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/><rect x="8" y="8" width="284" height="40" rx="12" fill="#2563eb"/><rect x="8" y="34" width="284" height="14" fill="#2563eb"/><text x="150" y="34" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold" style="fill:#fff">① 左肺出血</text><text x="150" y="70" font-size="13" fill="#475569" text-anchor="middle" font-weight="normal" style="fill:#475569">ETT 留在氣管、blocker 塞左主支氣管</text><g transform="translate(0,28)"><polyline points="150,90 150,230" fill="none" stroke="#f1a7a7" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/><polyline points="150,90 150,230" fill="none" stroke="#fde2e2" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/><polyline points="150,230 105,275" fill="none" stroke="#f1a7a7" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/><polyline points="150,230 105,275" fill="none" stroke="#fde2e2" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/><polyline points="105,275 40,250" fill="none" stroke="#f1a7a7" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/><polyline points="105,275 40,250" fill="none" stroke="#fde2e2" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><polyline points="105,275 80,370" fill="none" stroke="#f1a7a7" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/><polyline points="105,275 80,370" fill="none" stroke="#fde2e2" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><polyline points="150,230 245,300 260,370" fill="none" stroke="#f1a7a7" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/><polyline points="150,230 245,300 260,370" fill="none" stroke="#fde2e2" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/><polyline points="245,300 285,265" fill="none" stroke="#f1a7a7" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><polyline points="245,300 285,265" fill="none" stroke="#fde2e2" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><text x="32" y="240" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="bold" style="fill:#9f1239">RUL</text><text x="70" y="410" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="bold" style="fill:#9f1239">右中下葉</text><text x="262" y="410" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="bold" style="fill:#9f1239">左下葉</text><text x="278" y="250" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="bold" style="fill:#9f1239">LUL</text><text x="40" y="440" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" style="fill:#475569">病人右側</text><text x="260" y="440" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" style="fill:#475569">病人左側</text><polyline points="150,90 150,195" fill="none" stroke="#64748b" stroke-width="14" stroke-linecap="butt"/><ellipse cx="150" cy="180" rx="18" ry="12" fill="#94a3b8" opacity="0.85"/><polyline points="154,195 180,240 202,258" fill="none" stroke="#eab308" stroke-width="4"/><circle cx="206" cy="262" r="14" fill="#60a5fa" stroke="#1d4ed8" stroke-width="2" opacity="0.95"/><circle cx="250" cy="330" r="7" fill="#991b1b"/><circle cx="258" cy="355" r="7" fill="#991b1b"/><circle cx="275" cy="275" r="7" fill="#991b1b"/><text x="90" y="470" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="bold" style="fill:#16a34a">✅ 通：右肺</text><text x="220" y="470" font-size="13" fill="#b91c1c" text-anchor="middle" font-weight="bold" style="fill:#b91c1c">⛔ 封：左肺</text><text x="150" y="500" font-size="12" fill="#111827" text-anchor="middle" font-weight="normal" style="fill:#111827">最常用的 blocker 情境</text><text x="150" y="520" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" style="fill:#475569">（避免把 ETT 推進右主支氣管）</text></g><rect x="308" y="8" width="284" height="544" rx="12" fill="#fff" stroke="#7c3aed" stroke-width="2"/><rect x="308" y="8" width="284" height="40" rx="12" fill="#7c3aed"/><rect x="308" y="34" width="284" height="14" fill="#7c3aed"/><text x="450" y="34" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold" style="fill:#fff">② 右中下葉出血</text><text x="450" y="70" font-size="13" fill="#475569" text-anchor="middle" font-weight="normal" style="fill:#475569">blocker 塞 bronchus intermedius</text><g transform="translate(0,28)"><polyline points="450,90 450,230" fill="none" stroke="#f1a7a7" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/><polyline points="450,90 450,230" fill="none" stroke="#fde2e2" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/><polyline points="450,230 405,275" fill="none" stroke="#f1a7a7" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/><polyline points="450,230 405,275" fill="none" stroke="#fde2e2" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/><polyline points="405,275 340,250" fill="none" stroke="#f1a7a7" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/><polyline points="405,275 340,250" fill="none" stroke="#fde2e2" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><polyline points="405,275 380,370" fill="none" stroke="#f1a7a7" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/><polyline points="405,275 380,370" fill="none" stroke="#fde2e2" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><polyline points="450,230 545,300 560,370" fill="none" stroke="#f1a7a7" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/><polyline points="450,230 545,300 560,370" fill="none" stroke="#fde2e2" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/><polyline points="545,300 585,265" fill="none" stroke="#f1a7a7" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><polyline points="545,300 585,265" fill="none" stroke="#fde2e2" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><text x="332" y="240" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="bold" style="fill:#9f1239">RUL</text><text x="370" y="410" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="bold" style="fill:#9f1239">右中下葉</text><text x="562" y="410" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="bold" style="fill:#9f1239">左下葉</text><text x="578" y="250" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="bold" style="fill:#9f1239">LUL</text><text x="340" y="440" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" style="fill:#475569">病人右側</text><text x="560" y="440" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" style="fill:#475569">病人左側</text><polyline points="450,90 450,195" fill="none" stroke="#64748b" stroke-width="14" stroke-linecap="butt"/><ellipse cx="450" cy="180" rx="18" ry="12" fill="#94a3b8" opacity="0.85"/><polyline points="446,195 420,250 398,300" fill="none" stroke="#eab308" stroke-width="4"/><circle cx="396" cy="304" r="12" fill="#60a5fa" stroke="#1d4ed8" stroke-width="2" opacity="0.95"/><circle cx="388" cy="340" r="7" fill="#991b1b"/><circle cx="382" cy="362" r="7" fill="#991b1b"/><text x="395" y="470" font-size="13" fill="#b91c1c" text-anchor="middle" font-weight="bold" style="fill:#b91c1c">⛔ 封：右中下葉</text><text x="520" y="470" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="bold" style="fill:#16a34a">✅ 通：左肺＋RUL</text><text x="450" y="500" font-size="12" fill="#111827" text-anchor="middle" font-weight="normal" style="fill:#111827">保住比較多肺</text><text x="450" y="520" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" style="fill:#475569">（RUL 照樣通氣）</text></g><rect x="608" y="8" width="284" height="544" rx="12" fill="#fff" stroke="#16a34a" stroke-width="2"/><rect x="608" y="8" width="284" height="40" rx="12" fill="#16a34a"/><rect x="608" y="34" width="284" height="14" fill="#16a34a"/><text x="750" y="34" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold" style="fill:#fff">③ 整個右肺出血</text><text x="750" y="70" font-size="13" fill="#475569" text-anchor="middle" font-weight="normal" style="fill:#475569">把 ETT 往下推到左主支氣管</text><g transform="translate(0,28)"><polyline points="750,90 750,230" fill="none" stroke="#f1a7a7" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/><polyline points="750,90 750,230" fill="none" stroke="#fde2e2" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/><polyline points="750,230 705,275" fill="none" stroke="#f1a7a7" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/><polyline points="750,230 705,275" fill="none" stroke="#fde2e2" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/><polyline points="705,275 640,250" fill="none" stroke="#f1a7a7" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/><polyline points="705,275 640,250" fill="none" stroke="#fde2e2" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><polyline points="705,275 680,370" fill="none" stroke="#f1a7a7" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/><polyline points="705,275 680,370" fill="none" stroke="#fde2e2" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><polyline points="750,230 845,300 860,370" fill="none" stroke="#f1a7a7" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/><polyline points="750,230 845,300 860,370" fill="none" stroke="#fde2e2" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/><polyline points="845,300 885,265" fill="none" stroke="#f1a7a7" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><polyline points="845,300 885,265" fill="none" stroke="#fde2e2" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><text x="632" y="240" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="bold" style="fill:#9f1239">RUL</text><text x="670" y="410" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="bold" style="fill:#9f1239">右中下葉</text><text x="862" y="410" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="bold" style="fill:#9f1239">左下葉</text><text x="878" y="250" font-size="12.5" fill="#9f1239" text-anchor="middle" font-weight="bold" style="fill:#9f1239">LUL</text><text x="640" y="440" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" style="fill:#475569">病人右側</text><text x="860" y="440" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" style="fill:#475569">病人左側</text><polyline points="750,90 750,215 805,252 820,264" fill="none" stroke="#64748b" stroke-width="14" stroke-linecap="butt"/><ellipse cx="812" cy="258" rx="14" ry="12" fill="#94a3b8" opacity="0.85"/><circle cx="650" cy="252" r="7" fill="#991b1b"/><circle cx="690" cy="330" r="7" fill="#991b1b"/><circle cx="682" cy="355" r="7" fill="#991b1b"/><circle cx="710" cy="262" r="7" fill="#991b1b"/><text x="690" y="470" font-size="13" fill="#b91c1c" text-anchor="middle" font-weight="bold" style="fill:#b91c1c">⛔ 隔開：右肺</text><text x="820" y="470" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="bold" style="fill:#16a34a">✅ 只通：左肺</text><text x="750" y="500" font-size="12" fill="#111827" text-anchor="middle" font-weight="normal" style="fill:#111827">左主支氣管長約 5 cm，好放</text><text x="750" y="520" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal" style="fill:#475569">（不用 blocker 也能隔離）</text></g><text x="450.0" y="588" font-size="13" fill="#374151" text-anchor="middle" font-weight="normal" style="fill:#374151">圖例：灰色＝ETT（含 cuff）｜黃線＋藍球＝bronchial blocker（球要充在出血那一側）｜深紅點＝血</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="100%" style="min-width:600px;max-width:900px;font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;background:#fff" role="img" aria-label="BAE 示意圖與步驟"><rect x="8" y="8" width="460" height="604" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/><text x="238" y="36" font-size="18" fill="#111827" style="fill:#111827" text-anchor="middle" font-weight="bold">BAE 在做什麼（示意）</text><path d="M150 90 C 60 110, 50 300, 90 400 C 120 450, 200 440, 215 380 L 215 120 C 205 95, 175 85, 150 90 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="130" y="120" font-size="14" fill="#475569" style="fill:#475569" text-anchor="middle" font-weight="bold">右肺</text><circle cx="118" cy="230" r="34" fill="#fecaca" stroke="#dc2626" stroke-width="2"/><text x="118" y="226" font-size="15" fill="#991b1b" style="fill:#991b1b" text-anchor="middle" font-weight="bold">病灶</text><text x="118" y="244" font-size="11" fill="#991b1b" style="fill:#991b1b" text-anchor="middle" font-weight="normal">(TB、BE)</text><path d="M330 70 C 330 60, 360 60, 360 80 L 360 560" fill="none" stroke="#dc2626" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="M330 70 C 330 60, 360 60, 360 80 L 360 560" fill="none" stroke="#fca5a5" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><text x="400" y="100" font-size="16" fill="#991b1b" style="fill:#991b1b" text-anchor="start" font-weight="bold">主動脈</text><path d="M345 230 C 300 220, 280 250, 250 235 C 225 222, 205 250, 180 238 C 165 230, 160 235, 150 232" fill="none" stroke="#dc2626" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><text x="262" y="214" font-size="14" fill="#991b1b" style="fill:#991b1b" text-anchor="middle" font-weight="normal">變粗、扭曲的</text><text x="262" y="196" font-size="14" fill="#991b1b" style="fill:#991b1b" text-anchor="middle" font-weight="bold">bronchial artery</text><path d="M360 560 L 352 300 L 345 240 C 310 228, 290 244, 262 236" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="205" cy="243" r="3.5" fill="#1d4ed8"/><circle cx="190" cy="239" r="3.5" fill="#1d4ed8"/><circle cx="175" cy="236" r="3.5" fill="#1d4ed8"/><circle cx="160" cy="233" r="3.5" fill="#1d4ed8"/><circle cx="222" cy="236" r="3.5" fill="#1d4ed8"/><text x="250" y="285" font-size="14" fill="#1d4ed8" style="fill:#1d4ed8" text-anchor="middle" font-weight="bold">微導管打 particles</text><text x="250" y="304" font-size="14" fill="#1d4ed8" style="fill:#1d4ed8" text-anchor="middle" font-weight="normal">（≥ 300 µm）塞住</text><path d="M345 400 L 300 405 L 270 395 L 262 370 L 256 395 L 240 430" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="205" y="465" font-size="15" fill="#6d28d9" style="fill:#6d28d9" text-anchor="middle" font-weight="bold">⚠️ 前脊髓動脈</text><text x="205" y="483" font-size="14" fill="#6d28d9" style="fill:#6d28d9" text-anchor="middle" font-weight="normal">（hairpin 形狀）</text><text x="205" y="501" font-size="14" fill="#6d28d9" style="fill:#6d28d9" text-anchor="middle" font-weight="bold">有供應 → 不能栓</text><text x="380" y="590" font-size="15" fill="#1d4ed8" style="fill:#1d4ed8" text-anchor="middle" font-weight="bold">↑ 從股動脈進來</text><rect x="482" y="8" width="410" height="604" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/><rect x="482" y="8" width="410" height="40" rx="12" fill="#2563eb"/><rect x="482" y="34" width="410" height="14" fill="#2563eb"/><text x="687" y="34" font-size="17" fill="#ffffff" style="fill:#ffffff" text-anchor="middle" font-weight="bold">怎麼做：7 步</text><circle cx="510" cy="88" r="16" fill="#2563eb"/><text x="510" y="93" font-size="16" fill="#ffffff" style="fill:#ffffff" text-anchor="middle" font-weight="bold">1</text><text x="536" y="84" font-size="18" fill="#111827" style="fill:#111827" text-anchor="start" font-weight="bold">MDCT／CTA 先畫地圖</text><text x="536" y="108" font-size="15.5" fill="#334155" style="fill:#334155" text-anchor="start" font-weight="normal">bronchial＋nonbronchial＋PA 供血</text><circle cx="510" cy="164" r="16" fill="#2563eb"/><text x="510" y="169" font-size="16" fill="#ffffff" style="fill:#ffffff" text-anchor="middle" font-weight="bold">2</text><text x="536" y="160" font-size="18" fill="#111827" style="fill:#111827" text-anchor="start" font-weight="bold">穿刺股動脈</text><text x="536" y="184" font-size="15.5" fill="#334155" style="fill:#334155" text-anchor="start" font-weight="normal">通常走右側股動脈</text><circle cx="510" cy="240" r="16" fill="#2563eb"/><text x="510" y="245" font-size="16" fill="#ffffff" style="fill:#ffffff" text-anchor="middle" font-weight="bold">3</text><text x="536" y="236" font-size="18" fill="#111827" style="fill:#111827" text-anchor="start" font-weight="bold">主動脈攝影、找病變血管</text><text x="536" y="260" font-size="15.5" fill="#334155" style="fill:#334155" text-anchor="start" font-weight="normal">粗、扭曲、對比劑外漏、分流</text><circle cx="510" cy="316" r="16" fill="#2563eb"/><text x="510" y="321" font-size="16" fill="#ffffff" style="fill:#ffffff" text-anchor="middle" font-weight="bold">4</text><text x="536" y="312" font-size="18" fill="#111827" style="fill:#111827" text-anchor="start" font-weight="bold">微導管選擇性插入</text><text x="536" y="336" font-size="15.5" fill="#334155" style="fill:#334155" text-anchor="start" font-weight="normal">放到分支開口後幾公分</text><circle cx="510" cy="392" r="16" fill="#7c3aed"/><text x="510" y="397" font-size="16" fill="#ffffff" style="fill:#ffffff" text-anchor="middle" font-weight="bold">5</text><text x="536" y="388" font-size="18" fill="#111827" style="fill:#111827" text-anchor="start" font-weight="bold">確認沒有供應脊髓</text><text x="536" y="412" font-size="15.5" fill="#334155" style="fill:#334155" text-anchor="start" font-weight="normal">有 → 不栓或改位置</text><circle cx="510" cy="468" r="16" fill="#2563eb"/><text x="510" y="473" font-size="16" fill="#ffffff" style="fill:#ffffff" text-anchor="middle" font-weight="bold">6</text><text x="536" y="464" font-size="18" fill="#111827" style="fill:#111827" text-anchor="start" font-weight="bold">打 particles 到血流變慢</text><text x="536" y="488" font-size="15.5" fill="#334155" style="fill:#334155" text-anchor="start" font-weight="normal">有逆流就停</text><circle cx="510" cy="544" r="16" fill="#2563eb"/><text x="510" y="549" font-size="16" fill="#ffffff" style="fill:#ffffff" text-anchor="middle" font-weight="bold">7</text><text x="536" y="540" font-size="18" fill="#111827" style="fill:#111827" text-anchor="start" font-weight="bold">所有病變血管都要栓</text><text x="536" y="564" font-size="15.5" fill="#334155" style="fill:#334155" text-anchor="start" font-weight="normal">不確定哪條 → 兩側都栓</text></svg>
 </div>
 
-（自製示意圖：從病人正面看，**圖的左邊是病人右側**；右主支氣管短而陡，左主支氣管長）
+（自製示意圖；步驟依 CIRSE 2022 BAE 標準整理）
 
-**它到底是什麼**
+**為什麼栓 bronchial artery 有用**
 
-- 一根細長導管，前端有一顆**低壓氣球**；在**支氣管鏡直視**下放到目標支氣管再充氣
-- 專用產品：Arndt（wire-guided）、EZ-Blocker、Uniblocker 等；也可以臨時用 **Fogarty**、**PA catheter**、Foley 的氣球代替（原書）
-- 和 ETT cuff 的差別：cuff 封的是**氣管**（防漏氣）；blocker 封的是**某一側或某一葉的支氣管**（防血流過去）
-- 和 double-lumen tube 比：blocker 可以搭配**大口徑單腔 ETT**，支氣管鏡和吸引都比較好做
+- 大量咳血 **90% 來自 bronchial artery**：它是**體循環**、從主動脈出來、壓力高
+- 慢性發炎（TB、bronchiectasis、mycetoma、CF）會讓它**變粗、變多、長出新血管**，生病時可吃到心輸出的 **30%**
+- 把這些血管塞住 → 病灶血流降下來 → 止血；肺本身還有 **pulmonary artery** 供血，所以肺不會壞死
 
-**三種情境怎麼放**（圖 ①②③）
+**Indication（什麼時候做）**
 
-1. **左肺出血**（圖 ①）
-   - 做：ETT 留在**氣管**，blocker 塞**左主支氣管**
-   - 為什麼：把 ETT 推進右主支氣管，cuff 常**塞住右上葉開口**（右主支氣管只有 1.5–2 cm）
-2. **右中下葉出血**（圖 ②）
-   - 做：ETT 在氣管中段，blocker 塞 **bronchus intermedius**
-   - 為什麼：封住出血的中下葉，**左肺＋右上葉**都還能通氣
-3. **整個右肺出血**（含右上葉，圖 ③）
-   - 做：直接把 **ETT 推到左主支氣管**（約 5 cm，好放），不一定要 blocker
-   - 為什麼：只通氣左肺，右肺的血過不來
+- **致命或反覆**的咳血，影像上看得到**異常血管**（CIRSE）
+- 原書：局部病灶造成的致命咳血 → **多數病人的首選**；手術只留給 BAE 失敗或不能做的人
+- 少量但**越來越頻繁**的血絲痰也可考慮：小的「預警出血」常在大出血之前（CIRSE）
+- CF 等慢性病等待肺移植 → 可當**橋接**（CIRSE）
+- **不適合**：DAH（瀰漫出血，要免疫治療）、外傷或 **PA rupture**（BAE 處理不了 → 手術）
 
-**Indication（什麼時候用）**
+**時機（什麼時候做）**
 
-- 大量咳血、**已知或已定位出血側**，需要**隔離保護好的肺**
-- 尤其是**左側出血**（不想把 ETT 推到右邊）或**只有一個肺葉**出血（想保住較多肺）
-- 當作**橋接**：撐到 BAE 或手術；原書：氣球填塞是 BAE 或手術前的穩定手段
-- 支氣管鏡止血（冰水、epinephrine）後仍持續出血
+1. **先穩住**：出血側朝下、必要時插管、blocker 隔離、矯正凝血（原書：BAE 在**初步穩定後**做）
+2. **做 MDCT／CTA**：CIRSE 建議主動性出血時掃到**頸部到腎動脈**，找出 nonbronchial systemic 供血
+3. **儘快送 IR**：不穩但已插管、隔離 → 原書：「穩不住 → 緊急 BAE 或手術」
+4. 72 h 內又出血、又不能再栓 → 考慮**緊急手術**（CIRSE）
 
-**時機（什麼時候放）**
+**Contraindication**
 
-1. 病人**出血側朝下**、準備插管
-2. 用**大口徑 ETT** 插管（≥ 8.0）
-3. 支氣管鏡**吸乾淨、確認出血側**（必要時到肺葉）
-4. 在支氣管鏡直視下放 blocker、充氣、確認封住
-5. **送 IR 做 BAE 或轉 ICU 之前就要放好**：WABIP 指出氣道沒保護、肺沒隔離就轉送並不安全
+- **唯一絕對禁忌**：要栓的血管有分支**供應心臟、腦或脊髓**（CIRSE）
+- 其他都是相對禁忌：大量咳血不處理的風險通常更大
 
-**注意事項**
+**怎麼栓（給小白的版本）**
 
-- ==氣球一定在流血側==；放好後**聽診、看 SpO₂、peak pressure**，確認好的一側有通氣
-- **不要過度充氣**（傷黏膜、甚至破裂）
-- WABIP 建議：**一天三次短暫放氣幾分鐘** → 保護黏膜，並檢查是否還在出血
-- **移位**是最大危險：氣球滑到**氣管** → 兩側都塞住
-  - 突然**難通氣、peak pressure 飆高、SpO₂ 掉** → 先**放氣**，再用支氣管鏡確認位置
-  - 用有鎖定裝置的產品、固定並記錄深度；翻身、轉送後要再確認
-- 支氣管鏡和 blocker 共用 ETT 時，通氣空間變小 → 放置過程中**潮氣量下降、壓力上升**
-- 經 **7.0–8.5 ETT 內**放 blocker 時，可能只能用**兒科支氣管鏡**（Arndt 可以放在 ETT 旁邊）
-- 被封住那一側的血**吸不到** → 封越久越可能塌陷、感染；blocker 只是**過橋**，要儘快 BAE
-- 拔除前：先**放氣觀察**是否再出血，在支氣管鏡下移除（臨床常見做法）
+- 通常從**右側股動脈**進去，先做主動脈攝影，再用**微導管**選擇性插進病變血管
+- 栓塞物：**PVA particles 355–500 µm** 最常用，或大小一致的 microspheres 300–900 µm
+  - ==不用 < 300 µm 的小顆粒==：太小會跑到正常的支氣管壁、食道血管 → 缺血壞死
+  - **Gelfoam 單用不建議**：會被吸收、不持久
+  - **Coil 盡量不用**：只塞近端，日後長出難處理的側枝，**下次就栓不了**
+- **所有病變血管都要栓**；不確定是哪一條 → 兩側都栓
+
+**效果**
+
+- 技術成功 **90–100%**、立即止血 **82–100%**、30 天 **70–92%**（CIRSE）
+- **復發**：原書 10–55%；CIRSE 最多 47%，而且復發的人死亡率較高
+  - 容易復發：**aspergilloma**、MDR-TB、**惡性腫瘤**、nonbronchial 側枝、DM、ILD、血行動力不穩、凝血異常
+  - 較少復發：**bronchiectasis**、有接受抗 TB 治療
+- 再出血原因：栓不完整、栓塞物被吸收、側枝、**PA 或 nonbronchial** 供血 → 可以**再栓**；mycetoma、癌症反覆 → 考慮手術
+
+**併發症與注意事項**
+
+- **胸痛**：最常見（最多 91%），通常暫時，可持續到 2 週 → 止痛，不代表失敗
+- **吞嚥困難**：有報告，通常自己好（食道分支受影響）
+- **==脊髓梗塞==**：早期研究最多 6%，近年 **< 1%**
+  - 術後一定要查**下肢肌力、感覺、大小便**
+  - 有異常 → 氧氣、輸液、**MAP > 80 mmHg**；無法立即排除 → 放**腦脊髓液引流**（CIRSE）
+- **非目標栓塞**（少見）：支氣管壞死、食道支氣管瘻、MI、缺血性腸炎、暫時性皮質盲、stroke → 有新症狀就要想到
+- **穿刺處與血管**：血腫、痙攣、dissection → 看穿刺處與遠端脈搏
+
+- 術後回病房：**生命徵象、穿刺處、神經學檢查**、咳血有沒有停
+- ==BAE 只治標==：**一定要治療原本的病**（TB、aspergillosis、腫瘤、bronchiectasis），否則會再出血
 
 ### 🧮 實戰演練一：一位 bronchiectasis 大量咳血、快不行的病人
 
@@ -771,6 +780,7 @@ tags:
 - US Food and Drug Administration. Update on the safety of Andexxa: FDA Safety Communication. December 18, 2025.
 - Walsh M, Merkel PA, Peh CA, et al. Plasma exchange and glucocorticoids in severe ANCA-associated vasculitis (PEXIVAS). *N Engl J Med*. 2020;382:622–631.
 - KDIGO 2024 Clinical Practice Guideline for the Management of ANCA-Associated Vasculitis. *Kidney Int*. 2024;105(3S):S71–S116.
+- Kettenbach J, Ittrich H, Gaubert JY, et al. CIRSE Standards of Practice on Bronchial Artery Embolisation. *Cardiovasc Intervent Radiol*. 2022;45:721–732. doi:10.1007/s00270-022-03127-w
 - World Association for Bronchology and Interventional Pulmonology (WABIP). Technology Corner: Endobronchial blockers for lung isolation in massive hemoptysis. *WABIP Newsletter*. Vol 5, Issue 2.
 - Radchenko C, Alraiyes AH, Shojaee S. A systematic approach to the management of massive hemoptysis. *J Thorac Dis*. 2017;9(Suppl 10):S1069–S1086.
 - 內專考題：[內專刷題網站](http://imboard.dirty-wolf.com/)（108-090、111-029、107-040、110-118、106-073）
