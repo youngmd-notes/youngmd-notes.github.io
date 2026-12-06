@@ -158,6 +158,7 @@ tags:
   4. 目標 **SBP < 120、HR 60–80**；止痛
 - **Type A：立即手術**；**type B 無併發症：內科優先**；破裂或灌流不良 → 介入，**TEVAR 優先**
 - ESC 2024：SBP < 120、HR ≤ 60，labetalol 或 esmolol 先（兩指引心跳目標略不同）
+- 完整版（分型、影像、藥物劑量、TEVAR、手術、追蹤、內專考點）→ [[critical-care/aortic-dissection|主動脈剝離 Aortic Dissection]]
 
 > [!danger] 剝離絕對不能溶栓
 > 疑似剝離是溶栓的絕對禁忌；胸痛＋ST 上升也要先想到 type A dissection 侵犯冠狀動脈。
@@ -212,6 +213,7 @@ tags:
 
 ## 相關筆記
 
+- [[critical-care/aortic-dissection|主動脈剝離 Aortic Dissection]]（完整版）
 - [[cardiology/pulmonary-embolism-esc/pe-esc-3-risk|PE 風險分層（ESC）]]
 - [[cardiology/pulmonary-embolism-esc/pe-esc-4-acute-treatment|PE 急性治療（ESC）]]
 

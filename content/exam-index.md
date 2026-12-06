@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **448 次考題**，分布在 **37 篇筆記、156 個考點**。
+目前共整理 **454 次考題**，分布在 **38 篇筆記、160 個考點**。
 
 ## 最常考的考點
 
@@ -94,6 +94,7 @@ title: 內專考點總覽
 | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#指引觀念與預防\|指引觀念與預防]] | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 109、113 |
 | [[cardiology/dyslipidemia-esc/lipid-esc-exam#Statin 機轉、副作用與指引演變\|Statin 機轉、副作用與指引演變]] | [[cardiology/dyslipidemia-esc/lipid-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 2 | 104、113 |
 | [[cardiology/resuscitation-aha-2025/cpr25-exam#寬 QRS 心搏過速\|寬 QRS 心搏過速]] | [[cardiology/resuscitation-aha-2025/cpr25-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 108、113 |
+| [[critical-care/aortic-dissection#AAS 的病理與分類\|AAS 的病理與分類]] | [[critical-care/aortic-dissection#🎯 內專考點\|主動脈剝離 Aortic Dissection]] | 2 | 106、113 |
 | [[emergency-medicine/poisoning-general-management#Toxidrome：serotonin syndrome\|Toxidrome：serotonin syndrome]] | [[emergency-medicine/poisoning-general-management#🎯 內專考點\|中毒病人的一般處置 General Management of Poisoned Patients]] | 2 | 105、113 |
 | [[emergency-medicine/poisoning-general-management#Enhanced elimination：metformin 與 HD\|Enhanced elimination：metformin 與 HD]] | [[emergency-medicine/poisoning-general-management#🎯 內專考點\|中毒病人的一般處置 General Management of Poisoned Patients]] | 2 | 110、113 |
 | [[nephrology/renal-tubular-acidosis#Distal RTA：Sjögren syndrome\|Distal RTA：Sjögren syndrome]] | [[nephrology/renal-tubular-acidosis#🎯 內專考點\|腎小管酸中毒 Renal Tubular Acidosis]] | 2 | 107、112 |
@@ -120,6 +121,7 @@ title: 內專考點總覽
 | [[gastroenterology/abnormal-liver-tests/liver-exam#Hyperbilirubinemia 與 Gilbert\|Hyperbilirubinemia 與 Gilbert]] | [[gastroenterology/abnormal-liver-tests/liver-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 107、108 |
 | [[critical-care/ards#定義\|定義]] | [[critical-care/ards#🎯 內專考點\|急性呼吸窘迫症候群 Acute Respiratory Distress Syndrome (ARDS)]] | 2 | 105、108 |
 | [[infectious-disease/influenza-idsa/flu-exam#禽流感與新型 A 型流感\|禽流感與新型 A 型流感]] | [[infectious-disease/influenza-idsa/flu-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 104、106 |
+| [[critical-care/aortic-dissection#併發症：脊髓梗塞\|併發症：脊髓梗塞]] | [[critical-care/aortic-dissection#🎯 內專考點\|主動脈剝離 Aortic Dissection]] | 2 | 105、106 |
 | [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-exam#吃抗凝血劑的急性出血\|吃抗凝血劑的急性出血]] | [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-exam#🎯 內專考點\|④內專考點 Board Exam Review]] | 2 | 104 |
 | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#UGIB 的初步評估與處置\|UGIB 的初步評估與處置]] | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#🎯 內專考點\|③內專考點 Board Exam Review]] | 2 | 104 |
 | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#檢查\|檢查]] | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 1 | 114 |
@@ -139,6 +141,7 @@ title: 內專考點總覽
 | [[nephrology/calcium-phosphate-disorders#高血磷\|高血磷]] | [[nephrology/calcium-phosphate-disorders#🎯 內專考點\|鈣磷鎂異常 Calcium, Phosphate and Magnesium Disorders]] | 1 | 110 |
 | [[nephrology/high-anion-gap-metabolic-acidosis#Lactic acidosis：Metformin\|Lactic acidosis：Metformin]] | [[nephrology/high-anion-gap-metabolic-acidosis#🎯 內專考點\|高陰離子間隙代謝性酸中毒 High Anion Gap Metabolic Acidosis]] | 1 | 110 |
 | [[endocrinology/dka-hhs#DKA 處置\|DKA 處置]] | [[endocrinology/dka-hhs#🎯 內專考點\|糖尿病酮酸中毒與高血糖高滲透壓狀態 DKA & HHS]] | 1 | 110 |
+| [[critical-care/aortic-dissection#危險因子：Marfan syndrome\|危險因子：Marfan syndrome]] | [[critical-care/aortic-dissection#🎯 內專考點\|主動脈剝離 Aortic Dissection]] | 1 | 110 |
 | [[critical-care/icu-nutrition#Refeeding syndrome\|Refeeding syndrome]] | [[critical-care/icu-nutrition#🎯 內專考點\|重症營養 Nutrition for Critically Ill Patients]] | 1 | 110 |
 | [[critical-care/icu-sedation#ICU-acquired weakness\|ICU-acquired weakness]] | [[critical-care/icu-sedation#🎯 內專考點\|ICU 止痛、鎮靜與肌肉鬆弛劑 Pain Control, Sedation, and Neuromuscular Blockade]] | 1 | 110 |
 | [[nephrology/calcium-phosphate-disorders#高血鈣：Primary hyperparathyroidism\|高血鈣：Primary hyperparathyroidism]] | [[nephrology/calcium-phosphate-disorders#🎯 內專考點\|鈣磷鎂異常 Calcium, Phosphate and Magnesium Disorders]] | 1 | 109 |
@@ -168,6 +171,7 @@ title: 內專考點總覽
 | [[critical-care/icu-sedation#抗精神病藥副作用鑑別\|抗精神病藥副作用鑑別]] | [[critical-care/icu-sedation#🎯 內專考點\|ICU 止痛、鎮靜與肌肉鬆弛劑 Pain Control, Sedation, and Neuromuscular Blockade]] | 1 | 105 |
 | [[emergency-medicine/poisoning-general-management#Opioid 過量處置\|Opioid 過量處置]] | [[emergency-medicine/poisoning-general-management#🎯 內專考點\|中毒病人的一般處置 General Management of Poisoned Patients]] | 1 | 105 |
 | [[nephrology/skin-disorders-in-kidney-disease#血管鈣化與 calciphylaxis 的藥物\|血管鈣化與 calciphylaxis 的藥物]] | [[nephrology/skin-disorders-in-kidney-disease#🎯 內專考點\|腎臟病的皮膚疾病 Skin Disorders in Kidney Disease]] | 1 | 104 |
+| [[critical-care/aortic-dissection#臨床診斷\|臨床診斷]] | [[critical-care/aortic-dissection#🎯 內專考點\|主動脈剝離 Aortic Dissection]] | 1 | 104 |
 
 ## 腎臟科 Nephrology
 
@@ -1008,6 +1012,26 @@ title: 內專考點總覽
 - 111-147｜Juvenile myoclonic epilepsy：哪個敘述不正確？
 
 ## 重症醫學 Critical Care
+
+### 主動脈剝離 Aortic Dissection
+
+**[[critical-care/aortic-dissection#臨床診斷|臨床診斷]]**（1 次）
+
+- 104-009｜清晨突發胸悶冷汗、背腹痠痛、BP 252/114 → 最可能的診斷
+
+**[[critical-care/aortic-dissection#AAS 的病理與分類|AAS 的病理與分類]]**（2 次）
+
+- 106-011｜急性主動脈症候群，何者錯誤（IMH 好發位置）
+- 113-004｜主動脈瘤與 AAS 新知，何者正確（fluoroquinolone）
+
+**[[critical-care/aortic-dissection#併發症：脊髓梗塞|併發症：脊髓梗塞]]**（2 次）
+
+- 105-180｜剝離住院中四肢無力、失禁，痛覺喪失但位置覺正常 → 最可能病變
+- 106-184｜剝離併胸脊髓梗塞，下肢哪些感覺受影響
+
+**[[critical-care/aortic-dissection#危險因子：Marfan syndrome|危險因子：Marfan syndrome]]**（1 次）
+
+- 110-018｜Marfan syndrome，何者錯誤（β-blocker）
 
 ### 急性呼吸窘迫症候群 Acute Respiratory Distress Syndrome (ARDS)
 

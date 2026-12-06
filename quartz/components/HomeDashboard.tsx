@@ -43,6 +43,7 @@ const ONCALL: [string, string][] = [
   ["emergency-medicine/poisoning-general-management", "中毒"],
   ["critical-care/ards", "ARDS"],
   ["critical-care/icu-sedation", "ICU 鎮靜"],
+  ["critical-care/aortic-dissection", "主動脈剝離"],
   ["infectious-disease/pneumonia/index", "肺炎"],
 ]
 
