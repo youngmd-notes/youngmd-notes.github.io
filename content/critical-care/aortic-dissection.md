@@ -74,12 +74,52 @@ tags:
 <div class="ov">
 <div class="ov-head">🧭 剝離四問：是不是 → 先穩住 → A 還是 B → 有沒有併發症</div>
 <div class="ov-grid">
-<div class="ov-card"><div class="ov-t">① 是不是 AAS？</div><ul><li>突發、<b>一開始就最痛</b>、撕裂感、往背走</li><li>看起來 shock 但<b>血壓很高</b></li><li>脈搏或<b>兩臂血壓差 &gt; 20 mmHg</b>、新的 <b>AR murmur</b>、neuro deficit</li><li>🆕 <b>ADD-RS ≥ 2</b> → 直接 CTA；≤ 1 加 <b>D-dimer</b></li></ul></div>
+<div class="ov-card"><div class="ov-t">① 是不是 AAS？</div><ul><li>突發、<b>一開始就最痛</b>、撕裂感、往背走</li><li>看起來 shock 但<b>血壓很高</b></li><li>脈搏或<b>兩臂血壓差 &gt; 20 mmHg</b>、新的 <b>AR murmur</b>、neuro deficit</li><li>🆕 <b>ADD-RS</b>（見下方）≥ 2 → 直接 CTA；≤ 1 加 <b>D-dimer</b></li></ul></div>
 <div class="ov-card"><div class="ov-t">② 先穩住</div><ul><li><b>A-line</b>（量沒被剝離影響的那隻手）、monitor、Foley、備血</li><li><b>Opioid 止痛</b></li><li><b>IV β-blocker 先</b>（esmolol、labetalol）</li><li>還高才加 <b>nicardipine／nitroprusside</b></li><li>🆕 SBP &lt; 120、HR 60–80（AHA）／≤ 60（ESC）</li></ul></div>
 <div class="ov-card"><div class="ov-t">③ A 還是 B？</div><ul><li>穩定：<b>ECG-gated CTA</b></li><li>不穩定：<b>床邊 TEE</b></li><li><b>Ascending 有撕到 = type A</b>（tear 在哪都一樣）</li><li>只在 left subclavian 之後 = type B</li><li>🆕 只有 arch = <b>non-A non-B</b></li></ul></div>
 <div class="ov-card"><div class="ov-t">④ 有沒有併發症？</div><ul><li>Type A → <b>緊急手術</b></li><li>B 併 <b>rupture、malperfusion、擴大、paraplegia、難控的痛或血壓</b> → <b>TEVAR</b></li><li>B 無併發症 → 內科＋追蹤</li><li>🆕 B 有 high-risk features → 14–90 天考慮 TEVAR</li></ul></div>
 </div>
 </div>
+
+### 🧾 ADD-RS 是什麼？怎麼算？
+
+**ADD-RS（Aortic Dissection Detection Risk Score）** 是一個床邊打分數的工具，用來回答一個問題：**「這個胸、背、腹痛的病人，剝離的機率高不高？要不要立刻送 CTA？」**
+
+- 來源：2010 ACCF/AHA 指引提出的三類高風險特徵；🆕 ESC 2024 把「ADD-RS＋D-dimer」寫進診斷流程（I B）
+- 它不是用來**確診**，而是用來**分流**：誰直接做影像、誰可以先抽 D-dimer
+
+**怎麼算：三類，每「類」有任何一項就算 1 分（不是每一項 1 分），總分 0–3**
+
+| 類別 | 有下列**任何一項**就 +1 | 小白提醒 |
+| --- | --- | --- |
+| **① 高風險病史** | Marfan 等結締組織病、主動脈疾病家族史、已知 aortic valve disease、近期主動脈操作（心臟手術、導管）、已知 thoracic aortic aneurysm | 問病史就知道；BAV 算在 aortic valve disease |
+| **② 高風險疼痛** | 胸、背或腹痛，且符合任一：**突然開始**、**劇烈**、**撕裂感（ripping／tearing）** | 這一類幾乎是剝離病人的標配 |
+| **③ 高風險身體檢查** | **Pulse deficit**、**兩臂 SBP 差**、**focal neuro deficit**（合併疼痛）、**新的 AR murmur**（合併疼痛）、**低血壓或 shock** | 一定要**兩手都量血壓**、摸四肢脈搏、聽 diastolic murmur |
+
+**算完怎麼用**
+
+<div class="oncall">
+<div class="oc-split three">
+<div class="oc-box r"><span class="oc-ans">ADD-RS ≥ 2（高風險）</span><br/><b>直接做影像</b>（CTA，不穩定做 TEE）<br/><b>不要</b>靠 D-dimer 排除：這群人 D-dimer 陰性仍可能是 AAS</div>
+<div class="oc-box b"><span class="oc-ans">ADD-RS 0–1（低到中風險）</span><br/>抽 <b>D-dimer</b><br/>≥ 500 ng/mL → <b>做 CTA</b><br/>&lt; 500 ng/mL → AAS 機率很低，找其他原因</div>
+<div class="oc-box a"><span class="oc-ans">⚠️ 不管幾分都要直接影像</span><br/>血行動力學不穩<br/><b>CXR widened mediastinum</b><br/>床邊 echo 看到 flap、root 擴大、心包積液<br/>臨床上就是很像</div>
+</div>
+</div>
+
+> [!example] 例子：怎麼算
+> - 55 歲、高血壓，**突然**背痛很劇烈（②＋1），兩手血壓 168/90 vs 132/80（③＋1），沒有結締組織病或主動脈病史（①0）→ **ADD-RS 2 → 直接 CTA**
+> - 45 歲、悶悶的胸痛慢慢變強（②0），身體檢查正常（③0），沒有相關病史（①0）→ **ADD-RS 0** → 抽 D-dimer：< 500 → 剝離可能性很低，往 ACS、PE 等其他方向找
+
+> [!tip] 為什麼可以這樣排除？
+> - **ADvISED 研究**（1850 位懷疑 AAS 的急診病人）：**ADD-RS ≤ 1＋D-dimer < 500 ng/mL** 這組，只漏掉約 **0.3%**（約 1／300）的 AAS，而且幾乎一半的病人可以免做 CTA
+> - 少數被漏掉的病人，多半 **CXR 有 widened mediastinum** → 所以 CXR 異常就直接影像
+> - D-dimer 對 AAS 很敏感（約 97%），但**不特異**（PE、感染、手術後都會高）→ 只能拿來**排除**，不能拿來確診
+
+> [!warning] 小白常犯的錯
+> - 把三類當成「每一項 1 分」→ 分數算太高；**每類最多 1 分**
+> - ADD-RS ≥ 2 還先等 D-dimer → **延誤影像**
+> - 只量一隻手的血壓 → 少算 ③，也可能誤判血壓
+> - 忘了 ADD-RS 只是分流工具：**臨床上很像就做影像**，不要被分數綁住
 
 ### ⏱️ 時間軸：從到院到一輩子
 
@@ -112,7 +152,7 @@ tags:
 **到院 10 分鐘：要不要想到剝離？**
 
 - 痛的三問全中：**撕裂感、從肩胛間往背、一開始就最痛**（原書：三個問題問齊，臨床準確度可近 90%）
-- 🆕 ADD-RS：pain 1 分＋exam（新的 AR murmur、兩臂血壓差算 perfusion deficit）1 分 = **2 分 → 高風險，直接影像**，不用等 D-dimer
+- 🆕 ADD-RS（算法見上方）：疼痛類 1 分＋身體檢查類（新的 AR murmur、兩臂血壓差）1 分 = **2 分 → 高風險，直接影像**，不用等 D-dimer
 - ==不能給 heparin、antiplatelet、thrombolytics==，直到排除剝離
 
 **同時開始穩住**
@@ -989,6 +1029,7 @@ tags:
 - Hagan PG, Nienaber CA, Isselbacher EM, et al. The International Registry of Acute Aortic Dissection (IRAD): new insights into an old disease. *JAMA*. 2000;283:897–903.
 - Tsai TT, Bossone E, Isselbacher EM, et al. Clinical characteristics of hypotension in patients with acute aortic dissection. *Am J Cardiol*. 2005;95:48–52.
 - Nienaber CA, Rousseau H, Eggebrecht H, et al. Randomized comparison of strategies for type B aortic dissection: the INvestigation of STEnt Grafts in Aortic Dissection (INSTEAD) trial. *Circulation*. 2009;120:2519–2528.
+- Nazerian P, Mueller C, Soeiro AM, et al. Diagnostic accuracy of the aortic dissection detection risk score plus D-dimer for acute aortic syndromes: the ADvISED prospective multicenter study. *Circulation*. 2018;137:250–258.
 - Lee CC, Lee MT, Chen YS, et al. Risk of aortic dissection and aortic aneurysm in patients taking oral fluoroquinolone. *JAMA Intern Med*. 2015;175(11):1839–1847.
 - Shores J, Berger KR, Murphy EA, Pyeritz RE. Progression of aortic dilatation and the benefit of long-term beta-adrenergic blockade in Marfan's syndrome. *N Engl J Med*. 1994;330:1335–1341.
 - 內專考題：[內專刷題網站](http://imboard.dirty-wolf.com/)（104-009、106-011、113-004、105-180、106-184、110-018）
