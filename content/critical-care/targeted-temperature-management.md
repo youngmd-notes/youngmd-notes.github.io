@@ -464,6 +464,58 @@ xychart-beta
   - → 腦傷風險較高的病人可能仍適合 33 °C；有研究顯示**情況較差者 33 °C 較好、較輕者較高溫度較好**
   - 還沒有依**疾病嚴重度**分組的 RCT
 
+### 📑 TTM（2013）vs TTM2（2021）原文精讀比較
+
+> [!info] 為什麼這兩篇最重要
+> - 2002 年 HACA、Bernard 讓 32–34 °C 成為常規，但對照組**沒有控溫、很多人發燒**
+> - **TTM** 問：好處是來自低溫，還是來自**不發燒**？→ 33 vs 36 °C
+> - **TTM2** 再往前一步：33 °C vs **只預防發燒的常溫** → 結果直接改寫了 2021 年之後的指引
+> - 兩篇是同一個研究團隊（Nielsen、Friberg，瑞典 Lund），設計一脈相承
+
+| | **TTM**（NEJM 2013） | **TTM2**（NEJM 2021） |
+| --- | --- | --- |
+| **問題** | 33 °C 有沒有比 36 °C 好？（兩組都預防發燒） | 33 °C 有沒有比**常溫＋早期治療發燒**好？ |
+| **規模** | 36 個 ICU（歐洲、澳洲），n = 950（分析 939） | 國際多中心（歐洲、澳洲、紐西蘭、美國），n = 1,900（ITT 1,861） |
+| **族群** | OHCA、推定心因性、**任何節律**；GCS < 8 | OHCA、推定**心因性或原因不明**、任何節律；**不能 obey command**（FOUR motor < 4）且對痛無語言反應 |
+| **主要排除** | ROSC 到篩選 > 240 min；**沒目擊＋asystole**；ICH 或 stroke；體溫 < 30 °C | ROSC 到篩選 > 180 min；**沒目擊＋asystole**；有照護限制（DNR 等） |
+| **低溫組** | 33 °C；隨機分派後 **28 h** 開始回溫，**0.5 °C/h** 回到 37 °C | 33 °C（中位數 **3 h** 到 34 °C）；**28 h** 開始回溫，**⅓ °C/h** 回到 37 °C |
+| **對照組** | **36 °C**，同樣 28 h 後 0.5 °C/h 回到 37 °C | **常溫：≤ 37.5 °C**；先用藥物與保守方法，**≥ 37.8 °C 才上裝置（設 37.5 °C）**；**< 37.8 °C 不主動加溫也不降溫** |
+| **介入期** | **36 h**（從隨機分派起算）；之後昏迷者 **< 37.5 °C 到 arrest 後 72 h** | **40 h**；之後昏迷者 **36.5–37.7 °C 到隨機分派後 72 h** |
+| **裝置使用** | 兩組都用：表面 76%、血管內 24% | 低溫組 **95%** vs 常溫組 **46%** |
+| **鎮靜** | 兩組強制鎮靜到 36 h | 兩組強制鎮靜到 40 h |
+| **神經預後** | 介入結束後 **72 h**，由不知分組的醫師評估 | 隨機分派後 **≥ 96 h**，由不知分組的醫師評估 |
+| **基線特徵** | 目擊 89–90%、旁人 CPR 73%、**可電擊節律約 80%**、ROSC 中位數 25 min、到院 35.2–35.3 °C、STEMI 約 40%、shock 14–15% | 目擊 91–92%、旁人 CPR 78–82%、**可電擊節律 72–75%**、ROSC 中位數 25 min、到院 35.3–35.4 °C、STEMI 約 40%、shock 28–30% |
+| **主要結果** | 試驗結束時死亡 **50% vs 48%**，HR 1.06（0.89–1.28），P = 0.51 | 6 個月死亡 **50% vs 48%**，RR 1.04（0.94–1.14），P = 0.37 |
+| **神經功能** | 180 天 CPC 3–5：54% vs 52%；mRS 4–6：52% vs 52% | 6 個月 mRS 4–6：**55% vs 55%**；生活品質（EQ-5D）相同 |
+| **次族群** | 6 個預設次族群一致，都沒差 | 性別、年齡、ROSC 時間、**初始節律（含非電擊）**、shock 都沒差 |
+| **副作用** | 嚴重不良事件 93% vs 90%（P = 0.09）；**低血鉀 19% vs 13%** | **造成血行動力學不穩的心律不整 24% vs 16%**（RR 1.45）；pneumonia（36% vs 35%）、sepsis、bleeding 沒差 |
+| **作者自述限制** | ICU 團隊知道分組；沒有鎮靜、NMBA 的詳細資料；有國家要求事前同意，排除不少人 | **沒有「完全不控溫」組**；鎮靜、預後流程不一定代表日常照護；只收 OHCA 心因性或原因不明；降溫速度比真實世界快 |
+| **一句話結論** | 33 °C **沒有比 36 °C 好**，也沒有比較差 | 33 °C **沒有比常溫＋預防發燒好**，心律不整還比較多 |
+
+> [!info] 🆕 2025 國際指引怎麼吸收這兩篇
+> - **AHA 2025（Part 11）**
+>   - 所有 ROSC 後**不能 obey command** 的成人，不論 OHCA 或 IHCA、不論節律，都要刻意控溫（1, B-R）→ 沿用兩篇「任何節律」的納入方式，再擴大到 IHCA
+>   - 溫度 **32–37.5 °C** 選一個固定值（1, B-R）→ 下限來自 33 °C 組，上限來自 TTM2 常溫組
+>   - 控溫**總時長 ≥ 36 h**（2a）；AHA 提到兩個大型 TTM 試驗都是**全程 72 h**
+>   - 次族群用低溫或常溫哪個較好**仍不確定**（2b）；TTM2＋HYPERION 的非電擊節律病人層級合併分析也沒有差別
+> - **ERC-ESICM 2025**
+>   - 不再建議常規低溫，改成**主動預防發燒 ≤ 37.5 °C、持續 36–72 h** → 幾乎就是 TTM2 常溫組的做法
+>   - ROSC 後已輕度低溫**不要主動加溫** → 對應 TTM2「< 37.8 °C 不主動加溫或降溫」
+>   - 用回饋式裝置預防發燒
+
+> [!tip] 💬 Comment：住院醫師該帶走什麼
+> 1. **兩篇加起來的訊息**：TTM2 作者自己說，36 °C 可以視為常溫的下限，所以兩篇合起來代表**低溫比常溫有意義好處的可能性很低**
+> 2. **真正有效的可能是「不發燒」**：TTM2 常溫組的溫度跟 HACA 的沒控溫組差不多，但有一半的人在發燒時被裝置壓下來；所以 TTM2 回答的是「低溫 vs 預防發燒」，**不是**「控溫 vs 不控溫」
+> 3. **低溫的代價**：TTM 多了低血鉀，TTM2 多了血行動力學不穩的心律不整 → 這是「沒有好處時就選常溫或 36 °C」的實際理由
+> 4. **外推要小心**：兩篇都是 **OHCA、心因性為主、目擊 > 90%、旁人 CPR 73–82%、可電擊節律 7–8 成**；IHCA、非心因性（例如窒息、溺水、中毒）、no-flow 很長的病人，試驗沒有好好回答
+> 5. **兩篇的流程本身就是答案**：
+>    - 「到溫後約 24 h → 回溫 → 預防發燒到 72 h」就是兩篇共同的骨架
+>    - TTM2 常溫組「≥ 37.8 °C 才上裝置、設 37.5 °C、< 37.8 °C 不主動加溫」就是現在常溫策略的實際操作
+> 6. **還沒有答案的問題**：
+>    - 腦傷較重的人 33 °C 會不會有好處（依嚴重度分組的 RCT 還沒有）
+>    - 裝置一開始就上 vs 發燒才上（STEPCARE 的 TEMP-CARE 正在比較）
+>    - 33 °C 要冷多久（ICECAP：延長沒有更好）
+
 ### 原書的建議與做法
 
 - 2020 ACLS：**OHCA 不論初始節律都建議 TTM**；IHCA **可考慮**（資料較少）
@@ -791,9 +843,9 @@ xychart-beta
 - Meurer WJ, Yeatts SD, Geocadin RG, et al. Duration of therapeutic hypothermia after out-of-hospital cardiac arrest: the ICECAP randomized clinical trial. *JAMA*. Published online August 5, 2026. doi:10.1001/jama.2026.10247
 - Hypothermia after Cardiac Arrest Study Group. Mild therapeutic hypothermia to improve the neurologic outcome after cardiac arrest. *N Engl J Med*. 2002;346:549–556.
 - Bernard SA, Gray TW, Buist MD, et al. Treatment of comatose survivors of out-of-hospital cardiac arrest with induced hypothermia. *N Engl J Med*. 2002;346:557–563.
-- Nielsen N, Wetterslev J, Cronberg T, et al. Targeted temperature management at 33°C versus 36°C after cardiac arrest. *N Engl J Med*. 2013;369:2197–2206.
+- Nielsen N, Wetterslev J, Cronberg T, et al. Targeted temperature management at 33°C versus 36°C after cardiac arrest. *N Engl J Med*. 2013;369:2197–2206. doi:10.1056/NEJMoa1310519（全文由 Young 提供）
 - Lascarrou JB, Merdji H, Le Gouge A, et al. Targeted temperature management for cardiac arrest with nonshockable rhythm (HYPERION). *N Engl J Med*. 2019;381:2327–2337.
-- Dankiewicz J, Cronberg T, Lilja G, et al. Hypothermia versus normothermia after out-of-hospital cardiac arrest (TTM2). *N Engl J Med*. 2021;384:2283–2294.
+- Dankiewicz J, Cronberg T, Lilja G, et al. Hypothermia versus normothermia after out-of-hospital cardiac arrest (TTM2). *N Engl J Med*. 2021;384:2283–2294. doi:10.1056/NEJMoa2100591（全文由 Young 提供）
 - Kirkegaard H, Søreide E, de Haas I, et al. Targeted temperature management for 48 vs 24 hours and neurologic outcome after out-of-hospital cardiac arrest (TTH48). *JAMA*. 2017;318:341–350.
 - Hassager C, Schmidt H, Møller JE, et al. Duration of device-based fever prevention after cardiac arrest (BOX). *N Engl J Med*. 2023;388:888–897.
 - TEMP-CARE（STEPCARE 試驗的溫度部分）study protocol: Fever management with or without a temperature control device after out-of-hospital cardiac arrest and resuscitation. *Acta Anaesthesiol Scand*. 2025;69(5):e70034.
