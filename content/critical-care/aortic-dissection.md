@@ -1017,6 +1017,7 @@ tags:
 - [[cardiology/syncope/symptom-to-diagnosis/syncope-5-structural|暈厥：結構性心臟病]]（剝離與 tamponade 造成的暈厥）
 - [[critical-care/icu-sedation|ICU 止痛、鎮靜與肌肉鬆弛劑]]（opioid 止痛）
 - [[critical-care/targeted-temperature-management|目標溫度管理 TTM]]
+- [[critical-care/massive-hemoptysis|大量咳血]]
 
 ## 參考資料
 

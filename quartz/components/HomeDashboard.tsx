@@ -44,6 +44,7 @@ const ONCALL: [string, string][] = [
   ["critical-care/ards", "ARDS"],
   ["critical-care/icu-sedation", "ICU 鎮靜"],
   ["critical-care/aortic-dissection", "主動脈剝離"],
+  ["critical-care/massive-hemoptysis", "大量咳血"],
   ["infectious-disease/pneumonia/index", "肺炎"],
 ]
 

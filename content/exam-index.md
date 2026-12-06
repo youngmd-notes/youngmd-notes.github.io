@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **454 次考題**，分布在 **38 篇筆記、160 個考點**。
+目前共整理 **459 次考題**，分布在 **39 篇筆記、163 個考點**。
 
 ## 最常考的考點
 
@@ -110,8 +110,10 @@ title: 內專考點總覽
 | [[infectious-disease/covid-19-idsa/covid-exam#感染管制\|感染管制]] | [[infectious-disease/covid-19-idsa/covid-exam#🎯 內專考點\|⑦內專考點 Board Exam Review]] | 2 | 106、111 |
 | [[infectious-disease/pneumonia/pna-exam#診斷檢查\|診斷檢查]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 104、111 |
 | [[neurology/seizure-management#Generalized epilepsy syndromes\|Generalized epilepsy syndromes]] | [[neurology/seizure-management#🎯 內專考點\|癲癇發作的臨床處置 Seizure Management]] | 2 | 108、111 |
+| [[critical-care/massive-hemoptysis#穩定病人下一步\|穩定病人下一步]] | [[critical-care/massive-hemoptysis#🎯 內專考點\|大量咳血 Massive Hemoptysis]] | 2 | 107、111 |
 | [[emergency-medicine/poisoning-general-management#Enhanced elimination：哪些藥 HD 洗不掉\|Enhanced elimination：哪些藥 HD 洗不掉]] | [[emergency-medicine/poisoning-general-management#🎯 內專考點\|中毒病人的一般處置 General Management of Poisoned Patients]] | 2 | 104、111 |
 | [[cardiology/heart-failure-esc-2026/hf26-exam#裝置與心肌病\|裝置與心肌病]] | [[cardiology/heart-failure-esc-2026/hf26-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 110 |
+| [[critical-care/massive-hemoptysis#Pulmonary-renal syndrome（DAH）\|Pulmonary-renal syndrome（DAH）]] | [[critical-care/massive-hemoptysis#🎯 內專考點\|大量咳血 Massive Hemoptysis]] | 2 | 106、110 |
 | [[cardiology/atrial-fibrillation/af-exam#Cardioversion 前後的抗凝\|Cardioversion 前後的抗凝]] | [[cardiology/atrial-fibrillation/af-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 107、109 |
 | [[cardiology/dyslipidemia-esc/lipid-esc-exam#DM 的血脂與血壓目標\|DM 的血脂與血壓目標]] | [[cardiology/dyslipidemia-esc/lipid-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 2 | 108、109 |
 | [[infectious-disease/influenza-idsa/flu-exam#抗病毒藥物與預防性投藥\|抗病毒藥物與預防性投藥]] | [[infectious-disease/influenza-idsa/flu-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 106、109 |
@@ -153,6 +155,7 @@ title: 內專考點總覽
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Cholecystitis 的影像\|Cholecystitis 的影像]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 1 | 108 |
 | [[critical-care/icu-book/icu-11-fluid-management#輸液的雙面刃\|輸液的雙面刃]] | [[critical-care/icu-book/icu-11-fluid-management#🎯 內專考點\|ICU Book 11｜輸液管理 Fluid Management]] | 1 | 108 |
 | [[critical-care/icu-nutrition#管灌與 aspiration\|管灌與 aspiration]] | [[critical-care/icu-nutrition#🎯 內專考點\|重症營養 Nutrition for Critically Ill Patients]] | 1 | 108 |
+| [[critical-care/massive-hemoptysis#病因與出血來源\|病因與出血來源]] | [[critical-care/massive-hemoptysis#🎯 內專考點\|大量咳血 Massive Hemoptysis]] | 1 | 108 |
 | [[critical-care/targeted-temperature-management#ROSC 後找原因\|ROSC 後找原因]] | [[critical-care/targeted-temperature-management#🎯 內專考點\|目標溫度管理 Targeted Temperature Management]] | 1 | 108 |
 | [[nephrology/therapeutic-plasma-exchange#TTP：TPE 是救命治療\|TTP：TPE 是救命治療]] | [[nephrology/therapeutic-plasma-exchange#🎯 內專考點\|治療性血漿置換 Therapeutic Plasma Exchange]] | 1 | 107 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#Electrical storm\|Electrical storm]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 1 | 107 |
@@ -1140,6 +1143,22 @@ title: 內專考點總覽
 **[[critical-care/icu-sedation#抗精神病藥副作用鑑別|抗精神病藥副作用鑑別]]**（1 次）
 
 - 105-182｜憂鬱症用藥後發燒、僵直、反射亢進 → serotonin syndrome
+
+### 大量咳血 Massive Hemoptysis
+
+**[[critical-care/massive-hemoptysis#病因與出血來源|病因與出血來源]]**（1 次）
+
+- 108-090｜咳血病因與出血量，哪一組正確
+
+**[[critical-care/massive-hemoptysis#穩定病人下一步|穩定病人下一步]]**（2 次）
+
+- 111-029｜Bronchiectasis 持續大量咳血但生命徵象穩定 → 急診優先安排
+- 107-040｜COPD 咳血約 100 mL、凝血正常、CT 左下葉局部 GGO → 下一步
+
+**[[critical-care/massive-hemoptysis#Pulmonary-renal syndrome（DAH）|Pulmonary-renal syndrome（DAH）]]**（2 次）
+
+- 110-118｜咳血＋雙側浸潤＋Hb 5.4＋血尿蛋白尿、Cr 7.2 → 最合適的檢查
+- 106-073｜鼻竇炎＋咳血＋血尿 RBC cast＋ANCA 陽性 → 診斷
 
 ### 目標溫度管理 Targeted Temperature Management
 
