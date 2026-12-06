@@ -73,6 +73,9 @@ tags:
 > **30 秒回答**：
 > 「這也是我們最注意的地方。前 30 天 finerenone 組的看診比例比較低，79.4% 對 83.5%，所以早期的差異，有一部分可能來自 spironolactone 組比較常就醫、比較容易被記錄到 AF。但是第 31 天以後，兩組的看診和 ECG 頻率沒有明顯差別；而只計算第 91 到 730 天事件的分析，**==HR 仍然是 0.51==**（0.28–0.91）。所以差異不是只靠早期事件。」
 >
+> **可能追問**：FIDELIO-DKD 的曲線大約半年才分開，你們為什麼一個月內就分開？
+> → 「這正是我們認為前 90 天的差異主要來自偵測偏差與干擾的原因。排除前 90 天後結果方向不變，和 RCT 中後期才出現差異的時間軸相符，但我們的結論仍是相關。」
+>
 > **可能追問**：KM 曲線在 90 天之後看起來沒有再拉開多少？
 > → 「是的，主分析的曲線在 90 天後只再拉開約 0.5 個百分點。Lag window 分析是另一次重新配對的族群，兩者不完全一致，我們把這一點列在限制裡。」
 >
@@ -216,9 +219,9 @@ tags:
 > **📖 資料包**：p.4「追蹤 730 天」第 (2) 點；p.42「另一種研究藥」那一列｜**🖥️ 簡報**：第 5 頁
 
 > [!question]- Q19｜為什麼 finerenone 的 AF 會比較少？機轉是什麼？
-> 「這個研究是觀察性研究，不能回答機轉。背景是 aldosterone 會促進 atrial fibrosis；兩種藥都阻斷 mineralocorticoid receptor，但 finerenone 的選擇性較高，這是可能的解釋，需要其他研究驗證。」
+> 「這個研究是觀察性研究，不能回答機轉。背景是實驗研究顯示 aldosterone 會促進 atrial remodeling。**如果** 90 天後的差異有一部分反映兩藥的不同，可能的解釋有三個：finerenone 在心臟的分布較多；細胞與動物實驗中它抑制促纖維化基因的方式和 steroidal MRA 不同；spironolactone 的副作用較多，長期可能較常中斷用藥。這些都還沒有在人身上直接比較過。」
 >
-> **📖 資料包**：沒有機轉的內容；p.2 只有 finerenone 和 placebo 比的 AF 結果｜**🖥️ 簡報**：第 3 頁
+> **📖 資料包**：沒有機轉的內容；p.2 只有 finerenone 和 placebo 比的 AF 結果。詳細整理見 [[trinetx/c27-finerenone-af/c27-8-slides-walkthrough|⑧]] 的「主線三」｜**🖥️ 簡報**：第 3 頁
 
 > [!question]- Q20｜這個結果能外推到台灣的病人嗎？
 > 「資料來自美國 77 家醫療機構，外推到台灣要保守。配對前 finerenone 組的 Asian 占 23.0%，但我們沒有做族群別的分析。」
@@ -246,6 +249,7 @@ tags:
 - [[trinetx/c27-finerenone-af/c27-4-supplement|④ 補充資料]]
 - [[trinetx/c27-finerenone-af/c27-5-discussion|⑤ 故事線、Discussion 與上台準備]]（另有一組依資料包整理的練習題）
 - [[trinetx/c27-finerenone-af/c27-6-tte-check|⑥ 用 Target Trial 的眼光逐項檢查]]
+- [[trinetx/c27-finerenone-af/c27-8-slides-walkthrough|⑧ 競賽簡報逐頁：逐字稿與評審提問]]
 
 ## 參考資料
 

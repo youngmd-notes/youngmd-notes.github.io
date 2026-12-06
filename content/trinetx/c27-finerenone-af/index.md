@@ -91,6 +91,10 @@ cssclasses:
 <div class="af-num">⑦</div>
 <div class="af-body"><div class="af-title">競賽問答預演（3 分鐘 Q&amp;A）</div><div class="af-desc">20 題評審可能的提問，依可能性分三級；每題有 <b>30 秒口語回答</b>、可能的追問，以及<b>教學資料包頁碼</b>與簡報頁碼對照</div><div class="af-cover">對照資料包頁碼｜簡報 14 頁版</div></div>
 </a>
+<a class="af-card internal" href="/trinetx/c27-finerenone-af/c27-8-slides-walkthrough">
+<div class="af-num">⑧</div>
+<div class="af-body"><div class="af-title">競賽簡報逐頁：逐字稿與評審提問</div><div class="af-desc">14 頁簡報逐頁呈現：<b>投影片 → 逐字稿 → 這一頁可能被問的問題與回答</b>；融入指導老師補充的兩階段解讀、第 3 與第 6 頁的銜接、可能的機轉</div><div class="af-cover">簡報 14 頁版｜含老師補充</div></div>
+</a>
 </div>
 
 ## 建議的準備順序
@@ -102,6 +106,7 @@ cssclasses:
 4. 讀 ③ 開頭的 **7 個概念**，再照順序看圖表、寫 Results
 5. 用 ⑤ 的故事線安排 Discussion，練習回答評審問題
 6. 上台前用 ⑦ 預演問答：先遮住答案自己講 30 秒，再對照資料包頁碼複習
+7. 用 ⑧ 逐頁對著投影片念逐字稿、計時，並練習每一頁的提問
 
 ## 參考資料
 
