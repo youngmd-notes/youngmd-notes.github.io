@@ -17,36 +17,24 @@ tags:
 ---
 
 > [!abstract] 一句話重點
-> - **要先想到才診斷得出來**：未治療的 acute type A ==前 48 小時死亡約 50%（每小時約 1%）==
-> - **三個臨床線索**：
->   1. **痛**：突發、一開始就最痛、tearing／ripping，從胸口或肩胛間往背、往下走
->   2. **看起來 shock 但血壓很高**（交感、疼痛）
->   3. **Aortic branch occlusion**：脈搏或兩臂血壓差 > 20 mmHg、stroke、下肢缺血、腎或腸缺血、paraplegia
-> - **先穩住再確診（anti-impulse therapy）**：==先 IV β-blocker 壓心跳，再加 vasodilator==；同時給 opioid 止痛
->   - 原書：SBP **100–110**、HR **< 60**
->   - 🆕 **ACC/AHA 2022**：SBP **< 120**、HR **60–80**；🆕 **ESC 2024**：SBP **< 120**、HR **≤ 60**；都是「器官灌流可接受的最低血壓」
->   - ==Nitroprusside 不可單獨用==：反射性心跳加快 → dP/dt 上升；要在 β-blocker 把 HR 壓下來後才加
-> - **確診**：穩定 → **ECG-gated CTA**（🆕 ESC 2024：neck 到 pelvis）；不穩定、不能出 ICU → **床邊 TEE**；TTE 只能篩檢，**不能因此延誤 CT 或 TEE**
->   - 🆕 **ADD-RS＋D-dimer**：ADD-RS ≤ 1 且 D-dimer < 500 ng/mL → 可協助排除（ESC 2024 I B）
+> - **想到它**：突發、一開始就最痛的撕裂痛＋**血壓高卻像 shock**＋**兩臂血壓差或脈搏不見** → 先想剝離
+> - **先穩住**：opioid 止痛 → ==IV β-blocker 先壓心跳== → 血壓還高才加 vasodilator
+>   - 🆕 目標 **SBP < 120**、**HR 約 60**（AHA 60–80、ESC ≤ 60）；看意識、尿量、lactate
+> - **確診**：穩定 → **ECG-gated CTA**；不穩定 → **床邊 TEE**；TTE 只能篩檢
+>   - 🆕 **ADD-RS ≤ 1＋D-dimer < 500** → 可排除
 > - **分型決定治療**：
->   - **Type A**（累及 ascending，不論 tear 在哪）→ ==緊急手術==；只有深度昏迷或瀕死才放棄
->   - **Type B uncomplicated** → **內科降壓＋追蹤**（存活約 80%）；🆕 有 high-risk features → 亞急性期（14–90 天）考慮 **TEVAR**（ESC 2024 IIa）
->   - **Type B complicated**（rupture、malperfusion、擴大、paraplegia、難控的痛或血壓）→ **TEVAR 第一線**；結締組織病（Marfan 等）→ open surgery
-> - **低血壓 = 大事**：想到 **tamponade**（type A 最常見死因）、rupture、**量到被剝離影響的那隻手（pseudohypotension）**；升壓用 **phenylephrine 或 norepinephrine**，避免 dopamine、dobutamine
-> - ==絕對不能溶栓==：胸痛＋ST elevation（尤其 **inferior／RCA**）先想一下是不是 type A 剝離到冠狀動脈
-> - **IMH、PAU 當作剝離處理**；IMH 33–47% 會進展成典型剝離
-> - **一輩子控血壓＋影像追蹤**：85% false lumen 持續通暢；血壓沒控好 → 日後動脈瘤 45.5% vs 17.4%
+>   - **Type A**（ascending 有撕到）→ ==緊急手術==
+>   - **Type B**：有併發症 → **TEVAR**；沒有 → 內科＋追蹤
+> - **低血壓**：先找 **tamponade**、rupture、**量錯手**；升壓用 **phenylephrine**
+> - **絕對不要**：==確診前溶栓、抗凝、抗血小板==；**單用 vasodilator**
+> - **長期**：β-blocker、終身控壓、CT 追蹤（85% false lumen 一直通）
 
-> [!info] 這篇的來源與讀法
-> - **主要來源**：Cotarlan V, Panza A. Chapter 41: Aortic Dissection. *Hall, Schmidt and Wood's Principles of Critical Care*, 5th ed（參考資料庫：`重症醫學/Aortic dissection.pdf`）
-> - 原書主要依據 **2010 ACCF/AHA** 與 **2014 ESC**；之後的新版已用 🆕 標出：
->   - **2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease**
->   - **2024 ESC Guidelines for the management of peripheral arterial and aortic diseases**
-> - **怎麼讀**：
->   1. **🔰 重症小白先讀**：觀念、四個問題、時間軸、兩位病人的實戰演練、查房五問、出狀況處理、特殊病人、常見問題、醫囑範例（**照著做就好**）
->   2. **🗺️ 總綱**：值班時一張圖做決定
->   3. **📚 原書深入**：依原書順序整理的病理、分類、臨床表現、影像、藥物、手術與預後；原書圖表改用自己的版面，原圖在私人參考資料庫，只有你看得到
-> - 和 [[critical-care/ccu-orientation/ccu-7-other|CCU：其他急症（主動脈剝離、高血壓急症）]] 互補：那篇是 CCU 講義的重點摘要，這篇是完整版
+> [!info] 這篇怎麼讀
+> - **值班趕時間** → 直接跳 **🗺️ 總綱**（一張表＋四步驟）
+> - **第一次學** → 從 **🔰 重症小白先讀** 開始：觀念 → 四個問題 → ADD-RS → 兩位病人 → 查房、出狀況、醫囑
+> - **想知道為什麼** → **📚 原書深入**（原圖只有你看得到）
+> - **來源**：Hall's *Principles of Critical Care* 5th ed, Ch41（參考資料庫 `重症醫學/Aortic dissection.pdf`）；🆕＝**ACC/AHA 2022**、**ESC 2024** 已更新的地方
+> - CCU 講義精簡版：[[critical-care/ccu-orientation/ccu-7-other|CCU：其他急症]]
 
 ## 🔰 重症小白先讀：一頁搞懂主動脈剝離
 
@@ -58,7 +46,7 @@ tags:
 - 剝離是血從 **intimal tear** 鑽進 **media**，把主動脈壁撕成兩層，形成 **false lumen**（通常比 true lumen 大）
 - 每一次心跳都在**繼續撕**：撕得多快取決於兩件事
   1. **血壓多高**
-  2. **每一下打得多猛（dP/dt）**＝左心室壓力上升的速度
+  2. **每一下打得多猛**（dP/dt，左心室壓力上升的速度）
 - 所以第一步不是單純「降血壓」，而是 **anti-impulse therapy**：==先讓心跳慢下來、每一下變溫和（β-blocker），再把血壓降下來（vasodilator）==
 - 撕到哪裡就壞到哪裡：
   - 往**近端**撕 → **aortic regurgitation**、**冠狀動脈**（RCA 最常見）、**心包膜**（tamponade）
@@ -73,7 +61,7 @@ tags:
 
 <div class="ov">
 <div class="ov-head">🧭 剝離四問：是不是 → 先穩住 → A 還是 B → 有沒有併發症</div>
-<div class="ov-grid">
+<div class="ov-grid four">
 <div class="ov-card"><div class="ov-t">① 是不是 AAS？</div><ul><li>突發、<b>一開始就最痛</b>、撕裂感、往背走</li><li>看起來 shock 但<b>血壓很高</b></li><li>脈搏或<b>兩臂血壓差 &gt; 20 mmHg</b>、新的 <b>AR murmur</b>、neuro deficit</li><li>🆕 <b>ADD-RS</b>（見下方）≥ 2 → 直接 CTA；≤ 1 加 <b>D-dimer</b></li></ul></div>
 <div class="ov-card"><div class="ov-t">② 先穩住</div><ul><li><b>A-line</b>（量沒被剝離影響的那隻手）、monitor、Foley、備血</li><li><b>Opioid 止痛</b></li><li><b>IV β-blocker 先</b>（esmolol、labetalol）</li><li>還高才加 <b>nicardipine／nitroprusside</b></li><li>🆕 SBP &lt; 120、HR 60–80（AHA）／≤ 60（ESC）</li></ul></div>
 <div class="ov-card"><div class="ov-t">③ A 還是 B？</div><ul><li>穩定：<b>ECG-gated CTA</b></li><li>不穩定：<b>床邊 TEE</b></li><li><b>Ascending 有撕到 = type A</b>（tear 在哪都一樣）</li><li>只在 left subclavian 之後 = type B</li><li>🆕 只有 arch = <b>non-A non-B</b></li></ul></div>
@@ -90,11 +78,14 @@ tags:
 
 **怎麼算：三類，每「類」有任何一項就算 1 分（不是每一項 1 分），總分 0–3**
 
-| 類別 | 有下列**任何一項**就 +1 | 小白提醒 |
-| --- | --- | --- |
-| **① 高風險病史** | Marfan 等結締組織病、主動脈疾病家族史、已知 aortic valve disease、近期主動脈操作（心臟手術、導管）、已知 thoracic aortic aneurysm | 問病史就知道；BAV 算在 aortic valve disease |
-| **② 高風險疼痛** | 胸、背或腹痛，且符合任一：**突然開始**、**劇烈**、**撕裂感（ripping／tearing）** | 這一類幾乎是剝離病人的標配 |
-| **③ 高風險身體檢查** | **Pulse deficit**、**兩臂 SBP 差**、**focal neuro deficit**（合併疼痛）、**新的 AR murmur**（合併疼痛）、**低血壓或 shock** | 一定要**兩手都量血壓**、摸四肢脈搏、聽 diastolic murmur |
+<div class="ov">
+<div class="ov-head">🧾 ADD-RS：三類，每類有任何一項就 +1（總分 0–3）</div>
+<div class="ov-grid">
+<div class="ov-card"><div class="ov-t">① 高風險病史 +1</div><ul><li>Marfan 等<b>結締組織病</b></li><li><b>主動脈疾病家族史</b></li><li>已知 <b>aortic valve disease</b>（含 BAV）</li><li><b>近期主動脈操作</b>（心臟手術、導管）</li><li>已知 <b>thoracic aortic aneurysm</b></li></ul><p>👉 問病史就知道</p></div>
+<div class="ov-card"><div class="ov-t">② 高風險疼痛 +1</div><ul><li>胸、背或腹痛，且符合任一：</li><li><b>突然開始</b></li><li><b>劇烈</b></li><li><b>撕裂感</b>（ripping／tearing）</li></ul><p>👉 幾乎是剝離病人的標配</p></div>
+<div class="ov-card"><div class="ov-t">③ 高風險身體檢查 +1</div><ul><li><b>Pulse deficit</b>、<b>兩臂 SBP 差</b></li><li><b>Focal neuro deficit</b>（合併疼痛）</li><li><b>新的 AR murmur</b>（合併疼痛）</li><li><b>低血壓或 shock</b></li></ul><p>👉 兩手都量血壓、摸四肢脈搏、聽 diastolic murmur</p></div>
+</div>
+</div>
 
 **算完怎麼用**
 
@@ -123,26 +114,15 @@ tags:
 
 ### ⏱️ 時間軸：從到院到一輩子
 
-<div class="tl"><div class="tl-grid">
-<div></div>
-<div class="tl-axis">0–1 h</div>
-<div class="tl-axis">&lt; 24 h（hyperacute）</div>
-<div class="tl-axis">1–14 天（acute）</div>
-<div class="tl-axis">15–90 天（subacute）</div>
-<div class="tl-axis">&gt; 90 天（chronic）</div>
-<div class="tl-label">Type A</div>
-<div class="tl-bar tl-triple" style="grid-row:2;grid-column:2 / span 1">止痛＋anti-impulse＋CTA／TEE</div>
-<div class="tl-bar tl-triple" style="grid-row:2;grid-column:3 / span 1">緊急手術（不要等）</div>
-<div class="tl-bar tl-dual" style="grid-row:2;grid-column:4 / span 1">術後 ICU：控壓、看 malperfusion</div>
-<div class="tl-bar tl-oac" style="grid-row:2;grid-column:5 / span 2">口服 β-blocker、CT 追蹤（殘餘 false lumen）</div>
-<div class="tl-label">Type B</div>
-<div class="tl-bar tl-triple" style="grid-row:3;grid-column:2 / span 1">止痛＋anti-impulse＋CTA</div>
-<div class="tl-bar tl-dual" style="grid-row:3;grid-column:3 / span 2">ICU 控壓；有併發症 → 緊急 TEVAR；24 h 後轉口服</div>
-<div class="tl-bar tl-dual" style="grid-row:3;grid-column:5 / span 1">🆕 high-risk features → 考慮 TEVAR</div>
-<div class="tl-bar tl-oac" style="grid-row:3;grid-column:6 / span 1">CT 1、6、12 個月，之後每年</div>
-</div><div class="tl-legend"><span class="l-triple">救命期</span><span class="l-dual">介入或密切監測期</span><span class="l-oac">長期控壓與追蹤</span></div></div>
+| 時間 | Type A | Type B |
+| --- | --- | --- |
+| **0–1 h** | 止痛＋anti-impulse＋CTA／TEE | 止痛＋anti-impulse＋CTA |
+| **< 24 h**（hyperacute） | **緊急手術**（不要等） | ICU 控壓；有併發症 → 緊急 TEVAR |
+| **1–14 天**（acute） | 術後 ICU：控壓、看 malperfusion | 24 h 後轉口服；每天找併發症 |
+| **15–90 天**（subacute） | 口服 β-blocker | 🆕 high-risk features → 考慮 TEVAR |
+| **> 90 天**（chronic） | CT 追蹤殘餘 false lumen | CT 1、3、6、12 個月 → 每年 |
 
-（自製；分期依 🆕 ACC/AHA 2022 採用的 SVS/STS 分期；原書只分 acute &lt; 2 週、chronic &gt; 2 週）
+（分期依 🆕 ACC/AHA 2022 採用的 SVS/STS 分期；原書只分 acute < 2 週、chronic > 2 週）
 
 ### 🧮 實戰演練一：一位 type A 病人
 
@@ -153,7 +133,7 @@ tags:
 
 - 痛的三問全中：**撕裂感、從肩胛間往背、一開始就最痛**（原書：三個問題問齊，臨床準確度可近 90%）
 - 🆕 ADD-RS（算法見上方）：疼痛類 1 分＋身體檢查類（新的 AR murmur、兩臂血壓差）1 分 = **2 分 → 高風險，直接影像**，不用等 D-dimer
-- ==不能給 heparin、antiplatelet、thrombolytics==，直到排除剝離
+- **不能給 heparin、antiplatelet、thrombolytics**，直到排除剝離
 
 **同時開始穩住**
 
@@ -213,30 +193,56 @@ tags:
 
 ### 🩺 每天查房：剝離五問
 
-| # | 問題 | 看什麼 | 怎麼決定 |
-| --- | --- | --- | --- |
-| 1 | **血壓、心跳達標嗎？** | A-line（哪一隻手）、HR、藥物劑量 | 🆕 SBP < 120、HR 60–80（AHA）或 ≤ 60（ESC）；**器官灌流夠的最低血壓** |
-| 2 | **痛有沒有變？** | NRS、位置有沒有移動 | 持續或復發疼痛 = **剝離在進展**，要重做影像 |
-| 3 | **有沒有 malperfusion？** | 四肢脈搏、兩臂血壓、尿量、Cr、腹痛、lactate、neuro（下肢力氣） | 新出現 → complicated → TEVAR 或手術 |
-| 4 | **藥能轉口服嗎？** | 達標 ≥ 24 h、腸胃可吃 | 口服 **β-blocker** 為主；🆕 ESC 2024：24 h 後轉 |
-| 5 | **追蹤排了嗎？** | CT 時間表、病人衛教 | 一輩子控壓；**fluoroquinolone 盡量避免**；家族篩檢（年輕、結締組織病） |
+1. **血壓、心跳達標嗎？**
+   - 看：A-line（哪一隻手）、HR、藥物劑量
+   - 🆕 SBP < 120、HR 約 60；**器官灌流夠的最低血壓**就是目標
+2. **痛有沒有變？**
+   - 看：NRS、位置有沒有移動
+   - 持續或復發疼痛 = **剝離在進展** → 重做影像
+3. **有沒有 malperfusion？**
+   - 看：四肢脈搏、兩臂血壓、尿量、Cr、腹痛、lactate、**下肢力氣**
+   - 新出現 → complicated → TEVAR 或手術
+4. **藥能轉口服嗎？**
+   - 達標 ≥ 24 h、能進食 → 口服 **β-blocker** 為主（🆕 ESC 2024）
+5. **追蹤排了嗎？**
+   - CT 時間表、衛教終身控壓；**避免 fluoroquinolone**；年輕或結締組織病 → 家族篩檢
 
 ### 🚑 出狀況怎麼辦
 
-| 狀況 | 先想到 | 怎麼處理 |
-| --- | --- | --- |
-| **BP 突然掉** | **Tamponade**、rupture（心包、左胸）、急性 AR、MI、**量到剝離側的手** | 床邊超音波；比較四肢血壓；輸液＋**phenylephrine／norepinephrine**；type A 直接進開刀房 |
-| **HR 還是很快，BP 降不下來** | 痛沒止好、β-blocker 不夠 | 先加 opioid；β-blocker 調足；HR 下來再加 vasodilator |
-| **用 nitroprusside 後 HR 更快** | 反射性心跳加快 → dP/dt ↑ | ==一定要先 β-blocker==（HR < 80 才加 nitroprusside） |
-| **不能用 β-blocker**（嚴重 asthma） | — | 選擇性 **esmolol、metoprolol**，或 **diltiazem、verapamil** |
-| **不能用 β-blocker**（嚴重 LV dysfunction） | — | β-blocker 小心用；避免 CCB；原書：**ivabradine** 可考慮（需 sinus、HR ≥ 70） |
-| **Cocaine 引起** | 單純 β-blocker → unopposed α | **Benzodiazepine** 第一線；labetalol 較安全；原書：verapamil＋NTG；難治用 phentolamine |
-| **Cr 上升、BP 很難控** | **Renal artery malperfusion** → renin ↑ | 原書：IV **enalaprilat** 0.625–1.25 mg q6h 有幫助；評估介入 |
-| **腹痛、lactate ↑** | **Mesenteric malperfusion** | 緊急 CTA；TEVAR 或手術；必要時剖腹 |
-| **一隻腳冰冷、沒脈搏** | Iliac malperfusion（**左側較常見**） | 找不到血栓的急性下肢缺血也要想剝離；TEVAR、fenestration 或 fem-fem bypass |
-| **下肢無力、尿失禁** | **Spinal cord ischemia**（anterior spinal artery） | ==提高血壓（MAP）＋腦脊髓液引流==（CSF pressure 10–12 mmHg）；找血管外科 |
-| **新的 neuro deficit** | Carotid（innominate）受影響 | 🆕 ESC 2024：type A 合併 cerebral malperfusion 或非出血性 stroke → 仍應考慮立即手術（IIa） |
-| **胸痛＋ST elevation** | Type A 撕到 **RCA** | 先看病史、痛的性質、床邊 echo；==不要直接溶栓或給大量抗凝== |
+- **BP 突然掉**
+  - 🤔 想：**Tamponade**、rupture（心包、左胸）、急性 AR、MI、**量到剝離側的手**
+  - 👉 做：床邊超音波；比較四肢血壓；輸液＋**phenylephrine／norepinephrine**；type A 直接進開刀房
+- **HR 還是很快，BP 降不下來**
+  - 🤔 想：痛沒止好、β-blocker 不夠
+  - 👉 做：先加 opioid；β-blocker 調足；HR 下來再加 vasodilator
+- **用 nitroprusside 後 HR 更快**
+  - 🤔 想：反射性心跳加快 → dP/dt ↑
+  - 👉 做：**一定要先 β-blocker**（HR < 80 才加 nitroprusside）
+- **不能用 β-blocker**（嚴重 asthma）
+  - 👉 做：選擇性 **esmolol、metoprolol**，或 **diltiazem、verapamil**
+- **不能用 β-blocker**（嚴重 LV dysfunction）
+  - 👉 做：β-blocker 小心用；避免 CCB；原書：**ivabradine** 可考慮（需 sinus、HR ≥ 70）
+- **Cocaine 引起**
+  - 🤔 想：單純 β-blocker → unopposed α
+  - 👉 做：**Benzodiazepine** 第一線；labetalol 較安全；原書：verapamil＋NTG；難治用 phentolamine
+- **Cr 上升、BP 很難控**
+  - 🤔 想：**Renal artery malperfusion** → renin ↑
+  - 👉 做：原書：IV **enalaprilat** 0.625–1.25 mg q6h 有幫助；評估介入
+- **腹痛、lactate ↑**
+  - 🤔 想：**Mesenteric malperfusion**
+  - 👉 做：緊急 CTA；TEVAR 或手術；必要時剖腹
+- **一隻腳冰冷、沒脈搏**
+  - 🤔 想：Iliac malperfusion（**左側較常見**）
+  - 👉 做：找不到血栓的急性下肢缺血也要想剝離；TEVAR、fenestration 或 fem-fem bypass
+- **下肢無力、尿失禁**
+  - 🤔 想：**Spinal cord ischemia**（anterior spinal artery）
+  - 👉 做：==提高血壓（MAP）＋腦脊髓液引流==（CSF pressure 10–12 mmHg）；找血管外科
+- **新的 neuro deficit**
+  - 🤔 想：Carotid（innominate）受影響
+  - 👉 做：🆕 ESC 2024：type A 合併 cerebral malperfusion 或非出血性 stroke → 仍應考慮立即手術（IIa）
+- **胸痛＋ST elevation**
+  - 🤔 想：Type A 撕到 **RCA**
+  - 👉 做：先看病史、痛的性質、床邊 echo；**不要直接溶栓或給大量抗凝**
 
 ### 👥 特殊病人速查
 
@@ -298,52 +304,45 @@ tags:
 
 ## 🗺️ 總綱：懷疑主動脈剝離，值班怎麼做
 
+> [!tip] 怎麼看這張圖
+> - **上方紫色框**：從懷疑開始就同時進行的藥物與監測，不用等影像
+> - **下方**：由上往下做決定 → ADD-RS → 影像 → 分型 → type B 再分三種
+> - 劑量在圖下方的「💊 藥物一張卡」
+
+<div class="ad-fig" style="overflow-x:auto;margin:1rem 0">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1240" width="100%" style="min-width:600px;max-width:900px;font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;background:#fff" role="img" aria-label="懷疑主動脈剝離的值班決策流程圖"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker></defs><rect width="900" height="1240" fill="#fff"/><text x="450.0" y="34" font-size="26" fill="#111827" text-anchor="middle" font-weight="bold">懷疑主動脈剝離：值班一張圖</text><text x="450.0" y="60" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal">依 Hall Ch41 與 🆕 ACC/AHA 2022、ESC 2024 自製</text><rect x="20" y="78" width="860" height="232" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/><rect x="20" y="78" width="860" height="38" rx="12" fill="#7c3aed"/><rect x="20" y="100" width="860" height="16" fill="#7c3aed"/><text x="450.0" y="104" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">💊 從懷疑開始就同時做（不用等影像）</text><rect x="32.0" y="126" width="201.5" height="82" rx="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.3"/><text x="132.75" y="156.82" font-size="14.5" font-weight="bold" fill="#111827" text-anchor="middle">① 止痛</text><text x="132.75" y="177.845" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">Opioid</text><text x="132.75" y="198.87" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">fentanyl、morphine</text><rect x="243.5" y="126" width="201.5" height="82" rx="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.3"/><text x="344.25" y="156.82" font-size="14.5" font-weight="bold" fill="#111827" text-anchor="middle">② 先壓心跳</text><text x="344.25" y="177.845" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">IV esmolol／labetalol</text><text x="344.25" y="198.87" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">HR 約 60</text><rect x="455.0" y="126" width="201.5" height="82" rx="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.3"/><text x="555.75" y="156.82" font-size="14.5" font-weight="bold" fill="#111827" text-anchor="middle">③ 還高才加</text><text x="555.75" y="177.845" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">Nicardipine 或</text><text x="555.75" y="198.87" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">nitroprusside（HR &lt; 80 後）</text><rect x="666.5" y="126" width="201.5" height="82" rx="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.3"/><text x="767.25" y="156.82" font-size="14.5" font-weight="bold" fill="#111827" text-anchor="middle">🎯 目標</text><text x="767.25" y="177.845" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">SBP &lt; 120</text><text x="767.25" y="198.87" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">意識、尿量、lactate OK</text><rect x="32.0" y="216" width="201.5" height="82" rx="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.3"/><text x="132.75" y="246.82" font-size="14.5" font-weight="bold" fill="#111827" text-anchor="middle">❌ 不要</text><text x="132.75" y="267.845" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">單用 vasodilator</text><text x="132.75" y="288.87" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">確診前抗凝、溶栓</text><rect x="243.5" y="216" width="201.5" height="82" rx="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.3"/><text x="344.25" y="246.82" font-size="14.5" font-weight="bold" fill="#111827" text-anchor="middle">🩸 監測</text><text x="344.25" y="267.845" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">A-line（放兩手較高側）</text><text x="344.25" y="288.87" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">Foley、備血、neuro</text><rect x="455.0" y="216" width="201.5" height="82" rx="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.3"/><text x="555.75" y="246.82" font-size="14.5" font-weight="bold" fill="#111827" text-anchor="middle">📉 低血壓</text><text x="555.75" y="267.845" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">Tamponade？量錯手？</text><text x="555.75" y="288.87" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">phenylephrine 或 NE</text><rect x="666.5" y="216" width="201.5" height="82" rx="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.3"/><text x="767.25" y="246.82" font-size="14.5" font-weight="bold" fill="#111827" text-anchor="middle">💊 24 h 後</text><text x="767.25" y="267.845" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">達標能吃 → 口服</text><text x="767.25" y="288.87" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">β-blocker、終身控壓</text><rect x="150.0" y="334" width="600" height="64" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="450.0" y="365.4" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">懷疑 AAS</text><text x="450.0" y="387.15" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle">突發、一開始就最痛的撕裂痛／像 shock 但血壓高／兩臂血壓差</text><line x1="450.0" y1="398" x2="450.0" y2="420" stroke="#374151" stroke-width="2.2" marker-end="url(#ar)"/><rect x="200.0" y="420" width="500" height="44" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.6"/><text x="450.0" y="451.98" font-size="15.5" font-weight="bold" fill="#111827" text-anchor="middle">🧾 算 ADD-RS（病史／疼痛／身體檢查，每類 1 分）</text><polyline points="450.0,464 450.0,478 210,478 210,494" fill="none" stroke="#374151" stroke-width="2.2" marker-end="url(#ar)"/><polyline points="450.0,464 450.0,478 690,478 690,494" fill="none" stroke="#374151" stroke-width="2.2" marker-end="url(#ar)"/><rect x="30" y="494" width="360" height="66" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="210.0" y="525.98" font-size="15.5" font-weight="bold" fill="#111827" text-anchor="middle">≥ 2 分，或血行動力學不穩</text><text x="210.0" y="548.455" font-size="15.5" font-weight="normal" fill="#111827" text-anchor="middle">→ 不等 D-dimer，直接影像</text><rect x="510" y="494" width="360" height="66" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="690.0" y="525.98" font-size="15.5" font-weight="bold" fill="#111827" text-anchor="middle">0–1 分 → 抽 D-dimer</text><text x="690.0" y="548.455" font-size="15.5" font-weight="normal" fill="#111827" text-anchor="middle">≥ 500 → 影像｜&lt; 500 → AAS 不太可能</text><polyline points="210,560 210,590 330.0,590 330.0,606" fill="none" stroke="#374151" stroke-width="2.2" marker-end="url(#ar)"/><polyline points="690,560 690,590 570.0,590 570.0,606" fill="none" stroke="#374151" stroke-width="2.2" marker-end="url(#ar)"/><rect x="150.0" y="606" width="600" height="70" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="450.0" y="637.98" font-size="15.5" font-weight="bold" fill="#111827" text-anchor="middle">影像確診</text><text x="450.0" y="660.455" font-size="15.5" font-weight="normal" fill="#111827" text-anchor="middle">穩定 → ECG-gated CTA（neck 到 pelvis）｜不穩定 → 床邊 TEE</text><text x="450.0" y="698" font-size="14" fill="#475569" text-anchor="middle" font-weight="normal">TTE 只能篩檢（root、AR、心包積液），不能延誤 CTA／TEE</text><polyline points="450.0,676 450.0,710 158.66666666666666,710 158.66666666666666,726" fill="none" stroke="#374151" stroke-width="2.2" marker-end="url(#ar)"/><line x1="450.0" y1="710" x2="450.0" y2="726" stroke="#374151" stroke-width="2.2" marker-end="url(#ar)"/><polyline points="450.0,710 741.3333333333333,710 741.3333333333333,726" fill="none" stroke="#374151" stroke-width="2.2" marker-end="url(#ar)"/><rect x="20.0" y="726" width="277.3333333333333" height="226" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="158.66666666666666" y="757.4" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">Type A</text><text x="158.66666666666666" y="779.15" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle">Ascending 有撕到</text><text x="158.66666666666666" y="800.9" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle">（含 type A IMH、PAU）</text><text x="158.66666666666666" y="822.65" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle"></text><text x="158.66666666666666" y="844.4" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">→ 緊急手術（心外）</text><text x="158.66666666666666" y="866.15" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle">Malperfusion、stroke 仍開</text><text x="158.66666666666666" y="887.9" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle">深昏迷、瀕死才不開</text><text x="158.66666666666666" y="909.65" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle">低血壓＋tamponade</text><text x="158.66666666666666" y="931.4" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle">→ 直接進開刀房</text><rect x="311.33333333333337" y="726" width="277.3333333333333" height="226" rx="12" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/><text x="450.0" y="757.4" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">Non-A non-B 🆕</text><text x="450.0" y="779.15" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle">只有 arch</text><text x="450.0" y="800.9" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle">沒有 ascending</text><text x="450.0" y="822.65" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle"></text><text x="450.0" y="844.4" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">→ 14 天內處理</text><text x="450.0" y="866.15" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle">手術（FET）或</text><text x="450.0" y="887.9" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle">stent-graft</text><text x="450.0" y="909.65" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle">內科死亡率高</text><rect x="602.6666666666666" y="726" width="277.3333333333333" height="226" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="741.3333333333333" y="757.4" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">Type B</text><text x="741.3333333333333" y="779.15" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle">只在 left subclavian</text><text x="741.3333333333333" y="800.9" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle">之後</text><text x="741.3333333333333" y="822.65" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle"></text><text x="741.3333333333333" y="844.4" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">→ 看有沒有併發症</text><text x="741.3333333333333" y="866.15" font-size="15" font-weight="normal" fill="#111827" text-anchor="middle">（下方三格）</text><line x1="741.3333333333333" y1="952" x2="741.3333333333333" y2="978" stroke="#374151" stroke-width="2.2" marker-end="url(#ar)"/><rect x="20" y="978" width="860" height="36" rx="8" fill="#2563eb"/><text x="450.0" y="1002" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">Type B：由左往右，第一個符合就停</text><rect x="20" y="1024" width="277.3333333333333" height="196" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="158.66666666666666" y="1054.82" font-size="14.5" font-weight="bold" fill="#111827" text-anchor="middle">⛔ Complicated</text><text x="158.66666666666666" y="1075.845" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">Rupture（血性胸水）</text><text x="158.66666666666666" y="1096.87" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">Malperfusion</text><text x="158.66666666666666" y="1117.895" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">（腎、腸、腿）</text><text x="158.66666666666666" y="1138.92" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">擴大、paraplegia</text><text x="158.66666666666666" y="1159.945" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">難控的痛或血壓</text><text x="158.66666666666666" y="1180.97" font-size="14.5" font-weight="bold" fill="#111827" text-anchor="middle">→ 緊急 TEVAR</text><text x="158.66666666666666" y="1201.995" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">（Marfan → open）</text><rect x="311.3333333333333" y="1024" width="277.3333333333333" height="196" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><text x="450.0" y="1054.82" font-size="14.5" font-weight="bold" fill="#111827" text-anchor="middle">⚠️ 無併發症＋高風險 🆕</text><text x="450.0" y="1075.845" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">Aorta &gt; 40 mm</text><text x="450.0" y="1096.87" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">False lumen &gt; 20–22 mm</text><text x="450.0" y="1117.895" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">Entry tear &gt; 10 mm</text><text x="450.0" y="1138.92" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">痛 &gt; 12 h、難控血壓</text><text x="450.0" y="1159.945" font-size="14.5" font-weight="bold" fill="#111827" text-anchor="middle">→ 14–90 天</text><text x="450.0" y="1180.97" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">考慮 TEVAR</text><rect x="602.6666666666666" y="1024" width="277.3333333333333" height="196" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="741.3333333333333" y="1054.82" font-size="14.5" font-weight="bold" fill="#111827" text-anchor="middle">✅ 無併發症</text><text x="741.3333333333333" y="1075.845" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">ICU 控壓</text><text x="741.3333333333333" y="1096.87" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">24 h 後轉口服</text><text x="741.3333333333333" y="1117.895" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">每天找 malperfusion</text><text x="741.3333333333333" y="1138.92" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle"></text><text x="741.3333333333333" y="1159.945" font-size="14.5" font-weight="bold" fill="#111827" text-anchor="middle">→ 內科＋CT 追蹤</text><text x="741.3333333333333" y="1180.97" font-size="14.5" font-weight="normal" fill="#111827" text-anchor="middle">1、3、6、12 個月 → 每年</text></svg>
+</div>
+
+（自製；依原書 Ch41、ACC/AHA 2022、ESC 2024 整理。手機可左右滑動）　[[critical-care/aortic-dissection-flow.png|📥 下載高解析 PNG（教學用）]]
+
 <div class="oncall">
-<div class="oc-start">懷疑 AAS：突發劇烈胸、背或腹痛（撕裂、一開始就最痛）／shock 但血壓高／兩臂血壓差、新 AR murmur、neuro deficit、肢體或器官缺血 → 同時：兩條管路、A-line、monitor、Foley、抽血備血、opioid 止痛，暫停 heparin、antiplatelet、thrombolytics</div>
-
-<div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">要不要做影像？</span><small>🆕 ESC 2024 ADD-RS 演算法（I B）；原書：三個疼痛問題</small></div></div>
-<div class="oc-split">
-<div class="oc-box r"><span class="oc-ans">🔴 ADD-RS ≥ 2，或血行動力學不穩</span><br/>直接影像：穩定 → <b>ECG-gated CTA</b>（neck 到 pelvis）<br/>不穩定 → <b>床邊 TEE</b>（ICU 或開刀房）<br/><b>TTE</b> 可同時看 root、AR、心包積液，但<b>不能延誤</b></div>
-<div class="oc-box b"><span class="oc-ans">🔵 ADD-RS 0–1</span><br/>加 <b>D-dimer</b>：&lt; 500 ng/mL → AAS 不太可能，找其他原因<br/>≥ 500 → <b>CTA</b><br/>TTE 有直接徵象（flap）→ 直接 CTA<br/>ADD-RS：高風險病史、高風險疼痛、高風險身體檢查，各 1 分</div>
-</div>
-
-<div class="oc-q"><span class="oc-n">2</span><div><span class="oc-qt">確診前就開始：anti-impulse therapy</span><small>原書；🆕 ACC/AHA 2022（1, C-LD）、ESC 2024（I B）</small></div></div>
 <div class="oc-rx">
-<div class="oc-rxh">💊 順序：止痛 → β-blocker 壓心跳 → 還高才加 vasodilator</div>
-<div class="oc-rr"><div class="oc-k k-g">目標</div><div class="oc-if">所有 AAS</div><div class="oc-drug">🆕 <b>SBP &lt; 120</b>（或器官灌流可接受的最低值）；<b>HR 60–80</b>（AHA）／<b>≤ 60</b>（ESC）；原書：SBP 100–110、HR &lt; 60。灌流指標：意識、尿量、沒有 lactic acidosis</div></div>
-<div class="oc-rr"><div class="oc-k k-g">第一線</div><div class="oc-if">沒有禁忌</div><div class="oc-drug"><b>Esmolol</b>（短效，好調、準備開刀）或 <b>labetalol</b>（原書首選，同時降 HR 與 BP）；也可 IV metoprolol、propranolol</div></div>
-<div class="oc-rr"><div class="oc-k k-b">加上</div><div class="oc-if">HR 達標、BP 仍高</div><div class="oc-drug"><b>Nicardipine</b>（沒有毒性，可能優於 nitroprusside）或 <b>nitroprusside</b>（<b>HR &lt; 80 後才加</b>，限 24–48 h）</div></div>
-<div class="oc-rr"><div class="oc-k k-a">替代</div><div class="oc-if">β-blocker 禁忌</div><div class="oc-drug">🆕 IV <b>non-DHP CCB</b>（diltiazem、verapamil）控 HR（AHA 2a、ESC IIa）；嚴重 LV dysfunction 避免 CCB；cocaine → benzodiazepine 先</div></div>
-<div class="oc-rr"><div class="oc-k k-r">不要</div><div class="oc-if">全程</div><div class="oc-drug"><b>單用 vasodilator</b>（反射性心跳加快）；<b>thrombolytics</b>、heparin、antiplatelet（確診前）；低血壓時用 dopamine、dobutamine</div></div>
-<div class="oc-rf"><b>低血壓</b>：先找 tamponade、rupture、急性 AR、量錯手 → 輸液＋<b>phenylephrine</b>（原書首選）或 norepinephrine；type A tamponade 直接手術，引流不可延誤開刀</div>
+<div class="oc-rxh">💊 藥物一張卡：劑量（70 kg 為例）</div>
+<div class="oc-rr"><div class="oc-k k-r">1</div><div class="oc-if">止痛</div><div class="oc-drug"><b>Fentanyl 25–50 µg IV</b> prn 或持續輸注；痛也會讓 BP、HR 上升</div></div>
+<div class="oc-rr"><div class="oc-k k-o">2</div><div class="oc-if">Esmolol（準備開刀、BP 不穩）</div><div class="oc-drug"><b>0.5 mg/kg（35 mg）IV 1 分鐘</b> → <b>50 µg/kg/min</b>，每 5 分鐘加 50，上限 <b>300 µg/kg/min</b></div></div>
+<div class="oc-rr"><div class="oc-k k-o">2</div><div class="oc-if">或 Labetalol（原書首選）</div><div class="oc-drug"><b>20 mg IV 2 分鐘</b> → 20–80 mg q10–15 min（累積 <b>≤ 300 mg</b>）；或 <b>0.5–2 mg/min</b>，&gt; 2 mg/min 改加別的藥</div></div>
+<div class="oc-rr"><div class="oc-k k-b">3</div><div class="oc-if">Nicardipine（HR 達標、BP 仍高）</div><div class="oc-drug"><b>5 mg/h</b>，每 5–15 分鐘加 2.5 mg/h，上限 <b>15 mg/h</b></div></div>
+<div class="oc-rr"><div class="oc-k k-b">3</div><div class="oc-if">或 Nitroprusside</div><div class="oc-drug"><b>HR &lt; 80 後才加</b>；0.25 → 3 µg/kg/min；<b>&gt; 24–48 h 或 &gt; 3 µg/kg/min</b> 小心 thiocyanate</div></div>
+<div class="oc-rr"><div class="oc-k k-a">替</div><div class="oc-if">β-blocker 不能用</div><div class="oc-drug">IV <b>diltiazem 或 verapamil</b>（🆕 AHA 2a、ESC IIa）；嚴重 LV dysfunction 避免；cocaine → <b>benzodiazepine</b> 先</div></div>
+<div class="oc-rr"><div class="oc-k k-g">低</div><div class="oc-if">低血壓</div><div class="oc-drug">先找 tamponade、rupture、急性 AR、<b>量錯手</b> → 輸液＋<b>phenylephrine</b>（原書首選）或 norepinephrine</div></div>
+<div class="oc-rf">❌ 單用 vasodilator｜❌ 確診前 heparin、antiplatelet、thrombolytics｜❌ 低血壓用 dopamine、dobutamine｜❌ Type A 等「穩一點再開」</div>
 </div>
-
-<div class="oc-q"><span class="oc-n">3</span><div><span class="oc-qt">分型：ascending 有沒有撕到？</span><small>Stanford；🆕 ESC 2024 TEM、non-A non-B</small></div></div>
-<div class="oc-split three">
-<div class="oc-box r"><span class="oc-ans">🔴 Type A（含 type A IMH、PAU）</span><br/><b>Ascending 有累及</b>，不論 tear 在哪<br/>→ <b>緊急手術</b>（ESC I B）<br/>合併 malperfusion → 立即手術（I B）；cerebral malperfusion、非出血性 stroke 仍考慮手術（IIa）<br/>只有深度昏迷、瀕死才放棄</div>
-<div class="oc-box a"><span class="oc-ans">🟠 Non-A non-B</span><br/>只有 <b>arch</b>，沒有 ascending<br/>內科治療死亡率高 → 傾向 <b>14 天內</b>手術或血管內治療（FET、stent-graft）</div>
-<div class="oc-box b"><span class="oc-ans">🔵 Type B</span><br/>只在 <b>left subclavian 之後</b><br/>→ 先看有沒有併發症（下一步）</div>
-</div>
-
-<div class="oc-q"><span class="oc-n">4</span><div><span class="oc-qt">Type B：complicated 嗎？</span><small>原書；🆕 ACC/AHA 2022、ESC 2024</small></div></div>
-<div class="oc-split three">
-<div class="oc-box r"><span class="oc-ans">⛔ Complicated → 緊急介入</span><br/><b>Rupture</b>（血性胸水，左側多）<br/><b>Malperfusion</b>（腎、腸、下肢）<br/>擴大、延伸、<b>paraplegia</b><br/>難控的痛或高血壓<br/>→ <b>TEVAR 第一線</b>（I B）；結締組織病 → open</div>
-<div class="oc-box a"><span class="oc-ans">⚠️ Uncomplicated＋high-risk</span><br/>🆕 Aorta &gt; 40 mm、false lumen &gt; 20–22 mm、entry tear &gt; 10 mm、tear 在 lesser curvature、血性胸水、難控血壓、痛 &gt; 12 h、需再住院、追蹤擴大 &gt; 5 mm<br/>→ <b>亞急性期（14–90 天）TEVAR</b>（ESC IIa B）</div>
-<div class="oc-box g"><span class="oc-ans">✅ Uncomplicated</span><br/><b>內科</b>：ICU 控壓、24 h 後轉口服<br/>每天找 malperfusion<br/>CT 追蹤（原書 1、6、12 個月；🆕 ESC 1、3、6、12 個月）→ 每年</div>
-</div>
-
-<div class="oc-note">依 Hall's Principles of Critical Care 5th ed, Chapter 41 整理，自製；🆕＝ACC/AHA 2022、ESC 2024 已更新原書建議</div>
+<div class="oc-note">依 Hall's Principles of Critical Care 5th ed, Chapter 41 Table 41-2 整理；nicardipine 劑量依藥品仿單；🆕＝ACC/AHA 2022、ESC 2024</div>
 </div>
 
 ### 🎯 BP／HR 目標：原書 vs 新版指引
 
-| | 原書（Hall Ch41） | 🆕 ACC/AHA 2022 | 🆕 ESC 2024 |
-| --- | --- | --- | --- |
-| **SBP** | 100–110 mmHg（可耐受的最低） | **< 120**，或器官灌流可接受的最低 BP（1, C-LD） | **< 120**（I B） |
-| **HR** | < 60 bpm | **60–80** bpm | **≤ 60** bpm |
-| **第一線** | Labetalol | IV β-blocker（1, C-LD） | IV β-blocker，例如 labetalol（I B） |
-| **β-blocker 禁忌** | CCB（verapamil、diltiazem） | Non-DHP CCB（2a） | Non-DHP CCB（IIa B） |
-| **何時轉口服** | 穩定後逐步 | — | 達標且腸胃可進食 → **24 h 後**（I B） |
+- **SBP**
+  - 原書：100–110 mmHg（可耐受的最低值）
+  - 🆕 ACC/AHA 2022：**< 120**，或器官灌流可接受的最低值（1, C-LD）
+  - 🆕 ESC 2024：**< 120**（I B）
+- **HR**
+  - 原書：< 60
+  - 🆕 ACC/AHA 2022：**60–80**
+  - 🆕 ESC 2024：**≤ 60**
+- **第一線**：都是 **IV β-blocker**（原書首選 labetalol；ESC 舉例 labetalol）
+- **β-blocker 禁忌**：IV **non-DHP CCB**（AHA 2a、ESC IIa B）
+- **轉口服**：🆕 ESC 2024：達標且腸胃可進食 → **24 h 後**（I B）
 
 > [!info] 🆕 新版指引（ACC/AHA 2022、ESC 2024）
 > - 兩個指引都把 SBP 目標寫成 **< 120 mmHg**，強調「器官灌流可接受的最低值」；原書的 100–110 是更積極的版本
@@ -394,7 +393,7 @@ tags:
 | 其他壁變弱 | Annuloaortic ectasia、coarctation、**懷孕（第三孕期）** |
 | **Bicuspid aortic valve** | 約 **22%** type A 有 BAV；比三葉瓣多 **5–10 倍**；主動脈壁 collagen 減少，類似 Marfan |
 | **醫源性** | 心臟手術動到主動脈處：AVR 的 aortotomy、CABG 的近端吻合 |
-| **剪力（最重要）** | 與 **SBP 高低**及**脈波上升的陡度（dP/dt max）**有關：dP/dt 越大，ascending 受的剪力越大 |
+| **剪力（最重要）** | 與 **SBP 高低**及**脈波上升的陡度**（dP/dt max）有關：dP/dt 越大，ascending 受的剪力越大 |
 
 > [!tip] 這就是治療的邏輯
 > 剪力 = 血壓 × dP/dt → 治療要**同時降 SBP 與 dP/dt**：β-blocker 降 HR 與收縮力（dP/dt），vasodilator 降 SBP。
@@ -478,7 +477,7 @@ tags:
   - 破進心包 → **tamponade**（type A **最多 30%**）——**最主要的死因**
   - 破進胸腔（**左 > 右**）→ hypovolemia
 - IRAD：**> 25%** 有低血壓，院內不良事件明顯較多
-- Tamponade 不穩時可**超音波導引引流**，但==不能延誤手術==
+- Tamponade 不穩時可**超音波導引引流**，但**不能延誤手術**
 
 ### Aortic branch occlusion（Figure 41-6、Table 41-1）
 
@@ -566,7 +565,7 @@ tags:
 | --- | --- | --- | --- |
 | **CTA**（helical、**ECG-gated**） | 最常用；準確度 **98–100%**；看 true／false lumen、flap、心包積液、範圍；**分支受累最好**（96%） | 不能看 AR、LV 功能；顯影劑、輻射；不穩定病人要外出 | **多數穩定病人第一線**；type B 尤其 |
 | **TEE** | **床邊**、幾分鐘內診斷；準確度 **94–99%**；看 ascending、entry tear、**AR 嚴重度**、root、心包積液、LV 功能、冠狀動脈 | 遠端 ascending 與 arch 有盲區；root 的 reverberation artifact 可能誤判（用多平面、M-mode 區分） | **不穩定、不能離開 ICU**；CT 結果不確定；**開刀房** |
-| **TTE** | 隨手可得；快速看 root、AR、心包積液、心功能 | **敏感度低**（遠端 ascending、arch、descending 看不清楚） | 初步篩檢，==不可延誤 CT 或 TEE== |
+| **TTE** | 隨手可得；快速看 root、AR、心包積液、心功能 | **敏感度低**（遠端 ascending、arch、descending 看不清楚） | 初步篩檢，**不可延誤 CT 或 TEE** |
 | **MRI／MRA** | 很準，可看血管壁、新舊血栓 | 最多要 **45 分鐘**、緊急時不易安排；pacemaker 等禁忌；gadolinium 與腎功能 | **穩定病人長期追蹤**；CT 或 TEE 後仍不確定 |
 | **Aortography** | 過去的標準 | 侵入性；IMH、PAU 看不清楚 | 現在很少用 |
 
@@ -688,7 +687,7 @@ tags:
 | --- | --- |
 | **Malperfusion**（腎、肢體、腸） | 內科治療下**難治的痛** |
 | **Rupture 或滲漏**（血性胸水，左側多） | **False lumen 擴大**：6 個月 > 5 mm 或 1 年 > 1 cm |
-| **進行性 paraparesis、paraplegia**：==積極 CSF 引流＋提高血壓==增加脊髓灌流壓 | 高風險的 uncomplicated 剝離（原書時證據仍在累積） |
+| **進行性 paraparesis、paraplegia**：**積極 CSF 引流＋提高血壓**增加脊髓灌流壓 | 高風險的 uncomplicated 剝離（原書時證據仍在累積） |
 
 **Stent 併發症**
 
@@ -718,7 +717,7 @@ tags:
 - 緊急：**femoral artery 與 vein**；穩定：現在多用 **右 axillary 或 subclavian**（接 8 mm graft → 順向血流，也方便做 SACP）
 - Femoral 插管可能**灌到 false lumen** → 灌流不良
 - 監測：**兩側 radial 或 brachial A-line**＋可能 **femoral line**、術中 **TEE**、額葉 **NIRS**
-- ==回溫與長時間體外循環後，radial 可能低估中心壓（平均最多 20、收縮壓最多 35 mmHg）==：手部動靜脈分流 → 用 **femoral** 壓力避免誤判為 vasoplegia、少給升壓劑
+- **回溫與長時間體外循環後，radial 可能低估中心壓（平均最多 20、收縮壓最多 35 mmHg）**：手部動靜脈分流 → 用 **femoral** 壓力避免誤判為 vasoplegia、少給升壓劑
 - Malperfusion 的機轉：
   - **Dynamic**：沒有 re-entry 的 false lumen 加壓 → 壓扁 true lumen（收縮期更嚴重）
   - **Static**：false lumen 血栓塞住分支開口
