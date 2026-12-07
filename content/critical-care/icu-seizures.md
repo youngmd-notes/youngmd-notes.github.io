@@ -801,6 +801,7 @@ tags:
 - [[nephrology/hyponatremia|低血鈉 Hyponatremia]]（seizure 合併嚴重低血鈉的 hypertonic saline）
 - [[nephrology/calcium-phosphate-disorders|鈣磷異常]]（低鈣、低鎂與 tetany）
 - [[emergency-medicine/poisoning-general-management|中毒的一般處置]]（藥物過量引起的 seizure）
+- [[critical-care/oncologic-emergencies|腫瘤急症]]（TLS 的低鈣與 seizure、HLH）
 
 ## 參考資料
 

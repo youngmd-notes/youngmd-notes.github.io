@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **488 次考題**，分布在 **41 篇筆記、174 個考點**。
+目前共整理 **498 次考題**，分布在 **42 篇筆記、177 個考點**。
 
 ## 最常考的考點
 
@@ -48,8 +48,10 @@ title: 內專考點總覽
 | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#VT、lidocaine 與 TdP\|VT、lidocaine 與 TdP]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 4 | 106、107、112、113 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#VT 與 wide complex tachycardia\|VT 與 wide complex tachycardia]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 4 | 104、108、109、113 |
 | [[infectious-disease/pneumonia/pna-exam#CURB-65 與門診處置\|CURB-65 與門診處置]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 4 | 104、109、111、113 |
+| [[critical-care/oncologic-emergencies#惡性腫瘤的高血鈣\|惡性腫瘤的高血鈣]] | [[critical-care/oncologic-emergencies#🎯 內專考點\|腫瘤急症 Oncologic Emergencies]] | 4 | 105、108、109、113 |
 | [[infectious-disease/covid-19-idsa/covid-exam#治療藥物：機轉、適應症與劑量\|治療藥物：機轉、適應症與劑量]] | [[infectious-disease/covid-19-idsa/covid-exam#🎯 內專考點\|⑦內專考點 Board Exam Review]] | 4 | 110、111、112 |
 | [[gastroenterology/ulcerative-colitis-acg/uc-exam#UC vs Crohn's disease\|UC vs Crohn's disease]] | [[gastroenterology/ulcerative-colitis-acg/uc-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 4 | 105、108、109、112 |
+| [[critical-care/oncologic-emergencies#TLS 的檢驗變化\|TLS 的檢驗變化]] | [[critical-care/oncologic-emergencies#🎯 內專考點\|腫瘤急症 Oncologic Emergencies]] | 4 | 104、105、110、112 |
 | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#Digoxin：實證、中毒與透析\|Digoxin：實證、中毒與透析]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 4 | 104、106、109、111 |
 | [[cardiology/atrial-fibrillation/af-exam#Rate 與 rhythm control\|Rate 與 rhythm control]] | [[cardiology/atrial-fibrillation/af-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 4 | 108、109、111 |
 | [[gastroenterology/ulcerative-colitis-acg/uc-exam#腸道外表現\|腸道外表現]] | [[gastroenterology/ulcerative-colitis-acg/uc-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 4 | 104、106、107、111 |
@@ -132,6 +134,7 @@ title: 內專考點總覽
 | [[critical-care/icu-seizures#藥物、電解質引起的抽搐與酸鹼變化\|藥物、電解質引起的抽搐與酸鹼變化]] | [[critical-care/icu-seizures#🎯 內專考點\|ICU 的 Seizure 與 Status Epilepticus Seizures in the Intensive Care Unit]] | 2 | 106、107 |
 | [[infectious-disease/influenza-idsa/flu-exam#禽流感與新型 A 型流感\|禽流感與新型 A 型流感]] | [[infectious-disease/influenza-idsa/flu-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 104、106 |
 | [[critical-care/aortic-dissection#併發症：脊髓梗塞\|併發症：脊髓梗塞]] | [[critical-care/aortic-dissection#🎯 內專考點\|主動脈剝離 Aortic Dissection]] | 2 | 105、106 |
+| [[critical-care/oncologic-emergencies#SVC syndrome 與 febrile neutropenia\|SVC syndrome 與 febrile neutropenia]] | [[critical-care/oncologic-emergencies#🎯 內專考點\|腫瘤急症 Oncologic Emergencies]] | 2 | 104、105 |
 | [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-exam#吃抗凝血劑的急性出血\|吃抗凝血劑的急性出血]] | [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-exam#🎯 內專考點\|④內專考點 Board Exam Review]] | 2 | 104 |
 | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#UGIB 的初步評估與處置\|UGIB 的初步評估與處置]] | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#🎯 內專考點\|③內專考點 Board Exam Review]] | 2 | 104 |
 | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#檢查\|檢查]] | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 1 | 114 |
@@ -1235,6 +1238,23 @@ title: 內專考點總覽
 
 - 110-118｜咳血＋雙側浸潤＋Hb 5.4＋血尿蛋白尿、Cr 7.2 → 最合適的檢查
 - 106-073｜鼻竇炎＋咳血＋血尿 RBC cast＋ANCA 陽性 → 診斷
+
+### 腫瘤急症 Oncologic Emergencies
+
+**[[critical-care/oncologic-emergencies#TLS 的檢驗變化|TLS 的檢驗變化]]**（4 次）
+
+- 104-168、105-169、110-136、112-137｜TLS 常見的檢驗異常（四題同一考點）
+
+**[[critical-care/oncologic-emergencies#惡性腫瘤的高血鈣|惡性腫瘤的高血鈣]]**（4 次）
+
+- 109-172、113-138｜肺多發結節、Ca 14.2、PTHrP 升高：哪個處置最不需要？
+- 105-177｜轉移性攝護腺癌、脫水、Ca 13、Cr 4.2：哪個處置不對？
+- 108-95｜肺癌病人昏迷、Ca 13、iPTH 測不到：補水清醒後，長期控制用什麼？
+
+**[[critical-care/oncologic-emergencies#SVC syndrome 與 febrile neutropenia|SVC syndrome 與 febrile neutropenia]]**（2 次）
+
+- 104-171｜以 SVC syndrome 為首發表現的 SCLC：分期還要做什麼？
+- 105-179｜乳癌 CAF 化療後第 8 天高燒、WBC 490：下一步？
 
 ### 目標溫度管理 Targeted Temperature Management
 

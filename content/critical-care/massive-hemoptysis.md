@@ -768,6 +768,7 @@ tags:
 - [[infectious-disease/pneumonia/pna-4-special-pathogens|肺炎：特殊病原]]（necrotizing pneumonia、TB）
 - [[cardiology/pulmonary-embolism-esc/index|肺栓塞（ESC）]]（PE 合併 infarction 的咳血）
 - [[critical-care/aortic-dissection|主動脈剝離]]
+- [[critical-care/oncologic-emergencies|腫瘤急症]]（malignant airway obstruction、SVC syndrome）
 
 ## 參考資料
 

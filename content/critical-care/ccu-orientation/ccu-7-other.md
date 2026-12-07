@@ -216,6 +216,7 @@ tags:
 - [[critical-care/aortic-dissection|主動脈剝離 Aortic Dissection]]（完整版）
 - [[cardiology/pulmonary-embolism-esc/pe-esc-3-risk|PE 風險分層（ESC）]]
 - [[cardiology/pulmonary-embolism-esc/pe-esc-4-acute-treatment|PE 急性治療（ESC）]]
+- [[critical-care/oncologic-emergencies|腫瘤急症]]（malignant pericardial effusion 與 tamponade）
 
 ## 參考資料
 

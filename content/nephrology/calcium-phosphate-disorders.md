@@ -626,6 +626,7 @@ flowchart LR
 - [[nejm-cases/endocrinology/parathyroid-crisis-aortic-occlusion|NEJM 個案：Parathyroid crisis]]
 - [[nejm-cases/endocrinology/men1-syndrome|NEJM 個案：MEN1]]
 - [[critical-care/icu-nutrition|重症營養]]（refeeding syndrome 的定義、監測與熱量限制）
+- [[critical-care/oncologic-emergencies|腫瘤急症]]（惡性高血鈣的 ICU 處置、TLS 的高 P 與低 Ca）
 
 ## 參考資料
 
