@@ -45,10 +45,24 @@ tags:
 ### 轉律前先確認
 
 1. **血行動力不穩定** → 直接同步電擊，不要等藥
-2. **抗凝或排除 LA thrombus**：不論用藥或電擊，都要照 ESC AF 指引處理（見 [[cardiology/atrial-fibrillation/af-esc-2024-3-rate-rhythm|AF 指引：rate 與 rhythm control]]）
+2. **抗凝或排除 LA thrombus**：不論用藥或電擊，規則完全一樣（見下方「兩個時鐘」）
 3. **AF 多久了**：≤ 7 天藥物效果好；48 小時內 Class I、III 的轉律率常超過 70%，但很多時候只是比 placebo「更早」轉，不一定「更多」
 4. **有沒有 SHD、HF 分級、QT、K、腎功能**：決定哪些藥被排除
 5. **所有 IV AAD 都要連續 ECG 監測**，醫師要在旁邊；IV 輸注會造成血管擴張與低血壓，要控制速度並量血壓
+
+> [!important] 兩個時鐘：24 小時管抗凝，7 天管藥效
+> 這份 EHRA 文件用「≤ 7 天」分流，講的是**藥還有沒有效**。能不能直接轉律是另一件事，要看 2024 ESC AF 指引的 **24 小時**門檻：
+>
+> | AF 持續時間 | 可以直接轉律嗎 | 抗凝 |
+> | --- | --- | --- |
+> | 不穩定 | 立即電擊 | 盡快開始；轉律後 ≥ 4 週 |
+> | 確定 < 24 h | 可以；也可以觀察等它自己好 | 先開始；轉律後 ≥ 4 週（低風險可省略） |
+> | ≥ 24 h 或不確定 | **不可以** | 規律抗凝 ≥ 3 週或 TEE 排除血栓後才轉律；轉律後 ≥ 4 週 |
+>
+> - ==給 amiodarone、Class Ic、vernakalant 就是在做藥物轉律==，栓塞風險和電擊一樣。AF 已經 ≥ 24 h 或不確定、又還沒抗凝的病人，想控制心跳時優先用不會轉律的藥（beta-blocker、digoxin、verapamil、diltiazem）
+> - 轉律後 4 週的抗凝不看 CHA₂DS₂-VA，0 分也要；之後的長期抗凝才看分數，而且和有沒有維持 sinus 無關
+> - 開始 AAD 時順手檢查抗凝藥：見 [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-5-interactions#AAD 與抗凝血藥（Table 20 依內容重新整理）|⑤ AAD 與抗凝血藥]]
+> - 完整規則：[[cardiology/atrial-fibrillation/af-esc-2024-2-anticoagulation|AF 指引 ②：抗凝]]、[[cardiology/atrial-fibrillation/af-esc-2024-3-rate-rhythm|AF 指引 ③：rate 與 rhythm control]]
 
 ### 選藥流程（Figure 14 依內容重新繪製）
 

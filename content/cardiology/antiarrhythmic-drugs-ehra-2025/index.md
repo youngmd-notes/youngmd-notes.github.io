@@ -20,6 +20,7 @@ tags:
 > [!abstract] 一句話重點
 > - **選藥三問**：打 node 還是打心肌？心室有沒有 dysfunction 或 scar？有沒有 NYHA III–IV？
 >   - ==有 SHD → 不用 Class I==；==NYHA III–IV → 幾乎只剩 amiodarone==
+> - **AF 先過抗凝門檻**：==≥ 24 h 或不確定 → 抗凝 3 週或 TEE 後才轉律==；轉律後一律 ≥ 4 週；藥物轉律（含 amiodarone）和電擊規則相同
 > - **AF 轉律**
 >   - ≤ 7 天、心臟好 → vernakalant 或 Class Ic；HF → IV amiodarone（慢）；不穩定 → 電擊
 >   - \> 7 天 → 藥物效果差，電擊較有效
@@ -62,7 +63,7 @@ tags:
 <div class="oc-tt">⏱ ECG 四格：看到什麼 → 先想到 → 不能給 → 給什麼（劑量）</div>
 <div class="oc-tr oc-th"><div>ECG</div><div>🧠 先想到</div><div>❌ 不能給</div><div>💊 給什麼</div></div>
 <div class="oc-tr"><div class="oc-sit"><b>窄＋規則</b></div><div class="ac-now" data-l="🧠"><b>PSVT</b>（AVNRT、AVRT）｜心室率剛好 150 → <b>AFL 2:1</b>｜focal AT</div><div class="yes" data-l="❌">Adenosine：asthma／COPD｜IV verapamil：HFrEF、低血壓、剛用過 IV beta-blocker</div><div class="hep" data-l="💊">Vagal maneuver → <b>adenosine 6 → 12 → 18 mg</b> 快推（AV block 時 flutter wave 會現形）→ <b>verapamil 2.5–5 mg／2 分</b> 或 <b>diltiazem 0.25 mg/kg／2 分</b> 或 <b>esmolol 0.5 mg/kg／1 分</b></div></div>
-<div class="oc-tr"><div class="oc-sit"><b>窄＋不規則</b></div><div class="ac-now" data-l="🧠"><b>AF</b>｜AFL 傳導比例不固定｜<b>MAT</b>（肺病、≥ 3 種 P wave）</div><div class="yes" data-l="❌"><b>LVEF ≤ 40% 不給 IV verapamil、diltiazem</b>｜MAT 不給 digoxin｜SHD 不給 Class Ic</div><div class="hep" data-l="💊"><b>Rate control</b>：LVEF &gt; 40% → esmolol／landiolol 或 diltiazem｜<b>LVEF ≤ 40%</b> → landiolol <b>1–10 µg/kg/min</b>、<b>digoxin 0.25–0.5 mg IV</b>｜不穩或 acute HF → <b>amiodarone</b>｜要不要轉律見 <b>3</b></div></div>
+<div class="oc-tr"><div class="oc-sit"><b>窄＋不規則</b></div><div class="ac-now" data-l="🧠"><b>AF</b>｜AFL 傳導比例不固定｜<b>MAT</b>（肺病、≥ 3 種 P wave）</div><div class="yes" data-l="❌"><b>LVEF ≤ 40% 不給 IV verapamil、diltiazem</b>｜MAT 不給 digoxin｜SHD 不給 Class Ic</div><div class="hep" data-l="💊"><b>Rate control</b>：LVEF &gt; 40% → esmolol／landiolol 或 diltiazem｜<b>LVEF ≤ 40%</b> → landiolol <b>1–10 µg/kg/min</b>、<b>digoxin 0.25–0.5 mg IV</b>｜不穩或 acute HF → <b>amiodarone</b>｜<b>抗凝門檻與要不要轉律見 3</b></div></div>
 <div class="oc-tr"><div class="oc-sit"><b>寬＋規則</b></div><div class="ac-now" data-l="🧠"><b>先當 VT</b>（尤其有 MI、HF）｜正在吃 <b>flecainide／propafenone</b> → <b>AFL 1:1 傳導</b>＋aberrancy｜年輕、心臟正常、RBBB＋superior axis → fascicular VT</div><div class="yes" data-l="❌"><b>機轉不明時不給 verapamil、diltiazem</b>｜懷疑 SHD 不給 flecainide、sotalol</div><div class="hep" data-l="💊"><b>電擊是第一線</b>｜用藥：原文首選 procainamide；院內沒有、或嚴重 HF／急性 MI／ESRD → <b>amiodarone 150 mg／10 分</b>（或 300 mg／30 分）→ 900–1200 mg／24 h｜次選 <b>lidocaine 1–1.5 mg/kg</b> → 1–4 mg/min｜Class Ic flutter → IV beta-blocker、停 Class Ic｜fascicular VT → verapamil</div></div>
 <div class="oc-tr"><div class="oc-sit"><b>寬＋不規則</b>，很快、QRS 寬度逐跳變</div><div class="ac-now" data-l="🧠"><b>Pre-excited AF</b>（WPW＋AF）</div><div class="yes" data-l="❌"><b>Adenosine、verapamil、diltiazem、beta-blocker、digoxin、IV amiodarone 全部不行</b>（衝動改走 accessory pathway → VF）</div><div class="hep" data-l="💊"><b>同步電擊</b>｜原文的藥物選項是 ibutilide、IV procainamide（院內沒有就直接電擊）｜之後 ablation</div></div>
 <div class="oc-tr"><div class="oc-sit"><b>寬＋不規則</b>，polymorphic，<b>QT 長</b></div><div class="ac-now" data-l="🧠"><b>TdP</b>｜pause 後發作、剛轉回 sinus、低 K、延長 QT 的藥</div><div class="yes" data-l="❌"><b>Amiodarone、sotalol、procainamide</b>（再延長 QT）</div><div class="hep" data-l="💊">停藥｜<b>Mg 1–2 g／5 分</b> → 0.5–1 g/h｜矯正 K、Mg、Ca｜仍反覆 → <b>isoproterenol 2–20 µg/min</b> 或 pacing 約 90 bpm｜sustained → 去顫</div></div>
@@ -98,11 +99,34 @@ tags:
 <div class="oc-rf">口服 pill-in-the-pocket：propafenone <b>600 mg</b>（&lt; 70 kg：450 mg）或 flecainide <b>300 mg</b>（&lt; 70 kg：200 mg）｜吃藥前 0.5–1 小時先給 beta-blocker 或 CCB｜第一次要在醫院觀察</div>
 </div>
 
-<div class="oc-q"><span class="oc-n">3</span><div><span class="oc-qt">AF：只控制心跳，還是要轉律？</span><small>轉律（藥物或電擊）前都要先處理<b>抗凝或排除 LA thrombus</b></small></div></div>
+<div class="oc-q"><span class="oc-n">3</span><div><span class="oc-qt">AF：先過抗凝門檻，再決定電擊、用藥，還是只控制心跳</span><small><b>兩個時鐘</b>：<b>24 小時</b>決定能不能直接轉律（抗凝）｜<b>7 天</b>決定藥還有沒有效</small></div></div>
+
+<div class="oc-time">
+<div class="oc-tt">⏱ 轉律 × 抗凝：電擊和藥物的規則完全一樣（栓塞風險來自「轉回 sinus」本身）</div>
+<div class="oc-tr oc-th"><div>情境</div><div>💓 心律處置</div><div>💉 抗凝</div></div>
+<div class="oc-tr"><div class="oc-sit"><b>不穩定</b>：休克、acute HF、缺血</div><div class="ac-now" data-l="💓"><b>緊急同步電擊</b>，不等抗凝、不等 TEE</div><div class="yes" data-l="💉">盡快開始（UFH 或 DOAC）；轉律後 <b>≥ 4 週</b></div></div>
+<div class="oc-tr"><div class="oc-sit">穩定、<b>確定 &lt; 24 h</b></div><div class="ac-now" data-l="💓">Rate control；可直接轉律，或<b>觀察等它自己好</b></div><div class="yes" data-l="💉">先開始抗凝；轉律後 <b>≥ 4 週</b>（低風險可省略）</div></div>
+<div class="oc-tr"><div class="oc-sit">穩定、<b>≥ 24 h 或不確定</b></div><div class="wait" data-l="💓"><b>先 rate control，不要直接轉律</b></div><div class="yes" data-l="💉">規律抗凝 <b>≥ 3 週</b>，或 <b>TEE</b> 排除血栓後才轉律；轉律後 <b>≥ 4 週</b></div></div>
+<div class="oc-tr"><div class="oc-sit"><b>想用 amiodarone 控制心跳</b></div><div class="wait" data-l="💓">Amiodarone、Class Ic 都<b>可能把 AF 轉回來</b> → 給藥就等於嘗試藥物轉律</div><div class="yes" data-l="💉">≥ 24 h 或不確定、又沒抗凝 → <b>優先用不會轉律的藥</b>（beta-blocker、digoxin、CCB）；非用不可就同時開始抗凝</div></div>
+<div class="oc-tr"><div class="oc-sit">之後<b>長期</b></div><div class="ac-now" data-l="💓">Rate 或 rhythm control（見下）</div><div class="yes" data-l="💉">依 <b>CHA₂DS₂-VA</b>，和 AF 類型、現在是不是 sinus <b>無關</b></div></div>
+<div class="oc-tf">新發 AF 多數會自行恢復（24 h 內約 55–66%）→ 觀察等待的意義是「多數人不必轉律」，不是等完再直接電｜過了 24 h 還沒恢復，就掉到「≥ 24 h」那一列｜<b>轉律後 4 週的抗凝不看分數，0 分也要</b>｜先找誘因：sepsis、hypovolemia、hyperthyroidism、電解質、酒精、術後</div>
+</div>
+
+<div class="oc-rx">
+<div class="oc-rxh">🧭 要轉律：電擊還是藥物？由上往下，第一個符合就用</div>
+<div class="oc-rr"><div class="oc-k k-r">1</div><div class="oc-if"><b>不穩定</b>，或 <b>pre-excited AF</b></div><div class="oc-drug"><b>電擊</b>：不穩定時藥物太慢｜pre-excited AF 絕不用 AV node blocker</div></div>
+<div class="oc-rr"><div class="oc-k k-o">2</div><div class="oc-if">Sick sinus、AV block、<b>QTc &gt; 500 ms</b></div><div class="oc-drug"><b>不做藥物轉律</b>；要轉就電擊，並備好 transcutaneous pacing</div></div>
+<div class="oc-rr"><div class="oc-k k-o">3</div><div class="oc-if"><b>Atrial flutter</b></div><div class="oc-drug"><b>電擊</b>（成功率很高）｜Class Ic、vernakalant 無效，還會促成 1:1 傳導</div></div>
+<div class="oc-rr"><div class="oc-k k-a">4</div><div class="oc-if"><b>SHD</b>：HFrEF、嚴重 LVH、CAD</div><div class="oc-drug">藥物只剩 <b>IV amiodarone</b>（常要數小時到一天）→ 想快就<b>電擊</b>；不急可先 amiodarone，順便當電擊前的預處理</div></div>
+<div class="oc-rr"><div class="oc-k k-g">5</div><div class="oc-if">心臟正常、穩定、≤ 7 天</div><div class="oc-drug">口服 <b>propafenone 450–600 mg</b> 或 <b>flecainide 200–300 mg</b>（先給 AV node blocker）｜原文首選 vernakalant IV（院內未必有）｜成功後可評估 pill-in-the-pocket</div></div>
+<div class="oc-rr"><div class="oc-k k-b">6</div><div class="oc-if">藥物失敗、&gt; 7 天、persistent AF</div><div class="oc-drug"><b>擇期電擊</b>｜事先給 flecainide、propafenone 或 amiodarone 可提高成功率、減少早期復發｜電擊後心跳變慢時量 QTc</div></div>
+<div class="oc-rf">記法：「不穩、預激、flutter、心臟不好又想快 → 電；心臟正常、不想鎮靜 → 藥」｜Beta-blocker、digoxin、verapamil、diltiazem、sotalol <b>不會轉律</b></div>
+</div>
+
 <div class="oc-split three">
-<div class="oc-box b"><span class="oc-ans">先 rate control</span><br/>多數住院中的 AF 是誘因造成的 → 治療誘因＋控制心跳<br/>Beta-blocker 第一線；HF 加 digoxin<br/>很多 recent-onset AF 會自己轉回來</div>
-<div class="oc-box a"><span class="oc-ans">≤ 7 天、想轉律</span><br/><b>沒有 SHD</b> → 口服 <b>propafenone 或 flecainide</b>（原文另有 vernakalant IV）<br/><b>HF／SHD</b> → <b>IV amiodarone</b> 或電擊<br/>Beta-blocker、digoxin、CCB、sotalol 都<b>不會轉律</b></div>
-<div class="oc-box r"><span class="oc-ans">&gt; 7 天，或不穩定</span><br/>藥物成功率明顯下降 → <b>電擊較有效</b><br/>AFL：Class I 無效，電擊或 ablation<br/>不穩定 → 立即同步電擊</div>
+<div class="oc-box b"><span class="oc-ans">Rate control（每個人都要）</span><br/>目標休息心率 <b>&lt; 110</b>，仍有症狀再嚴格<br/>先處理誘因，心跳常會跟著下來<br/>LVEF &gt; 40% → beta-blocker 或 diltiazem、verapamil<br/><b>LVEF ≤ 40%</b> → beta-blocker、digoxin<br/>邊緣或很差 → IV amiodarone、landiolol、digoxin</div>
+<div class="oc-box r"><span class="oc-ans">長期抗凝</span><br/><b>CHA₂DS₂-VA</b>（不算性別）：<b>≥ 2 分給 OAC</b>、1 分考慮、0 分不用<br/>優先 DOAC；機械瓣、中重度 MS 用 warfarin<br/>❌ Aspirin 不能代替｜❌ 轉回 sinus 或用了 AAD 就停抗凝<br/><b>AAD 會撞 DOAC</b>：dronedarone＋dabigatran、rivaroxaban 避免，edoxaban 減半；verapamil＋dabigatran 減量；amiodarone＋warfarin 減 25–40%</div>
+<div class="oc-box a"><span class="oc-ans">長期要不要加 rhythm control</span><br/><b>偏向加</b>：rate control 後仍有症狀｜LVEF 下降、懷疑 tachycardiomyopathy｜診斷 ≤ 12 個月＋心血管風險<br/><b>偏向只控速</b>：症狀少、LA 很大、AF 很久<br/>選藥：心臟正常 → Class Ic 或 dronedarone｜LVEF &gt; 40% 的 SHD → dronedarone｜<b>LVEF ≤ 40% → amiodarone</b></div>
 </div>
 
 <div class="oc-q"><span class="oc-n">4</span><div><span class="oc-qt">會不會撞到現在吃的藥？</span><small>Amiodarone、dronedarone、verapamil、diltiazem 都是 <b>CYP3A4／P-gp 抑制劑</b></small></div></div>
@@ -131,7 +155,7 @@ tags:
 </div>
 
 <div class="oc-foot">停藥或減量的訊號：Class Ic 的 <b>QRS 比 baseline 寬 &gt; 25%</b>｜<b>QTc &gt; 500 ms</b>（amiodarone 可容許到 550 ms）｜肝指數 &gt; 3 倍｜新出現的 sustained VT、incessant VT｜Brugada pattern｜吃 dronedarone 變成 permanent AF</div>
-<div class="oc-note">依 EHRA 2025 Practical Compendium of AADs Table 2、3、6、7、8、15、20、Figure 10、11、14、Box 6–9、12、13 與 Section 4.3、5.2、5.5、5.8 內容自製。ECG 四格的入口、「給藥前 60 秒」與「找 CV／EP」是為值班整理的版面，不是原文的圖。以院內常備藥為主；procainamide、vernakalant、ibutilide 是原文首選但各院不一定有，以「原文首選」標示</div>
+<div class="oc-note">依 EHRA 2025 Practical Compendium of AADs Table 2、3、6、7、8、15、20、Figure 10、11、14、Box 6–9、12、13 與 Section 4.3、5.2、5.5、5.8 內容自製。ECG 四格的入口、「給藥前 60 秒」與「找 CV／EP」是為值班整理的版面，不是原文的圖。以院內常備藥為主；procainamide、vernakalant、ibutilide 是原文首選但各院不一定有，以「原文首選」標示。<b>3</b> 的抗凝門檻、CHA₂DS₂-VA、rate control 目標與「電擊還是藥物」的選擇思維出自 2024 ESC AF 指引，沿用 <a class="internal" href="/cardiology/atrial-fibrillation/">AF 筆記</a>的整理；EHRA 這篇本身沒有重述抗凝規則</div>
 </div>
 
 ## 📌 必看表：每個藥一句話
