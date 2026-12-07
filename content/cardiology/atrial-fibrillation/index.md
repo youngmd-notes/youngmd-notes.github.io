@@ -266,6 +266,7 @@ Table 3 新增、Table 4 修訂（與 2020 版比較）、Table 17 所有必做�
 - [[cardiology/resuscitation-aha-2025/index|心肺復甦與急救 CPR & ECC（2025 AHA 指引）]]（AF 同步電擊起始 ≥ 200 J）
 - [[cardiology/heart-failure-esc-2026/index|心衰竭 Heart Failure（ESC 2026）]]（HF＋AF：beta-blocker 控速、AVN ablation＋CRT）
 - [[cardiology/acs-esc-2023/index|急性冠心症 ACS（ESC 2023）]]（ACS＋AF 抗血栓）
+- [[cardiology/antiarrhythmic-drugs-ehra-2025/index|抗心律不整藥實戰 AAD（EHRA 2025）]]：選藥總綱、轉律與預防用藥、監測、交互作用、drug cards
 
 ## 參考資料
 

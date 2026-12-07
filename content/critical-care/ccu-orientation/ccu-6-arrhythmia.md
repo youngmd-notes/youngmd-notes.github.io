@@ -278,6 +278,7 @@ flowchart TD
 - [[cardiology/atrial-fibrillation/af-esc-2024-3-rate-rhythm|AF 心跳與節律控制（ESC 2024）]]
 - [[cardiology/atrial-fibrillation/af-esc-2024-2-anticoagulation|AF 抗凝（ESC 2024）]]
 - [[cardiology/syncope/index|Syncope]]
+- [[cardiology/antiarrhythmic-drugs-ehra-2025/index|抗心律不整藥實戰 AAD（EHRA 2025）]]：選藥總綱、轉律與預防用藥、監測、交互作用、drug cards
 
 ## 參考資料
 

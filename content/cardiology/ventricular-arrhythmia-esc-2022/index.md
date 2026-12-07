@@ -272,6 +272,7 @@ LQTS 先用 Table 10 算分數，Figure 29–30 是 ECG，處理走 Figure 31；
 - [[cardiology/atrial-fibrillation/index|心房顫動 AF（ESC 2024）]]
 - [[cardiology/syncope/index|暈厥 Syncope]]
 - [[critical-care/ccu-orientation/index|CCU 住院醫師 orientation]]
+- [[cardiology/antiarrhythmic-drugs-ehra-2025/index|抗心律不整藥實戰 AAD（EHRA 2025）]]：選藥總綱、轉律與預防用藥、監測、交互作用、drug cards
 
 ## 參考資料
 

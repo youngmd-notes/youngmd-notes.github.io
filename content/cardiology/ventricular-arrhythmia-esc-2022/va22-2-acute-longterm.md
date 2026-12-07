@@ -461,6 +461,7 @@ flowchart TD
 - [[cardiology/heart-failure-esc-2026/hf26-2-chronic-treatment|慢性 HF 治療（2026 ESC）]]（FMT、ICD、CRT）
 - [[cardiology/resuscitation-aha-2025/cpr25-2-adult-als|成人 ALS（2025 AHA）]]
 - [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam|⑥ 內專考點]]
+- [[cardiology/antiarrhythmic-drugs-ehra-2025/index|抗心律不整藥實戰 AAD（EHRA 2025）]]：選藥總綱、轉律與預防用藥、監測、交互作用、drug cards
 
 ## 參考資料
 
