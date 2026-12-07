@@ -227,7 +227,7 @@ tags:
 <div class="oc-box g"><span class="oc-ans">要給 ASM</span><br/><b>有 CNS 疾病</b>：即使只抽一次，急性期就給（復發率高），出院前再評估<br/>首選常用 <b>levetiracetam</b>：交互作用少、腎調整<br/>🆕 預防：ICH <b>不建議</b>；aSAH <b>避免 phenytoin</b>；心跳停止後<b>不預防</b>，有 seizure 用 LEV 或 VPA</div>
 </div>
 
-<div class="oc-note">依 Hall's Principles of Critical Care 5th ed, Chapter 87 整理，自製；🆕＝AHA/ASA 2022、2023、ERC-ESICM 2025 已更新原書建議。SE 的病房時間軸見 [[neurology/seizure-management|Seizure 處置]]</div>
+<div class="oc-note">依 Hall's Principles of Critical Care 5th ed, Chapter 87 整理，自製；🆕＝AHA/ASA 2022、2023、ERC-ESICM 2025 已更新原書建議。SE 的病房時間軸見 <a href="../neurology/seizure-management" class="internal">Seizure 處置</a></div>
 </div>
 
 ## 📚 原書深入
