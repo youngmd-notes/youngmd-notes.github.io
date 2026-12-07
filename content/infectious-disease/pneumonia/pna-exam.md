@@ -500,6 +500,7 @@ tags:
 
 - [[infectious-disease/pneumonia/index|台灣肺炎診治指引總覽]]
 - [[exam-index|內專考點總覽]]
+- [[critical-care/severe-community-acquired-pneumonia|重症社區型肺炎 Severe CAP]]（重症 CAP 相關考題的 ICU 版整理）
 
 ## 參考資料
 

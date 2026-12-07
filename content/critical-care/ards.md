@@ -1489,6 +1489,7 @@ tags:
 - [[infectious-disease/pneumonia/pna-5-hap-vap|HAP／VAP]]
 - [[infectious-disease/covid-19-idsa/covid-2-hospitalized|COVID-19 住院治療]]（dexamethasone）
 - [[infectious-disease/influenza-idsa/index|流感 IDSA]]
+- [[critical-care/severe-community-acquired-pneumonia|重症社區型肺炎 Severe CAP]]（肺炎造成的呼吸衰竭與 ARDS）
 
 ## 參考資料
 

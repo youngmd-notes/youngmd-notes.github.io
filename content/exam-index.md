@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **504 次考題**，分布在 **43 篇筆記、179 個考點**。
+目前共整理 **518 次考題**，分布在 **44 篇筆記、183 個考點**。
 
 ## 最常考的考點
 
@@ -36,6 +36,7 @@ title: 內專考點總覽
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#猝死流行病學、ECG 風險與急救\|猝死流行病學、ECG 風險與急救]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 5 | 106、111、112、113 |
 | [[infectious-disease/influenza-idsa/flu-exam#流感疫苗\|流感疫苗]] | [[infectious-disease/influenza-idsa/flu-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 5 | 107、108、109、113 |
 | [[gastroenterology/abnormal-liver-tests/liver-exam#肝指數型態判讀\|肝指數型態判讀]] | [[gastroenterology/abnormal-liver-tests/liver-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 5 | 105、109、110、113 |
+| [[critical-care/severe-community-acquired-pneumonia#Legionella\|Legionella]] | [[critical-care/severe-community-acquired-pneumonia#🎯 內專考點\|重症社區型肺炎 Severe Community-Acquired Pneumonia]] | 5 | 105、106、108、112 |
 | [[cardiology/pulmonary-embolism-esc/pe-esc-exam#從情境認出 PE\|從情境認出 PE]] | [[cardiology/pulmonary-embolism-esc/pe-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 5 | 107、108、110 |
 | [[infectious-disease/pneumonia/pna-exam#HAP／VAP\|HAP／VAP]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 5 | 104、106、107、110 |
 | [[endocrinology/dka-hhs#初始輸液\|初始輸液]] | [[endocrinology/dka-hhs#🎯 內專考點\|糖尿病酮酸中毒與高血糖高滲透壓狀態 DKA & HHS]] | 5 | 104、105、106、107、108 |
@@ -44,6 +45,7 @@ title: 內專考點總覽
 | [[cardiology/atrial-fibrillation/af-exam#抗凝中出血、中風或要做處置\|抗凝中出血、中風或要做處置]] | [[cardiology/atrial-fibrillation/af-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 4 | 104、108、112、114 |
 | [[gastroenterology/ulcerative-colitis-acg/uc-exam#嚴重度、急症與治療\|嚴重度、急症與治療]] | [[gastroenterology/ulcerative-colitis-acg/uc-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 4 | 109、113、114 |
 | [[critical-care/ards#呼吸器調整題\|呼吸器調整題]] | [[critical-care/ards#🎯 內專考點\|急性呼吸窘迫症候群 Acute Respiratory Distress Syndrome (ARDS)]] | 4 | 111、112、113、114 |
+| [[critical-care/severe-community-acquired-pneumonia#治療：類固醇、Pseudomonas、吸入、melioidosis\|治療：類固醇、Pseudomonas、吸入、melioidosis]] | [[critical-care/severe-community-acquired-pneumonia#🎯 內專考點\|重症社區型肺炎 Severe Community-Acquired Pneumonia]] | 4 | 107、108、112、114 |
 | [[nephrology/nephrotic-syndrome#從臨床與病理判斷 MCD、FSGS\|從臨床與病理判斷 MCD、FSGS]] | [[nephrology/nephrotic-syndrome#🎯 內專考點\|腎病症候群 Nephrotic Syndrome]] | 4 | 105、107、111、113 |
 | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#VT、lidocaine 與 TdP\|VT、lidocaine 與 TdP]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 4 | 106、107、112、113 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#VT 與 wide complex tachycardia\|VT 與 wide complex tachycardia]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 4 | 104、108、109、113 |
@@ -79,6 +81,7 @@ title: 內專考點總覽
 | [[gastroenterology/acute-pancreatitis#慢性胰臟炎與 autoimmune pancreatitis\|慢性胰臟炎與 autoimmune pancreatitis]] | [[gastroenterology/acute-pancreatitis#🎯 內專考點\|急性胰臟炎 Acute Pancreatitis]] | 3 | 106、111、112 |
 | [[endocrinology/dka-hhs#酸鹼與電解質\|酸鹼與電解質]] | [[endocrinology/dka-hhs#🎯 內專考點\|糖尿病酮酸中毒與高血糖高滲透壓狀態 DKA & HHS]] | 3 | 110、112 |
 | [[critical-care/icu-sedation#ARDS 的 early NMBA\|ARDS 的 early NMBA]] | [[critical-care/icu-sedation#🎯 內專考點\|ICU 止痛、鎮靜與肌肉鬆弛劑 Pain Control, Sedation, and Neuromuscular Blockade]] | 3 | 105、112 |
+| [[critical-care/severe-community-acquired-pneumonia#流感後肺炎與 CA-MRSA\|流感後肺炎與 CA-MRSA]] | [[critical-care/severe-community-acquired-pneumonia#🎯 內專考點\|重症社區型肺炎 Severe Community-Acquired Pneumonia]] | 3 | 107、108、112 |
 | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#HF 與缺血性心臟病：只剩 amiodarone\|HF 與缺血性心臟病：只剩 amiodarone]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 3 | 108、109、111 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#Channelopathy 與心肌病變\|Channelopathy 與心肌病變]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 3 | 105、108、111 |
 | [[gastroenterology/abnormal-liver-tests/liver-exam#藥物性肝損傷（DILI）與 liver biopsy\|藥物性肝損傷（DILI）與 liver biopsy]] | [[gastroenterology/abnormal-liver-tests/liver-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 104、111 |
@@ -104,6 +107,7 @@ title: 內專考點總覽
 | [[cardiology/dyslipidemia-esc/lipid-esc-exam#Statin 機轉、副作用與指引演變\|Statin 機轉、副作用與指引演變]] | [[cardiology/dyslipidemia-esc/lipid-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 2 | 104、113 |
 | [[cardiology/resuscitation-aha-2025/cpr25-exam#寬 QRS 心搏過速\|寬 QRS 心搏過速]] | [[cardiology/resuscitation-aha-2025/cpr25-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 108、113 |
 | [[critical-care/aortic-dissection#AAS 的病理與分類\|AAS 的病理與分類]] | [[critical-care/aortic-dissection#🎯 內專考點\|主動脈剝離 Aortic Dissection]] | 2 | 106、113 |
+| [[critical-care/severe-community-acquired-pneumonia#嚴重度與檢查\|嚴重度與檢查]] | [[critical-care/severe-community-acquired-pneumonia#🎯 內專考點\|重症社區型肺炎 Severe Community-Acquired Pneumonia]] | 2 | 111、113 |
 | [[emergency-medicine/poisoning-general-management#Toxidrome：serotonin syndrome\|Toxidrome：serotonin syndrome]] | [[emergency-medicine/poisoning-general-management#🎯 內專考點\|中毒病人的一般處置 General Management of Poisoned Patients]] | 2 | 105、113 |
 | [[emergency-medicine/poisoning-general-management#Enhanced elimination：metformin 與 HD\|Enhanced elimination：metformin 與 HD]] | [[emergency-medicine/poisoning-general-management#🎯 內專考點\|中毒病人的一般處置 General Management of Poisoned Patients]] | 2 | 110、113 |
 | [[nephrology/renal-tubular-acidosis#Distal RTA：Sjögren syndrome\|Distal RTA：Sjögren syndrome]] | [[nephrology/renal-tubular-acidosis#🎯 內專考點\|腎小管酸中毒 Renal Tubular Acidosis]] | 2 | 107、112 |
@@ -1257,6 +1261,33 @@ title: 內專考點總覽
 
 - 104-171｜以 SVC syndrome 為首發表現的 SCLC：分期還要做什麼？
 - 105-179｜乳癌 CAF 化療後第 8 天高燒、WBC 490：下一步？
+
+### 重症社區型肺炎 Severe Community-Acquired Pneumonia
+
+**[[critical-care/severe-community-acquired-pneumonia#嚴重度與檢查|嚴重度與檢查]]**（2 次）
+
+- 113-031｜COPD 老人肺炎：算 CURB-65
+- 111-081｜插管＋休克的重症 CAP，還要加做什麼？
+
+**[[critical-care/severe-community-acquired-pneumonia#流感後肺炎與 CA-MRSA|流感後肺炎與 CA-MRSA]]**（3 次）
+
+- 107-108｜流感肺炎好轉後又發燒，雙側 cavitary 浸潤
+- 108-111｜CA-MRSA 肺炎：病人多為透析患者？
+- 112-090｜CA-MRSA 肺炎好發年長者？
+
+**[[critical-care/severe-community-acquired-pneumonia#Legionella|Legionella]]**（5 次）
+
+- 105-108、112-077｜Legionellosis 何者為非？（兩題相同）
+- 106-102｜Legionellosis 何者為非？（14–21 天三代 cephalosporin）
+- 108-114｜典型退伍軍人症：高血鈉、低血鉀？
+- 108-119｜Legionella 的可選藥物，最完整的組合？
+
+**[[critical-care/severe-community-acquired-pneumonia#治療：類固醇、Pseudomonas、吸入、melioidosis|治療：類固醇、Pseudomonas、吸入、melioidosis]]**（4 次）
+
+- 112-024｜CAP 敘述何者錯？（類固醇）
+- 107-105｜哪些抗生素可以治療 *P. aeruginosa*？
+- 108-024｜吸入性肺炎的錯誤敘述
+- 114-083｜颱風後清理家園，腳膿瘍＋雙側肺炎
 
 ### 目標溫度管理 Targeted Temperature Management
 

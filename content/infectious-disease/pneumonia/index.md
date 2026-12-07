@@ -204,6 +204,7 @@ cssclasses:
 - [[infectious-disease/influenza-idsa/index|流感 Seasonal Influenza（IDSA 2018 指引）]]
 - [[infectious-disease/infectious-diarrhea-idsa/index|感染性腹瀉 Infectious Diarrhea（IDSA 2017 指引）]]
 - [[infectious-disease/c-difficile-idsa/index|*C. difficile* 感染（IDSA/SHEA 2017＋2021）]]
+- [[critical-care/severe-community-acquired-pneumonia|重症社區型肺炎 Severe CAP]]（Hall 重症醫學：ICU 層級的 CAP）
 
 ## 參考資料
 

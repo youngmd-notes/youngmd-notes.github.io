@@ -204,6 +204,7 @@ flowchart LR
 - [[infectious-disease/pneumonia/pna-4-special-pathogens|④ 特殊病原與免疫不全]]（流感、PCP、CMV、melioidosis）
 - [[infectious-disease/pneumonia/pna-5-hap-vap|⑤ HAP／VAP]]
 - [[infectious-disease/pneumonia/pna-exam|⑥ 內專考點]]
+- [[critical-care/severe-community-acquired-pneumonia|重症社區型肺炎 Severe CAP]]（ICU 收治標準、重症病原與檢查、toxin 型 S. aureus、類固醇）
 
 ## 參考資料
 
