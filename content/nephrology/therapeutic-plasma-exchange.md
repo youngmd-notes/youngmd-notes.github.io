@@ -777,6 +777,7 @@ flowchart LR
 - [[nephrotic-syndrome|腎病症候群]]（FSGS）
 - [[high-anion-gap-metabolic-acidosis|HAGMA]]（中毒時 HD vs TPE 的選擇）
 - [[calcium-phosphate-disorders|鈣磷異常]]（hypocalcemia）
+- [[critical-care/thrombotic-microangiopathy|血栓性微血管病變 TMA]]（ICU 的 TTP、aHUS 診斷與 triple therapy、TPE 併發症）
 
 ## 參考資料
 

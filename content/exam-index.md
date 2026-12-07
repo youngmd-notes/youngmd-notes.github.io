@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **498 次考題**，分布在 **42 篇筆記、177 個考點**。
+目前共整理 **504 次考題**，分布在 **43 篇筆記、179 個考點**。
 
 ## 最常考的考點
 
@@ -62,6 +62,7 @@ title: 內專考點總覽
 | [[infectious-disease/covid-19-idsa/covid-exam#冠狀病毒學與 MERS\|冠狀病毒學與 MERS]] | [[infectious-disease/covid-19-idsa/covid-exam#🎯 內專考點\|⑦內專考點 Board Exam Review]] | 4 | 105、108、109 |
 | [[gastroenterology/acute-pancreatitis#診斷與酵素判讀\|診斷與酵素判讀]] | [[gastroenterology/acute-pancreatitis#🎯 內專考點\|急性胰臟炎 Acute Pancreatitis]] | 4 | 106、108、109 |
 | [[cardiology/acs-esc-2023/acs23-exam#病理與 troponin\|病理與 troponin]] | [[cardiology/acs-esc-2023/acs23-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 4 | 105、106、107 |
+| [[critical-care/thrombotic-microangiopathy#續發性 TMA：藥物、移植、膠原血管疾病\|續發性 TMA：藥物、移植、膠原血管疾病]] | [[critical-care/thrombotic-microangiopathy#🎯 內專考點\|血栓性微血管病變 TTP、HUS and Thrombotic Microangiopathies]] | 4 | 104、105、106 |
 | [[nephrology/calcium-phosphate-disorders#CKD-MBD 的病生理\|CKD-MBD 的病生理]] | [[nephrology/calcium-phosphate-disorders#🎯 內專考點\|鈣磷鎂異常 Calcium, Phosphate and Magnesium Disorders]] | 3 | 105、107、114 |
 | [[nephrology/high-anion-gap-metabolic-acidosis#酸鹼判讀：AG＋Winter's formula\|酸鹼判讀：AG＋Winter's formula]] | [[nephrology/high-anion-gap-metabolic-acidosis#🎯 內專考點\|高陰離子間隙代謝性酸中毒 High Anion Gap Metabolic Acidosis]] | 3 | 106、107、114 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#AV block 與 pacing\|AV block 與 pacing]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 3 | 105、109、114 |
@@ -98,6 +99,7 @@ title: 內專考點總覽
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#HCM：型態與 murmur 動態變化\|HCM：型態與 murmur 動態變化]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 2 | 111、114 |
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Gallstone pancreatitis\|Gallstone pancreatitis]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 109、114 |
 | [[critical-care/icu-book/icu-11-fluid-management#Sepsis 初始輸液\|Sepsis 初始輸液]] | [[critical-care/icu-book/icu-11-fluid-management#🎯 內專考點\|ICU Book 11｜輸液管理 Fluid Management]] | 2 | 105、114 |
+| [[critical-care/thrombotic-microangiopathy#TTP 的辨識與處置\|TTP 的辨識與處置]] | [[critical-care/thrombotic-microangiopathy#🎯 內專考點\|血栓性微血管病變 TTP、HUS and Thrombotic Microangiopathies]] | 2 | 107、114 |
 | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#指引觀念與預防\|指引觀念與預防]] | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 109、113 |
 | [[cardiology/dyslipidemia-esc/lipid-esc-exam#Statin 機轉、副作用與指引演變\|Statin 機轉、副作用與指引演變]] | [[cardiology/dyslipidemia-esc/lipid-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 2 | 104、113 |
 | [[cardiology/resuscitation-aha-2025/cpr25-exam#寬 QRS 心搏過速\|寬 QRS 心搏過速]] | [[cardiology/resuscitation-aha-2025/cpr25-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 108、113 |
@@ -1269,6 +1271,20 @@ title: 內專考點總覽
 **[[critical-care/targeted-temperature-management#OHCA 存活之後|OHCA 存活之後]]**（1 次）
 
 - 107-018｜Anterior STEMI 後 LVEF 25%、OHCA 復甦清醒，何者不正確
+
+### 血栓性微血管病變 TTP、HUS and Thrombotic Microangiopathies
+
+**[[critical-care/thrombotic-microangiopathy#TTP 的辨識與處置|TTP 的辨識與處置]]**（2 次）
+
+- 107-167｜意識混亂、黃疸、血小板 11k、LDH 1350：哪些處置有幫助？
+- 114-71｜病因與檢驗特徵的配對（TMA 那句錯在哪）
+
+**[[critical-care/thrombotic-microangiopathy#續發性 TMA：藥物、移植、膠原血管疾病|續發性 TMA：藥物、移植、膠原血管疾病]]**（4 次）
+
+- 104-72｜腎移植＋tacrolimus＋sirolimus＋避孕藥＋clopidogrel：容易得哪種腎病？
+- 106-85｜哪個免疫抑制劑會同時造成高血壓、糖尿病、TMA？
+- 106-84｜骨髓移植腎病變的敘述何者正確？
+- 105-70｜Raynaud、皮膚變硬、吞嚥困難、新發高血壓＋AKI＋MAHA：何者正確？
 
 ## 急診醫學 Emergency Medicine
 

@@ -753,6 +753,7 @@ tags:
 - [[critical-care/massive-hemoptysis|大咯血]]（癌症病人的咯血）
 - [[critical-care/icu-seizures|ICU 的 Seizure 與 SE]]（TLS 低鈣、腦轉移的 seizure）
 - [[critical-care/ards|ARDS]]（leukostasis、HLH 的呼吸衰竭）
+- [[critical-care/thrombotic-microangiopathy|血栓性微血管病變 TMA]]（癌症、HSCT、mitomycin 相關的續發性 TMA）
 
 ## 參考資料
 
