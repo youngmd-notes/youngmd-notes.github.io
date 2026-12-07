@@ -33,7 +33,7 @@ tags:
 >
 > **第一層 核心決策**：① [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-1-selection|選藥總綱]]｜② [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-2-atrial|AF、AFL、SVT]]｜③ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-3-ventricular|VT、PVC、PVT／VF]]
 > **第二層 安全使用**：④ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-4-safety|起始、監測、pro-arrhythmia 與毒性]]｜⑤ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-5-interactions|交互作用與併用]]
-> **第三層 查詢卡**：⑥ Drug cards（本篇）｜⑦ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-7-special-populations|特殊族群]]
+> **第三層 查詢卡**：⑥ Drug cards（本篇）｜⑦ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-7-special-populations|特殊族群]]｜⑧ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam|內專考點]]
 >
 > 本篇來源：EHRA 2025 Practical Compendium of AADs Section 3.6、5.8、Table 2、4、10–12、19
 
@@ -60,6 +60,8 @@ tags:
 | **Magnesium** | 1–2 g／5 分鐘 | 0.5–1 g/h |
 | **Isoprenaline** | 10 µg | 2–20 µg/min（channelopathy storm 文中用 0.5–10 µg/min） |
 | **Atropine** | 1 mg，可追加至 3 mg（0.04 mg/kg） | 不做持續輸注 |
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-02-1.png,心臟科/aad-ehra-2025-originals/table-02-2.png,心臟科/aad-ehra-2025-originals/table-02-3.png" data-label="Table 2"></div>
 
 ---
 
@@ -321,6 +323,8 @@ tags:
 | Adenosine | < 20 秒 | — | — | — |
 
 「避免」「減量」依原表；嚴重腎功能不全要避免的四個藥：ivabradine、ranolazine、sotalol、dofetilide；嚴重肝功能不全要避免的四個藥：ivabradine、ranolazine、dronedarone、carvedilol。
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-19.png" data-label="Table 19"></div>
 
 ## 相關筆記
 

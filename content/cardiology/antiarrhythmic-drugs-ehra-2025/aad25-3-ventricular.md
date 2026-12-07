@@ -38,7 +38,7 @@ tags:
 >
 > **第一層 核心決策**：① [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-1-selection|選藥總綱]]｜② [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-2-atrial|AF、AFL、SVT]]｜③ VT、PVC、PVT／VF（本篇）
 > **第二層 安全使用**：④ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-4-safety|起始、監測、pro-arrhythmia 與毒性]]｜⑤ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-5-interactions|交互作用與併用]]
-> **第三層 查詢卡**：⑥ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-6-drug-cards|Drug cards]]｜⑦ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-7-special-populations|特殊族群]]
+> **第三層 查詢卡**：⑥ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-6-drug-cards|Drug cards]]｜⑦ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-7-special-populations|特殊族群]]｜⑧ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam|內專考點]]
 >
 > 本篇來源：EHRA 2025 Practical Compendium of AADs Section 4.2.3、4.3.7–4.3.9、6.6、6.7、6.10、6.12.2、Box 5、8、Table 5、7、Figure 5、12、13、15、21
 
@@ -69,6 +69,8 @@ tags:
 > - 急性 MI 預防性給 lidocaine 早已被放棄（可能增加 asystole、bradyarrhythmia）
 > - Pump 怎麼選的實務細節見 [[cardiology/ventricular-arrhythmia-esc-2022/va22-2-acute-longterm#值班常問：lidocaine pump 還是 amiodarone pump？|VA 指引 ②：lidocaine pump 還是 amiodarone pump？]]
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-05.png" data-label="Figure 5（procainamide 終止 VT 的 ECG）"></div>
+
 ### 輸注 AAD 時 ECG 會怎麼變（Table 7 依內容重新整理）
 
 給藥過程建議用 12-lead ECG 記錄 VT 的 cycle length、形態、QRS 寬度與 QT。
@@ -81,6 +83,10 @@ tags:
 | **QT 變長** | APD 延長；VT 終止後心跳變慢，reverse use dependence 讓 QT 更長 | 主要 Class III | ==終止後才是 TdP 風險最高的時候== |
 
 原文的 Figure 15 提醒：amiodarone 輸注中，VT 可能先變形、加速，然後才終止。
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-07.png" data-label="Table 7"></div>
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-15.png" data-label="Figure 15（amiodarone 輸注中 VT 的變化）"></div>
 
 ### Idiopathic VT（沒有 SHD）
 
@@ -153,6 +159,8 @@ flowchart LR
 
 很多情況 ablation 才是首選（例如 idiopathic RVOT PVC、fascicular VT、PVC-induced cardiomyopathy、SHD 病人用藥後仍反覆 VT），圖只回答「如果用藥，選哪個」。
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-12.png" data-label="Figure 12"></div>
+
 ### PVC 與 idiopathic VT：哪些藥有效（Table 5 依內容重新整理）
 
 `++` 首選；`+` 有條件使用或證據較少；`−` 避免；`?` 資料不足。
@@ -174,6 +182,8 @@ flowchart LR
 - Sotalol 有 TdP 風險，在心律不整風險本來很低的人不划算
 - 結構正常、曾記錄到多形心室心律不整的人，Na 通道阻斷劑可能誘發 short-coupled PVC，不建議使用
 - 小孩 < 1 歲不建議用 verapamil 當第一線（曾有低血壓報告）
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-05.png" data-label="Table 5"></div>
 
 ### SHD 的 PVC 與 VT
 
@@ -242,6 +252,12 @@ flowchart LR
 > - Propranolol 經肝代謝、first-pass 明顯，同劑量下血中濃度可差到 10 倍，也比較多 CNS 副作用
 > - Propranolol 效果不好時，換成腎排除的 nadolol 常更穩定
 > - CPVT 用藥後要重做 exercise test 評估（PVC 數量、有無 VA、最大心跳）
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-21.png" data-label="Figure 21"></div>
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-19.png" data-label="Figure 19（LQT2 病人用 quinidine 後的 ECG）"></div>
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-20.png" data-label="Figure 20（Brugada：isoproterenol 與 flecainide 的 ECG）"></div>
 
 ## 心肌病變的用藥原則
 

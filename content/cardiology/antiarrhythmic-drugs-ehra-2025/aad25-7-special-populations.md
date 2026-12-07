@@ -34,7 +34,7 @@ tags:
 >
 > **第一層 核心決策**：① [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-1-selection|選藥總綱]]｜② [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-2-atrial|AF、AFL、SVT]]｜③ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-3-ventricular|VT、PVC、PVT／VF]]
 > **第二層 安全使用**：④ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-4-safety|起始、監測、pro-arrhythmia 與毒性]]｜⑤ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-5-interactions|交互作用與併用]]
-> **第三層 查詢卡**：⑥ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-6-drug-cards|Drug cards]]｜⑦ 特殊族群（本篇）
+> **第三層 查詢卡**：⑥ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-6-drug-cards|Drug cards]]｜⑦ 特殊族群（本篇）｜⑧ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam|內專考點]]
 >
 > 本篇來源：EHRA 2025 Practical Compendium of AADs Section 6.1–6.9、6.12、Box 16–18、Table 17–19、21
 
@@ -139,6 +139,8 @@ tags:
 | **Dofetilide、ivabradine、ranolazine** | 人體資料有限 | 避免 | 動物實驗有不良影響；ivabradine 治療期間要避孕 |
 | **Vernakalant** | 資料不足 | 不明 | — |
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-17-1.png,心臟科/aad-ehra-2025-originals/table-17-2.png" data-label="Table 17"></div>
+
 ### 胎兒心律不整
 
 - Sustained fetal tachyarrhythmia（> 180 bpm）可造成 hydrops、心功能不全、早產
@@ -167,6 +169,8 @@ tags:
 - Ivabradine 用於 JET 的經驗增加中；amiodarone 留給其他藥失敗時
 - 體重 < 15 kg 的孩子一般優先用藥而非 ablation
 - 兒童劑量見原文 Table 18
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-18.png" data-label="Table 18（兒童劑量）"></div>
 
 ## 先天性心臟病（Box 17 依內容整理）
 
@@ -206,6 +210,8 @@ tags:
 - 讓 sinus rate 變慢或造成 AV block 的藥，會增加 pacing 比例
 - ICD 病人加 AAD 後的其他影響（VT 變慢低於偵測頻率、sensing 改變、1:1 AFL 造成不當電擊）見 [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-3-ventricular#ICD 病人：AAD 會怎麼影響裝置（Box 18、Table 21 依內容整理）|③ 的 ICD 段落]]
 - 用藥造成有效但會慢心跳的副作用時，常會為了繼續用藥而裝 pacemaker
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-21.png" data-label="Table 21"></div>
 
 ### AF ablation 之後
 

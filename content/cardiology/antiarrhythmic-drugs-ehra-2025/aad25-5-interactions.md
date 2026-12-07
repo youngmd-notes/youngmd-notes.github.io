@@ -35,7 +35,7 @@ tags:
 >
 > **第一層 核心決策**：① [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-1-selection|選藥總綱]]｜② [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-2-atrial|AF、AFL、SVT]]｜③ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-3-ventricular|VT、PVC、PVT／VF]]
 > **第二層 安全使用**：④ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-4-safety|起始、監測、pro-arrhythmia 與毒性]]｜⑤ 交互作用與併用（本篇）
-> **第三層 查詢卡**：⑥ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-6-drug-cards|Drug cards]]｜⑦ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-7-special-populations|特殊族群]]
+> **第三層 查詢卡**：⑥ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-6-drug-cards|Drug cards]]｜⑦ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-7-special-populations|特殊族群]]｜⑧ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam|內專考點]]
 >
 > 本篇來源：EHRA 2025 Practical Compendium of AADs Section 5.10–5.11、6.11、Box 15、Table 14–16、20
 
@@ -59,6 +59,8 @@ tags:
 - CYP2D6 poor metabolizer：白人約 5–10%、亞洲人約 1%
 - 不走 CYP 的 AAD：**sotalol**（腎排除，沒有 CYP 交互作用）、**dofetilide**（腎排除，但會被搶腎小管分泌）
 - Statin 中不太經 CYP3A4 代謝的：rosuvastatin、pravastatin、pitavastatin、fluvastatin
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-14.png" data-label="Table 14"></div>
 
 ## 每個 AAD 最常撞到的藥（Table 15 依內容重新整理）
 
@@ -107,6 +109,8 @@ tags:
 | | Statin | Myopathy | 限制劑量或用非 CYP3A4 的 statin |
 | **Vernakalant** | CYP3A4 抑制劑、強效 CYP2D6 抑制劑 | 濃度上升 | 小心 |
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-15-1.png,心臟科/aad-ehra-2025-originals/table-15-2.png" data-label="Table 15"></div>
+
 ## AAD 與抗凝血藥（Table 20 依內容重新整理）
 
 | AAD | Dabigatran | Apixaban | Edoxaban | Rivaroxaban | Warfarin |
@@ -122,6 +126,8 @@ tags:
 - 「避免」是依仿單；「小心」是指另有危險因子時可能要減量
 - P-gp 型的交互作用，兩個藥間隔至少 2 小時服用可以減輕；CYP 型的交互作用和服藥時間無關
 - UFH、LMWH 不經 CYP 或 P-gp，和 AAD 幾乎沒有藥物動力學交互作用
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-20.png" data-label="Table 20"></div>
 
 ## 食物與草藥
 
@@ -169,6 +175,8 @@ tags:
 | **Disopyramide＋CCB** | HF、shock（HCM 為改善症狀時例外，需小心） |
 | **Dronedarone＋digoxin** | Digitalis 中毒、死亡率上升（PALLAS） |
 | **Ranolazine＋其他 Class I** | Quinidine：TdP；disopyramide：便秘；mexiletine、flecainide：CNS 副作用、tremor |
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-16-1.png,心臟科/aad-ehra-2025-originals/table-16-2.png" data-label="Table 16"></div>
 
 ## 換藥（Box 15 依內容整理）
 

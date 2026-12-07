@@ -35,7 +35,7 @@ tags:
 >
 > **第一層 核心決策**：① 選藥總綱（本篇）｜② [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-2-atrial|AF、AFL、SVT]]｜③ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-3-ventricular|VT、PVC、PVT／VF]]
 > **第二層 安全使用**：④ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-4-safety|起始、監測、pro-arrhythmia 與毒性]]｜⑤ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-5-interactions|交互作用與併用]]
-> **第三層 查詢卡**：⑥ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-6-drug-cards|Drug cards]]｜⑦ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-7-special-populations|特殊族群]]
+> **第三層 查詢卡**：⑥ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-6-drug-cards|Drug cards]]｜⑦ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-7-special-populations|特殊族群]]｜⑧ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam|內專考點]]
 >
 > 本篇來源：EHRA 2025 Practical Compendium of AADs Section 3、4.1、Box 1–2、Table 1、3、4、Figure 1–3、10
 
@@ -76,6 +76,8 @@ tags:
 > - **Vernakalant**：對心房有選擇性，心跳快（AF 中）效果最強，轉回 SR 後很快解離
 > - **Lidocaine**：唯一不影響心臟 K 通道的 AAD；在缺血組織效果好，==低血鉀時效果變差==
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-01.png" data-label="Table 1"></div>
+
 ## 兩個一定要懂的觀念：use dependence 與 reverse use dependence
 
 | | Use dependence | Reverse use dependence |
@@ -89,6 +91,10 @@ tags:
 > [!warning] Pitfall
 > Class III 的安全性要在「風險最大的時候」量，也就是相對 bradycardia 時。AF 心跳快的時候 QT 看起來還好，電擊成功變成 sinus 50–60 bpm 後才是 QT 最長的時候。
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-01.png" data-label="Figure 1（離子通道三種狀態）"></div>
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-02.png" data-label="Figure 2（use dependence 與 reverse use dependence）"></div>
+
 ## 藥物動力學：只記臨床會用到的（Figure 3 依內容重新整理）
 
 | 觀念 | 藥物 | 臨床意義 |
@@ -100,6 +106,8 @@ tags:
 | **P-gp 抑制劑** | Verapamil、dronedarone、diltiazem、amiodarone、ranolazine、quinidine | Digoxin、DOAC 濃度上升 |
 | **食物影響吸收** | Amiodarone、==dronedarone==（空腹吸收只有約 4%） | Dronedarone 一定要隨餐服用 |
 | **CYP2D6 基因多型** | Flecainide、propafenone | 約 7% 白人是 poor metabolizer，濃度偏高、副作用風險上升 |
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-03.png" data-label="Figure 3"></div>
 
 ## 選藥總綱：先看基質與作用位置（Figure 10 依內容重新繪製）
 
@@ -144,6 +152,8 @@ flowchart TD
 > 2. **會壓抑收縮力的藥**：Class Ic 與 Class IV 最明顯；quinidine、amiodarone 影響較小
 > 3. **HF 病人**：amiodarone 是首選，其他 AAD 多半要避免
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-10.png" data-label="Figure 10"></div>
+
 ## 一張表看完：各種心律不整的首選藥（Table 3 依內容重新整理）
 
 ### 預防復發
@@ -183,6 +193,8 @@ flowchart TD
 | TdP／VF，沒有 SHD（電擊是第一線） | Mg、K、beta-blocker（先天 LQTS）｜isoprenaline（acquired LQTS、idiopathic VF、ERS、Brugada）｜verapamil、quinidine（idiopathic VF） | — | 2022 VA |
 | PVT／VF，SHD 或缺血（電擊是第一線） | Beta-blocker＋補 K、Mg | Amiodarone | 2022 VA |
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-03-1.png,心臟科/aad-ehra-2025-originals/table-03-2.png" data-label="Table 3"></div>
+
 ## 每個藥「最典型的用途」與「最該記的禁忌」（Table 4 依內容重新整理）
 
 | 藥物 | 最典型的用途 | 不要用在 |
@@ -210,6 +222,8 @@ flowchart TD
 | Sotalol | SHD 的 MVT 預防 | ==CKD、低血鉀、低血鎂、bradycardia== |
 | Vernakalant | ≤ 7 天的 AF 終止 | Aortic stenosis、NYHA III／IV |
 | **Verapamil／diltiazem** | AF／AFL rate control、fascicular VT | SHD 的 MVT、HFrEF |
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-04.png" data-label="Table 4"></div>
 
 ## 使用 AAD 的通則（Box 2 依內容整理）
 

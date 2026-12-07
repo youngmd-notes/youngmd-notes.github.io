@@ -44,6 +44,9 @@ tags:
 > [!info] 這份文件的性質
 > 它是 consensus statement，建議強度用「advised／may be appropriate／not advised」，沒有 Class I／IIa 等級。選藥建議多半引用 2019 ESC SVT、2022 ESC VA、2024 ESC AF 指引。劑量是歐洲常見的市售劑型與用法，==實際開立以院內處方集與仿單為準==；vernakalant、IV flecainide、dofetilide、quinidine 等藥各國供應不同。
 
+> [!tip] 原圖
+> 各篇的表格、流程圖下方都有「📷 原圖」區塊（Table 1–21、Figure 1–21 全部都有，含 ECG 範例圖）。原圖存在私人資料庫，只有設定過權杖的瀏覽器看得到。<a class="of-settings-link" href="javascript:void 0">🔑 原圖設定</a>
+
 ## 🌳 值班決策流程：開 AAD 之前，照順序回答 5 個問題
 
 <div class="oncall">
@@ -154,11 +157,15 @@ tags:
 <div class="af-num">⑦</div>
 <div class="af-body"><div class="af-title">特殊族群</div><div class="af-desc"><b>HFrEF、HFpEF</b>、<b>老人（含 Beers criteria）</b>、<b>懷孕與哺乳</b>、腎肝功能不全、兒童、先天性心臟病、運動員、<b>pacemaker／ICD、ablation 後、電擊</b></div><div class="af-cover">第三層｜Table 17–19、21｜Box 16–18</div></div>
 </a>
+<a class="af-card internal" href="/cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam">
+<div class="af-num">⑧</div>
+<div class="af-body"><div class="af-title">內專考點</div><div class="af-desc">21 題、20 張卡：<b>adenosine 與 SVT</b>、<b>pre-excited AF</b>、<b>HF 只剩 amiodarone</b>、fascicular VT、lidocaine、TdP、<b>amiodarone 甲狀腺與肺毒性</b>、<b>digoxin 實證與中毒</b>、CCB 過量；附 2 題模擬題</div><div class="af-cover">SVT-WPW、VT-SCD、HF、Cardiac-Pharmacology 等標籤</div></div>
+</a>
 </div>
 
 ## 依主題找 Table 與 Figure
 
-右邊圓圈數字是所在的分篇。原文的 ECG 範例圖（Figure 4–9、13、15–20）以文字整理重點，沒有重繪。
+右邊圓圈數字是所在的分篇。原文的 ECG 範例圖（Figure 4–9、13、15–20）以文字整理重點、沒有重繪，但各段下方都放了原圖。
 
 ### 分類與選藥總綱
 
@@ -208,10 +215,7 @@ tags:
 
 ## 🎯 內專考點
 
-待補。這個主題的考古題多半已收在下面兩篇，之後會再依藥物整理一次：
-
-- [[cardiology/atrial-fibrillation/af-exam|AF 內專考點]]
-- [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam|VA 內專考點]]
+抗心律不整藥的考古題（21 題、20 張卡）整理在 [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam|⑧ 內專考點]]：SVT 急性用藥、pre-excited AF、HF 選藥、VT 與 TdP、amiodarone 毒性、digoxin、CCB 與 beta-blocker 過量。
 
 ## 相關筆記
 

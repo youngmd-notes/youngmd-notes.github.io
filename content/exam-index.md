@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **459 次考題**，分布在 **39 篇筆記、163 個考點**。
+目前共整理 **480 次考題**，分布在 **40 篇筆記、170 個考點**。
 
 ## 最常考的考點
 
@@ -31,6 +31,7 @@ title: 內專考點總覽
 | [[cardiology/pulmonary-embolism-esc/pe-esc-exam#治療\|治療]] | [[cardiology/pulmonary-embolism-esc/pe-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 5 | 104、106、110、112、114 |
 | [[gastroenterology/acute-biliary-infection/tg18-exam#有症狀膽結石與膽囊疾病\|有症狀膽結石與膽囊疾病]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 5 | 105、107、113、114 |
 | [[nephrology/nephrotic-syndrome#Membranous nephropathy：anti-PLA2R 與治療時機\|Membranous nephropathy：anti-PLA2R 與治療時機]] | [[nephrology/nephrotic-syndrome#🎯 內專考點\|腎病症候群 Nephrotic Syndrome]] | 5 | 104、108、110、112、113 |
+| [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#Amiodarone 的器官毒性與交互作用\|Amiodarone 的器官毒性與交互作用]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 5 | 105、106、107、108、113 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#寬 QRS 心搏過速與 VT 的判讀\|寬 QRS 心搏過速與 VT 的判讀]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 5 | 104、108、109、112、113 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#猝死流行病學、ECG 風險與急救\|猝死流行病學、ECG 風險與急救]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 5 | 106、111、112、113 |
 | [[infectious-disease/influenza-idsa/flu-exam#流感疫苗\|流感疫苗]] | [[infectious-disease/influenza-idsa/flu-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 5 | 107、108、109、113 |
@@ -44,10 +45,12 @@ title: 內專考點總覽
 | [[gastroenterology/ulcerative-colitis-acg/uc-exam#嚴重度、急症與治療\|嚴重度、急症與治療]] | [[gastroenterology/ulcerative-colitis-acg/uc-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 4 | 109、113、114 |
 | [[critical-care/ards#呼吸器調整題\|呼吸器調整題]] | [[critical-care/ards#🎯 內專考點\|急性呼吸窘迫症候群 Acute Respiratory Distress Syndrome (ARDS)]] | 4 | 111、112、113、114 |
 | [[nephrology/nephrotic-syndrome#從臨床與病理判斷 MCD、FSGS\|從臨床與病理判斷 MCD、FSGS]] | [[nephrology/nephrotic-syndrome#🎯 內專考點\|腎病症候群 Nephrotic Syndrome]] | 4 | 105、107、111、113 |
+| [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#VT、lidocaine 與 TdP\|VT、lidocaine 與 TdP]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 4 | 106、107、112、113 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#VT 與 wide complex tachycardia\|VT 與 wide complex tachycardia]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 4 | 104、108、109、113 |
 | [[infectious-disease/pneumonia/pna-exam#CURB-65 與門診處置\|CURB-65 與門診處置]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 4 | 104、109、111、113 |
 | [[infectious-disease/covid-19-idsa/covid-exam#治療藥物：機轉、適應症與劑量\|治療藥物：機轉、適應症與劑量]] | [[infectious-disease/covid-19-idsa/covid-exam#🎯 內專考點\|⑦內專考點 Board Exam Review]] | 4 | 110、111、112 |
 | [[gastroenterology/ulcerative-colitis-acg/uc-exam#UC vs Crohn's disease\|UC vs Crohn's disease]] | [[gastroenterology/ulcerative-colitis-acg/uc-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 4 | 105、108、109、112 |
+| [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#Digoxin：實證、中毒與透析\|Digoxin：實證、中毒與透析]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 4 | 104、106、109、111 |
 | [[cardiology/atrial-fibrillation/af-exam#Rate 與 rhythm control\|Rate 與 rhythm control]] | [[cardiology/atrial-fibrillation/af-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 4 | 108、109、111 |
 | [[gastroenterology/ulcerative-colitis-acg/uc-exam#腸道外表現\|腸道外表現]] | [[gastroenterology/ulcerative-colitis-acg/uc-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 4 | 104、106、107、111 |
 | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#上下內視鏡都找不到出血點（small bowel bleeding）\|上下內視鏡都找不到出血點（small bowel bleeding）]] | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#🎯 內專考點\|③內專考點 Board Exam Review]] | 4 | 106、108、109、111 |
@@ -72,6 +75,7 @@ title: 內專考點總覽
 | [[gastroenterology/acute-pancreatitis#慢性胰臟炎與 autoimmune pancreatitis\|慢性胰臟炎與 autoimmune pancreatitis]] | [[gastroenterology/acute-pancreatitis#🎯 內專考點\|急性胰臟炎 Acute Pancreatitis]] | 3 | 106、111、112 |
 | [[endocrinology/dka-hhs#酸鹼與電解質\|酸鹼與電解質]] | [[endocrinology/dka-hhs#🎯 內專考點\|糖尿病酮酸中毒與高血糖高滲透壓狀態 DKA & HHS]] | 3 | 110、112 |
 | [[critical-care/icu-sedation#ARDS 的 early NMBA\|ARDS 的 early NMBA]] | [[critical-care/icu-sedation#🎯 內專考點\|ICU 止痛、鎮靜與肌肉鬆弛劑 Pain Control, Sedation, and Neuromuscular Blockade]] | 3 | 105、112 |
+| [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#HF 與缺血性心臟病：只剩 amiodarone\|HF 與缺血性心臟病：只剩 amiodarone]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 3 | 108、109、111 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#Channelopathy 與心肌病變\|Channelopathy 與心肌病變]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 3 | 105、108、111 |
 | [[gastroenterology/abnormal-liver-tests/liver-exam#藥物性肝損傷（DILI）與 liver biopsy\|藥物性肝損傷（DILI）與 liver biopsy]] | [[gastroenterology/abnormal-liver-tests/liver-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 104、111 |
 | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#消化性潰瘍的藥物因素\|消化性潰瘍的藥物因素]] | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#🎯 內專考點\|③內專考點 Board Exam Review]] | 3 | 105、111 |
@@ -104,6 +108,7 @@ title: 內專考點總覽
 | [[cardiology/heart-failure-esc-2026/hf26-exam#病理生理\|病理生理]] | [[cardiology/heart-failure-esc-2026/hf26-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 112 |
 | [[cardiology/resuscitation-aha-2025/cpr25-exam#心跳停止的第一步與心律判讀\|心跳停止的第一步與心律判讀]] | [[cardiology/resuscitation-aha-2025/cpr25-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 106、112 |
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Cholecystitis 的手術時機\|Cholecystitis 的手術時機]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 111、112 |
+| [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#Pre-excited AF：哪些藥不能給\|Pre-excited AF：哪些藥不能給]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 2 | 105、111 |
 | [[cardiology/resuscitation-aha-2025/cpr25-exam#AMI 後心室心律不整與猝死預防\|AMI 後心室心律不整與猝死預防]] | [[cardiology/resuscitation-aha-2025/cpr25-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 106、111 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#Brugada syndrome\|Brugada syndrome]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 2 | 105、111 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#WPW\|WPW]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 2 | 106、111 |
@@ -122,6 +127,7 @@ title: 內專考點總覽
 | [[critical-care/icu-nutrition#EN 優於 TPN\|EN 優於 TPN]] | [[critical-care/icu-nutrition#🎯 內專考點\|重症營養 Nutrition for Critically Ill Patients]] | 2 | 106、109 |
 | [[gastroenterology/abnormal-liver-tests/liver-exam#Hyperbilirubinemia 與 Gilbert\|Hyperbilirubinemia 與 Gilbert]] | [[gastroenterology/abnormal-liver-tests/liver-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 107、108 |
 | [[critical-care/ards#定義\|定義]] | [[critical-care/ards#🎯 內專考點\|急性呼吸窘迫症候群 Acute Respiratory Distress Syndrome (ARDS)]] | 2 | 105、108 |
+| [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#SVT 的急性用藥：adenosine、verapamil 與電擊\|SVT 的急性用藥：adenosine、verapamil 與電擊]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 2 | 105、107 |
 | [[infectious-disease/influenza-idsa/flu-exam#禽流感與新型 A 型流感\|禽流感與新型 A 型流感]] | [[infectious-disease/influenza-idsa/flu-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 104、106 |
 | [[critical-care/aortic-dissection#併發症：脊髓梗塞\|併發症：脊髓梗塞]] | [[critical-care/aortic-dissection#🎯 內專考點\|主動脈剝離 Aortic Dissection]] | 2 | 105、106 |
 | [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-exam#吃抗凝血劑的急性出血\|吃抗凝血劑的急性出血]] | [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-exam#🎯 內專考點\|④內專考點 Board Exam Review]] | 2 | 104 |
@@ -174,6 +180,7 @@ title: 內專考點總覽
 | [[critical-care/icu-sedation#抗精神病藥副作用鑑別\|抗精神病藥副作用鑑別]] | [[critical-care/icu-sedation#🎯 內專考點\|ICU 止痛、鎮靜與肌肉鬆弛劑 Pain Control, Sedation, and Neuromuscular Blockade]] | 1 | 105 |
 | [[emergency-medicine/poisoning-general-management#Opioid 過量處置\|Opioid 過量處置]] | [[emergency-medicine/poisoning-general-management#🎯 內專考點\|中毒病人的一般處置 General Management of Poisoned Patients]] | 1 | 105 |
 | [[nephrology/skin-disorders-in-kidney-disease#血管鈣化與 calciphylaxis 的藥物\|血管鈣化與 calciphylaxis 的藥物]] | [[nephrology/skin-disorders-in-kidney-disease#🎯 內專考點\|腎臟病的皮膚疾病 Skin Disorders in Kidney Disease]] | 1 | 104 |
+| [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#CCB 與 beta-blocker 過量\|CCB 與 beta-blocker 過量]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 1 | 104 |
 | [[critical-care/aortic-dissection#臨床診斷\|臨床診斷]] | [[critical-care/aortic-dissection#🎯 內專考點\|主動脈剝離 Aortic Dissection]] | 1 | 104 |
 
 ## 腎臟科 Nephrology
@@ -352,6 +359,49 @@ title: 內專考點總覽
 - 113-003、114-073｜AMI 心因性休克處置：何者不正確？（IABP）
 - 109-012｜心因性休克：何者不正確？
 - 110-011｜MI 合併心因性休克：何者錯誤？（VSR 雜音）
+
+### ⑧內專考點 Board Exam Review（抗心律不整藥）
+
+**[[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#SVT 的急性用藥：adenosine、verapamil 與電擊|SVT 的急性用藥：adenosine、verapamil 與電擊]]**（2 次）
+
+- 107-020｜穩定的規則窄 QRS tachycardia：哪些敘述錯誤？
+- 105-002｜換過 bioprosthetic mitral valve，規則窄 QRS tachycardia 150 bpm：哪些是 Class I 處置？
+
+**[[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#Pre-excited AF：哪些藥不能給|Pre-excited AF：哪些藥不能給]]**（2 次）
+
+- 105-009｜年輕女性，不規則寬 QRS tachycardia、BP 88/72、發紺
+- 111-010｜WPW 病人突發 AF、心跳 180、血壓穩定
+
+**[[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#HF 與缺血性心臟病：只剩 amiodarone|HF 與缺血性心臟病：只剩 amiodarone]]**（3 次）
+
+- 111-011｜心衰竭合併 AF，rhythm control 首選哪個藥？
+- 109-021｜AF 合併 HFrEF，何者錯誤？
+- 108-009｜嚴重多支 CAD、HR 130 的快速心律不整，血壓穩定：哪些處置符合指引？
+
+**[[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#VT、lidocaine 與 TdP|VT、lidocaine 與 TdP]]**（4 次）
+
+- 112-001｜年輕男性 RBBB＋superior axis 的 VT，adenosine 無效
+- 106-022｜急性 MI 後的心室心律不整：何者錯誤？
+- 107-006｜電風暴的處置：何者不需要？
+- 113-064｜補 magnesium 有幫助的情境：何者除外？
+
+**[[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#Amiodarone 的器官毒性與交互作用|Amiodarone 的器官毒性與交互作用]]**（5 次）
+
+- 108-120｜Amiodarone 與甲狀腺：哪些敘述正確？
+- 107-122｜甲狀腺疾病綜合題：哪些正確？
+- 106-126｜Euthyroid hyperthyroxinemia 的原因：何者除外？
+- 105-039｜換過 mitral valve、長期吃抗心律不整藥，越來越喘，CT 上肝臟特別亮
+- 113-012｜Statin 的敘述何者錯誤？
+
+**[[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#Digoxin：實證、中毒與透析|Digoxin：實證、中毒與透析]]**（4 次）
+
+- 109-092｜Digoxin 治療 HF 的實證：何者錯誤？
+- 106-004｜88 歲、HR 46、厭食與意識混亂，ECG 心房快心室慢
+- 104-071、111-076｜腎排泄、腎差要調量，但過量時 HD 洗不掉的是哪兩個
+
+**[[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#CCB 與 beta-blocker 過量|CCB 與 beta-blocker 過量]]**（1 次）
+
+- 104-076｜吞服 CCB 與 beta-blocker，BP 70/50、HR 45、AV block：哪些處置不適當？
 
 ### ⑥內專考點 Board Exam Review
 

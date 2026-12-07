@@ -36,7 +36,7 @@ tags:
 >
 > **第一層 核心決策**：① [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-1-selection|選藥總綱]]｜② AF、AFL、SVT（本篇）｜③ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-3-ventricular|VT、PVC、PVT／VF]]
 > **第二層 安全使用**：④ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-4-safety|起始、監測、pro-arrhythmia 與毒性]]｜⑤ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-5-interactions|交互作用與併用]]
-> **第三層 查詢卡**：⑥ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-6-drug-cards|Drug cards]]｜⑦ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-7-special-populations|特殊族群]]
+> **第三層 查詢卡**：⑥ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-6-drug-cards|Drug cards]]｜⑦ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-7-special-populations|特殊族群]]｜⑧ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam|內專考點]]
 >
 > 本篇來源：EHRA 2025 Practical Compendium of AADs Section 4.2.1–4.2.2、4.3.1–4.3.6、6.6、Box 3、4、6、7、Table 6、Figure 6、11、14
 
@@ -74,6 +74,8 @@ flowchart TD
 - 原圖註解：AF > 7 天時藥物成功率明顯下降，電擊是更有效的選擇
 - Vernakalant 在美國沒有上市；IV flecainide、propafenone 在很多國家也沒有。==各院品項不同，先查院內處方集==；手邊只有 amiodarone 時，要知道它的角色主要是 rate control＋緩慢轉律
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-14.png" data-label="Figure 14"></div>
+
 ### 各藥的優先順序（Table 6 依內容重新整理）
 
 1 是首選、2 次選、3 第三選；「−」是效果很小或不建議；「禁」是 contraindicated。
@@ -90,6 +92,8 @@ flowchart TD
 - Sotalol、ibutilide：腎功能不全、低血鉀、有 QT 延長風險或 LVEF ≤ 40% 時不要給
 - NYHA III–IV 若血行動力不穩定，先考慮電擊
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-06.png" data-label="Table 6"></div>
+
 ### 幾個藥的實際特性
 
 | 藥物 | 給法 | 多快 | 重點 |
@@ -104,6 +108,8 @@ flowchart TD
 > - **Beta-blocker 輸注不會把 AF 轉回來**，它只是 rate control
 > - **Digoxin、verapamil、diltiazem** 會縮短心房不反應期，同樣不能轉律，也不能維持 SR
 > - **Sotalol** 不能用來轉律
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-07.png" data-label="Figure 7（vernakalant 終止 AF 的 ECG）"></div>
 
 ### Pill-in-the-pocket（PITP）
 
@@ -156,6 +162,8 @@ flowchart LR
 
 - AFL 的 rhythm control 首選是 CTI ablation，藥物是做不了或不願意做時的選擇
 - 2024 ESC AF 指引：沒有或輕微 SHD → dronedarone、flecainide、propafenone；CAD、瓣膜疾病、HFpEF → amiodarone、dronedarone；HFrEF → amiodarone；sotalol 是前兩組的第二線
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-11.png" data-label="Figure 11"></div>
 
 ### 各藥在 AF 預防的定位
 
@@ -213,6 +221,8 @@ flowchart LR
 > - Class III 的 aberrancy 特徵：不典型的型態（例如 LBBB＋極度左軸）、在異常長的 coupling interval 才出現、兩側 BBB 輪流出現
 > - 一般用來區分 VT 與 aberrancy 的 ECG criteria 在這裡不適用；出現 aberrancy 是減量或停藥的理由
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-06.png" data-label="Figure 6（Class Ic flutter 的 ECG）"></div>
+
 ## AF、AFL 的 rate control
 
 | 情境 | 首選 | 注意 |
@@ -250,6 +260,8 @@ HF 病人無法耐受高劑量 beta-blocker 時，可加低劑量 digoxin（血�
 > - 比 verapamil、diltiazem 更適合：剛用過 IV beta-blocker、有 HF 或嚴重低血壓病史的病人，以及小孩
 > - 併用 dipyridamole 要減量；theophylline、caffeine 會拮抗，需要加量
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-08.png" data-label="Figure 8（adenosine 對各種心房心律的效果）"></div>
+
 ### Pre-excitation（WPW）
 
 | 情境 | 可以用 | ==不可以用== |
@@ -260,6 +272,8 @@ HF 病人無法耐受高劑量 beta-blocker 時，可加低劑量 digoxin（血�
 | **長期預防（等 ablation 或不適合 ablation）** | Flecainide、propafenone | Diltiazem、verapamil、beta-blocker、digoxin |
 
 Class Ic 在 LV dysfunction、缺血性心臟病、嚴重 LVH 或傳導系統疾病時禁用。WPW 的根本治療是 accessory pathway ablation。
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-09.png" data-label="Figure 9（adenosine 讓 pre-excitation 現形）"></div>
 
 ### 長期預防 AVNRT
 

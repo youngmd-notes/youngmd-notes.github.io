@@ -39,7 +39,7 @@ tags:
 >
 > **第一層 核心決策**：① [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-1-selection|選藥總綱]]｜② [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-2-atrial|AF、AFL、SVT]]｜③ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-3-ventricular|VT、PVC、PVT／VF]]
 > **第二層 安全使用**：④ 起始、監測、pro-arrhythmia 與毒性（本篇）｜⑤ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-5-interactions|交互作用與併用]]
-> **第三層 查詢卡**：⑥ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-6-drug-cards|Drug cards]]｜⑦ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-7-special-populations|特殊族群]]
+> **第三層 查詢卡**：⑥ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-6-drug-cards|Drug cards]]｜⑦ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-7-special-populations|特殊族群]]｜⑧ [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam|內專考點]]
 >
 > 本篇來源：EHRA 2025 Practical Compendium of AADs Section 5.1–5.9、Box 9–14、Table 8–13、Figure 13、17、18
 
@@ -80,6 +80,8 @@ tags:
 - 門診開始：從低劑量起，依藥物半衰期等到 steady state 再加量
 - 住院開始也有盲點：半衰期長的藥（amiodarone、digoxin）出院時還沒到 steady state；之後電解質、新藥、心跳變化仍可能引發 pro-arrhythmia
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-09.png" data-label="Table 9"></div>
+
 ## IV 輸注時盯什麼（Box 9 依內容整理）
 
 所有 IV AAD 都要連續 ECG 監測、定時量血壓、控制速度，醫師留在附近。
@@ -119,6 +121,8 @@ tags:
 | TSH、free T4、free T3 | Baseline、每 6 個月 | Hypo- 或 hyperthyroidism |
 | CXR、PFT（含 DLCO） | Baseline、每年 | Interstitial lung disease |
 | 眼科（slit lamp、眼底） | Baseline、每年 | Corneal microdeposit；少數 optic neuropathy |
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-08.png" data-label="Table 8"></div>
 
 ### 要記的處置門檻
 
@@ -171,6 +175,8 @@ AAD 讓原本的心律不整惡化，或製造出新的心律不整。所有 AAD
 | Atropine | 低 | Sinus tachycardia、paradoxical AV block（sinus rate 變快後 2 度 block 反而惡化） |
 | Ranolazine | 低 | QT 延長 |
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-10.png" data-label="Table 10"></div>
+
 ### Bradyarrhythmia
 
 **對 sinus node 的抑制程度（Table 11 依內容重新整理）**
@@ -192,6 +198,8 @@ AAD 讓原本的心律不整惡化，或製造出新的心律不整。所有 AAD
 > [!warning] Pitfall：「藥物引起的 AV block，停藥就好」不一定對
 > 在用 beta-blocker、verapamil、diltiazem 時出現 2 度或 3 度 AV block 的病人，真正「藥物造成」的只有約 15%；停藥後==超過一半會再復發==。多數是藥物把原本就有的傳導疾病「揭露」出來，實務上常常還是需要 permanent pacemaker。
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-11.png" data-label="Table 11"></div>
+
 ### 心室 pro-arrhythmia：monomorphic VT
 
 | 型態 | 特徵 | 處置 |
@@ -199,6 +207,8 @@ AAD 讓原本的心律不整惡化，或製造出新的心律不整。所有 AAD
 | **新發的 sustained monomorphic VT** | 剛開始用藥不久、以前沒有 sustained VT；最常見於器質性心臟病、LV dysfunction＋Class Ic | 停藥；再加量只會讓 VT 更慢但更頻繁 |
 | **原有 VT 變頻繁** | 可能是 pro-arrhythmia，也可能只是藥物無效或濃度不足 | 判斷後停藥或調整 |
 | **Incessant VT** | Class Ic 最多；寬大、sine wave 狀、比原本的 VT 慢；pacing 甚至電擊都常停不下來 | 再加其他 AAD 通常沒用；停掉肇事藥物，等藥效過去再電擊；血行動力撐不住時用 mechanical LV support |
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-16.png" data-label="Figure 16（flecainide 造成 QRS 變寬的 ECG）"></div>
 
 ### Torsades de pointes
 
@@ -246,6 +256,10 @@ AAD 讓原本的心律不整惡化，或製造出新的心律不整。所有 AAD
 > [!danger] TdP 不要做的事
 > 不要因為「是 VT」就給 amiodarone、procainamide、sotalol；這些都會再延長 QT。
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-13.png" data-label="Figure 13（TdP 的 ECG）"></div>
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-04.png" data-label="Figure 4（quinidine 造成 QT 延長）"></div>
+
 ### 心房的 pro-arrhythmia（Box 14 依內容整理）
 
 - AF 變成 incessant AFL
@@ -280,6 +294,8 @@ Class Ia、amiodarone 都見過，最典型是 Class Ic。Stress test 可能把 
 | **Diltiazem** | 周邊水腫（10%） | 低血壓、頭痛 |
 | **Ivabradine** | Phosphenes（2–14%） | 高血壓、疲倦 |
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-12-1.png,心臟科/aad-ehra-2025-originals/table-12-2.png" data-label="Table 12"></div>
+
 ### Amiodarone 與甲狀腺
 
 - 一開始就會影響檢驗值：2 週時 TSH 可升到 2.7 倍，約 3 個月後回到正常上緣；T3 會下降。這不等於甲狀腺疾病
@@ -305,6 +321,8 @@ Class Ia、amiodarone 都見過，最典型是 Class Ic。Stress test 可能把 
 - 停不停 amiodarone 要和它的抗心律不整好處一起權衡
 - 心臟狀況快速惡化時，任何一型都可能需要緊急 thyroidectomy
 
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/table-13.png" data-label="Table 13"></div>
+
 ### Amiodarone 的肺與其他器官
 
 | 器官 | 表現 | 處置 |
@@ -316,6 +334,8 @@ Class Ia、amiodarone 都見過，最典型是 Class Ic。Stress test 可能把 
 
 > [!warning] Pitfall
 > Amiodarone 的肺毒性常被忽略，因為這些病人本來就有很多理由呼吸衰竭（HF、肺炎、ARDS）。ICU 裡吃 amiodarone 的病人出現原因不明的雙側浸潤，要把它放進鑑別診斷。
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-17.png" data-label="Figure 17（amiodarone 肺毒性的影像與病理）"></div>
 
 ## 過量與中毒的處置
 
@@ -332,6 +352,8 @@ Class Ia、amiodarone 都見過，最典型是 Class Ic。Stress test 可能把 
 | **Digoxin** | 輕度：停藥觀察；低血鉀要補；junctional 或 ventricular tachycardia 可用 phenytoin、lidocaine；危及生命的心律不整或明顯高血鉀 → digoxin immune Fab | — |
 
 除了 digoxin，沒有任何 AAD 有專一解毒劑。
+
+<div class="orig-fig" data-src="心臟科/aad-ehra-2025-originals/figure-18.png" data-label="Figure 18（flecainide 過量的 ECG）"></div>
 
 ## 各藥的禁忌與注意（Section 5.8 依內容整理）
 
