@@ -1100,6 +1100,7 @@ flowchart TB
 - [[neurology/seizure-management|Seizure 處置]]（status epilepticus 的深鎮靜）
 - [[nephrology/high-anion-gap-metabolic-acidosis|High AG metabolic acidosis]]（propylene glycol 的 osmolal gap）
 - [[critical-care/targeted-temperature-management|目標溫度管理 TTM]]（TTM 寒顫時的鎮靜與 NMBA）
+- [[critical-care/icu-seizures|ICU 的 Seizure 與 SE]]（RSE 的 propofol、midazolam、ketamine；NMBA 會蓋住 seizure）
 
 ## 參考資料
 

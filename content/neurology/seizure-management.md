@@ -640,6 +640,7 @@ tags:
 - [[critical-care/ccu-orientation/ccu-3-resuscitation|CCU：急救與 ROSC 後照護（post-arrest seizure）]]
 - [[nephrology/hyponatremia|低血鈉 Hyponatremia]]
 - [[critical-care/targeted-temperature-management|目標溫度管理 TTM]]（ROSC 後 EEG、seizure 20–25%）
+- [[critical-care/icu-seizures|ICU 的 Seizure 與 SE]]（ICU 病人的 NCSE、cEEG、2HELPS2B、ICU 常見藥物病因、RSE 藥物）
 
 ## 參考資料
 

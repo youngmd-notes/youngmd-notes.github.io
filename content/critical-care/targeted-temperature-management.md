@@ -833,6 +833,7 @@ xychart-beta
 - [[cardiology/acs-esc-2023/acs23-2-reperfusion-invasive|ACS：再灌流]]（ROSC 後何時做冠狀動脈攝影）
 - [[cardiology/ventricular-arrhythmia-esc-2022/va22-2-acute-longterm|心室心律不整：急性與長期處置]]（存活後的 ICD）
 - [[critical-care/ards|ARDS]]（NMBA 的使用）
+- [[critical-care/icu-seizures|ICU 的 Seizure 與 SE]]（心跳停止後的 SE、myoclonus、TELSTAR、ERC-ESICM 2025）
 
 ## 參考資料
 

@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **480 次考題**，分布在 **40 篇筆記、170 個考點**。
+目前共整理 **488 次考題**，分布在 **41 篇筆記、174 個考點**。
 
 ## 最常考的考點
 
@@ -56,6 +56,7 @@ title: 內專考點總覽
 | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#上下內視鏡都找不到出血點（small bowel bleeding）\|上下內視鏡都找不到出血點（small bowel bleeding）]] | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#🎯 內專考點\|③內專考點 Board Exam Review]] | 4 | 106、108、109、111 |
 | [[cardiology/dyslipidemia-esc/lipid-esc-exam#生活型態與次發性血脂異常\|生活型態與次發性血脂異常]] | [[cardiology/dyslipidemia-esc/lipid-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 4 | 105、107、109、110 |
 | [[critical-care/icu-sedation#鎮靜策略、每日中斷與 VAP\|鎮靜策略、每日中斷與 VAP]] | [[critical-care/icu-sedation#🎯 內專考點\|ICU 止痛、鎮靜與肌肉鬆弛劑 Pain Control, Sedation, and Neuromuscular Blockade]] | 4 | 104、106、110 |
+| [[critical-care/icu-seizures#PRES：免疫抑制劑、高血壓與 seizure\|PRES：免疫抑制劑、高血壓與 seizure]] | [[critical-care/icu-seizures#🎯 內專考點\|ICU 的 Seizure 與 Status Epilepticus Seizures in the Intensive Care Unit]] | 4 | 104、106、109、110 |
 | [[infectious-disease/covid-19-idsa/covid-exam#冠狀病毒學與 MERS\|冠狀病毒學與 MERS]] | [[infectious-disease/covid-19-idsa/covid-exam#🎯 內專考點\|⑦內專考點 Board Exam Review]] | 4 | 105、108、109 |
 | [[gastroenterology/acute-pancreatitis#診斷與酵素判讀\|診斷與酵素判讀]] | [[gastroenterology/acute-pancreatitis#🎯 內專考點\|急性胰臟炎 Acute Pancreatitis]] | 4 | 106、108、109 |
 | [[cardiology/acs-esc-2023/acs23-exam#病理與 troponin\|病理與 troponin]] | [[cardiology/acs-esc-2023/acs23-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 4 | 105、106、107 |
@@ -128,6 +129,7 @@ title: 內專考點總覽
 | [[gastroenterology/abnormal-liver-tests/liver-exam#Hyperbilirubinemia 與 Gilbert\|Hyperbilirubinemia 與 Gilbert]] | [[gastroenterology/abnormal-liver-tests/liver-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 107、108 |
 | [[critical-care/ards#定義\|定義]] | [[critical-care/ards#🎯 內專考點\|急性呼吸窘迫症候群 Acute Respiratory Distress Syndrome (ARDS)]] | 2 | 105、108 |
 | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#SVT 的急性用藥：adenosine、verapamil 與電擊\|SVT 的急性用藥：adenosine、verapamil 與電擊]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 2 | 105、107 |
+| [[critical-care/icu-seizures#藥物、電解質引起的抽搐與酸鹼變化\|藥物、電解質引起的抽搐與酸鹼變化]] | [[critical-care/icu-seizures#🎯 內專考點\|ICU 的 Seizure 與 Status Epilepticus Seizures in the Intensive Care Unit]] | 2 | 106、107 |
 | [[infectious-disease/influenza-idsa/flu-exam#禽流感與新型 A 型流感\|禽流感與新型 A 型流感]] | [[infectious-disease/influenza-idsa/flu-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 104、106 |
 | [[critical-care/aortic-dissection#併發症：脊髓梗塞\|併發症：脊髓梗塞]] | [[critical-care/aortic-dissection#🎯 內專考點\|主動脈剝離 Aortic Dissection]] | 2 | 105、106 |
 | [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-exam#吃抗凝血劑的急性出血\|吃抗凝血劑的急性出血]] | [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-exam#🎯 內專考點\|④內專考點 Board Exam Review]] | 2 | 104 |
@@ -161,6 +163,7 @@ title: 內專考點總覽
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Cholecystitis 的影像\|Cholecystitis 的影像]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 1 | 108 |
 | [[critical-care/icu-book/icu-11-fluid-management#輸液的雙面刃\|輸液的雙面刃]] | [[critical-care/icu-book/icu-11-fluid-management#🎯 內專考點\|ICU Book 11｜輸液管理 Fluid Management]] | 1 | 108 |
 | [[critical-care/icu-nutrition#管灌與 aspiration\|管灌與 aspiration]] | [[critical-care/icu-nutrition#🎯 內專考點\|重症營養 Nutrition for Critically Ill Patients]] | 1 | 108 |
+| [[critical-care/icu-seizures#Autoimmune encephalitis 與 seizure\|Autoimmune encephalitis 與 seizure]] | [[critical-care/icu-seizures#🎯 內專考點\|ICU 的 Seizure 與 Status Epilepticus Seizures in the Intensive Care Unit]] | 1 | 108 |
 | [[critical-care/massive-hemoptysis#病因與出血來源\|病因與出血來源]] | [[critical-care/massive-hemoptysis#🎯 內專考點\|大量咳血 Massive Hemoptysis]] | 1 | 108 |
 | [[critical-care/targeted-temperature-management#ROSC 後找原因\|ROSC 後找原因]] | [[critical-care/targeted-temperature-management#🎯 內專考點\|目標溫度管理 Targeted Temperature Management]] | 1 | 108 |
 | [[nephrology/therapeutic-plasma-exchange#TTP：TPE 是救命治療\|TTP：TPE 是救命治療]] | [[nephrology/therapeutic-plasma-exchange#🎯 內專考點\|治療性血漿置換 Therapeutic Plasma Exchange]] | 1 | 107 |
@@ -178,6 +181,7 @@ title: 內專考點總覽
 | [[critical-care/icu-book/icu-10-iv-fluids#Albumin\|Albumin]] | [[critical-care/icu-book/icu-10-iv-fluids#🎯 內專考點\|ICU Book 10｜靜脈輸液 Intravenous Fluids]] | 1 | 106 |
 | [[critical-care/icu-sedation#Opioid 過量\|Opioid 過量]] | [[critical-care/icu-sedation#🎯 內專考點\|ICU 止痛、鎮靜與肌肉鬆弛劑 Pain Control, Sedation, and Neuromuscular Blockade]] | 1 | 105 |
 | [[critical-care/icu-sedation#抗精神病藥副作用鑑別\|抗精神病藥副作用鑑別]] | [[critical-care/icu-sedation#🎯 內專考點\|ICU 止痛、鎮靜與肌肉鬆弛劑 Pain Control, Sedation, and Neuromuscular Blockade]] | 1 | 105 |
+| [[critical-care/icu-seizures#Dialysis disequilibrium syndrome\|Dialysis disequilibrium syndrome]] | [[critical-care/icu-seizures#🎯 內專考點\|ICU 的 Seizure 與 Status Epilepticus Seizures in the Intensive Care Unit]] | 1 | 105 |
 | [[emergency-medicine/poisoning-general-management#Opioid 過量處置\|Opioid 過量處置]] | [[emergency-medicine/poisoning-general-management#🎯 內專考點\|中毒病人的一般處置 General Management of Poisoned Patients]] | 1 | 105 |
 | [[nephrology/skin-disorders-in-kidney-disease#血管鈣化與 calciphylaxis 的藥物\|血管鈣化與 calciphylaxis 的藥物]] | [[nephrology/skin-disorders-in-kidney-disease#🎯 內專考點\|腎臟病的皮膚疾病 Skin Disorders in Kidney Disease]] | 1 | 104 |
 | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#CCB 與 beta-blocker 過量\|CCB 與 beta-blocker 過量]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 1 | 104 |
@@ -1193,6 +1197,28 @@ title: 內專考點總覽
 **[[critical-care/icu-sedation#抗精神病藥副作用鑑別|抗精神病藥副作用鑑別]]**（1 次）
 
 - 105-182｜憂鬱症用藥後發燒、僵直、反射亢進 → serotonin syndrome
+
+### ICU 的 Seizure 與 Status Epilepticus Seizures in the Intensive Care Unit
+
+**[[critical-care/icu-seizures#PRES：免疫抑制劑、高血壓與 seizure|PRES：免疫抑制劑、高血壓與 seizure]]**（4 次）
+
+- 104-180｜SLE 腎炎＋cyclophosphamide、BP 200/110、seizure、兩側枕葉異常
+- 106-181｜腎臟移植後用 cyclosporine，頭痛、seizure、意識不清：MRI 病灶在哪？
+- 109-182｜高血壓控制不好、吵架後劇烈頭痛、兩側枕葉腫脹：怎麼處理？
+- 110-150｜PRES 四句綜合題
+
+**[[critical-care/icu-seizures#Dialysis disequilibrium syndrome|Dialysis disequilibrium syndrome]]**（1 次）
+
+- 105-185｜透析失衡症候群，何者為非？
+
+**[[critical-care/icu-seizures#Autoimmune encephalitis 與 seizure|Autoimmune encephalitis 與 seizure]]**（1 次）
+
+- 108-183｜年輕女性亞急性精神症狀、記憶差、失眠後突發 seizure：非感染性腦炎先做什麼？
+
+**[[critical-care/icu-seizures#藥物、電解質引起的抽搐與酸鹼變化|藥物、電解質引起的抽搐與酸鹼變化]]**（2 次）
+
+- 106-76｜結核病人用 INH 後抽搐，HAGMA 代償適當
+- 107-83｜DM 病人用 thiazide 與 PPI 後手足抽搐
 
 ### 大量咳血 Massive Hemoptysis
 
