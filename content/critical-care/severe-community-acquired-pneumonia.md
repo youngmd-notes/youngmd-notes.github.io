@@ -19,7 +19,7 @@ tags:
 > - **Severe CAP 定義**：**需要呼吸器**或**需要升壓劑的休克**（major criteria），或 **ATS/IDSA minor criteria ≥ 3 項**
 > - **Minor criteria**：**==confusion、BUN > 20、RR ≥ 30、雙側浸潤、P/F ≤ 250==**、血小板低、低體溫、白血球低、需大量輸液的低血壓 → **越多項越需要 ICU**；**從病房才轉 ICU 的死亡率比一開始就進 ICU 高**
 > - **病原**：**多數找不到**；找到時**最常是病毒**；細菌以 **S. pneumoniae、S. aureus** 最多；**Legionella、GNB** 在重症較多；**抗藥菌很少（< 3%）**
-> - **經驗性抗生素**：**==ceftriaxone＋azithromycin==**（或＋FQ）；**macrolide 合併**對菌血症肺炎鏈球菌、重症效果較好
+> - **經驗性抗生素**：**==ceftriaxone 2 g IV qd＋azithromycin 500 mg qd==**（或＋levofloxacin 750 mg／moxifloxacin 400 mg qd；**懷疑 TB 先別用 FQ**）；**macrolide 合併**對菌血症肺炎鏈球菌、重症效果較好；劑量與已知病原用藥見下方 **💊 用藥與劑量速查**
 > - **==HCAP 已廢除==**：MRSA／Pseudomonas 只在**當地驗證的危險因子**（之前培養長過、90 天內住院＋IV 抗生素）時才經驗性覆蓋，**培養或 PCR 陰性就降階**
 > - **Toxin 型 S. aureus**（流感後、壞死或 cavity、咳血、neutropenia、皮疹）→ 加 **clindamycin 或 linezolid**（抑制蛋白合成、抑制毒素）
 > - **檢查**：血液培養、**下呼吸道檢體**（插管後盡快 BAL 或 ETA）、**肺炎鏈球菌與 Legionella 尿液抗原**、**病毒 PCR**（流感季必做）；**PCT 不用來決定要不要給抗生素**
@@ -31,6 +31,7 @@ tags:
 > - 原書依據 **ATS/IDSA 2019 CAP 指引**；之後的新版已用 🆕 標出：
 >   - **ATS 2025 CAP 指引**（severe CAP 給類固醇、流感除外；病毒陽性仍給經驗性抗生素；療程）
 >   - **SCCM 2024 corticosteroid focused update**、**CAPE COD 2023**
+> - **藥物劑量**：原書只列藥名，劑量整合自 **台灣肺炎診治指引 2018**（見 💊 用藥與劑量速查）
 > - 和 [[infectious-disease/pneumonia/index|台灣肺炎診治指引]] 分工：那個系列是**台灣 2018 指引**的 CAP、HAP、VAP 全貌（CURB-65 用藥、特殊病原、疫苗）與 36 題內專考點；這篇是 **ICU 層級的 CAP**：誰要進 ICU、重症的病原與檢查、合併治療、類固醇、併發症
 > - **怎麼讀**：🔰 重症小白先讀（照著做）→ 🗺️ 總綱（值班一張圖）→ 📚 原書深入（為什麼）
 
@@ -89,7 +90,7 @@ tags:
 
 **第 45 分鐘：抗生素**
 
-- **Ceftriaxone 2 g IV＋azithromycin 500 mg IV**
+- **Ceftriaxone 2 g IV qd＋azithromycin 500 mg qd**（劑型依院內藥典；劑量細節見 💊 用藥速查）
 - 有沒有要加 MRSA、Pseudomonas？
   - 這個病人：**COPD＋酒癮**是 GNB 風險；沒有之前培養長 MRSA 或 Pseudomonas、近 90 天沒住院打 IV 抗生素 → 原書與 ATS/IDSA：**不常規覆蓋**；但若當地資料支持、或 Gram stain 看到 GNB → 可考慮 anti-pseudomonal β-lactam，等培養降階
 - **流感 PCR 陽性** → 加 **oseltamivir**；**流感後**的重症肺炎要想 **S. aureus**（壞死、cavity、咳血）→ 加 **linezolid** 或 vancomycin＋clindamycin
@@ -170,13 +171,26 @@ tags:
 
 ### 📝 醫囑範例（依院內藥典、當地抗藥性調整）
 
-> [!example] 範例：Severe CAP，無 MRSA／Pseudomonas 危險因子（70 kg，Cr 1.6）
-> - **Ceftriaxone 2 g IV q24h**＋ **azithromycin 500 mg IV q24h**（QTc 監測）
->   - 替代：ceftriaxone＋**levofloxacin 750 mg IV q24h**（依腎功能）
-> - 流感季：**oseltamivir 75 mg PO/NG q12h**（依腎功能調整）
-> - 🆕 **Hydrocortisone 200 mg/day IV**（CAPE COD：持續輸注或分次；4 或 7 天後減量），**流感除外**；監測血糖
+> [!example] 範例 A：Severe CAP，無 MRSA／Pseudomonas 危險因子（70 kg，Cr 1.6 → CrCl 約 45）
+> - **Ceftriaxone 2 g IV q24h**（不需腎調整）
+> - ＋ **azithromycin 500 mg qd**（台灣 2018 指引表列為口服；院內有 IV 劑型可用 IV；QTc 監測）
+>   - 或 **clarithromycin 500 mg IV/PO q12h**
+>   - 或改合併 **levofloxacin 750 mg IV**：CrCl 20–49 時改 **q48h**（依仿單）；**懷疑 TB 先不用 FQ**
+> - 流感季、PCR 陽性：**oseltamivir 75 mg PO/NG bid × 5 天**；CrCl 30–60 → **30 mg bid**
+> - 🆕 **Hydrocortisone 200 mg/day IV**（CAPE COD：符合嚴重度 **24 小時內**開始；第 4 天評估，改善 → 共 8 天，未改善 → 7 天全劑量後減量共 14 天），**流感除外**；監測血糖
 > - 檢查：血液培養 × 2、**ETA 或 BAL**（Gram stain、培養、多套 PCR）、**尿液肺炎鏈球菌與 Legionella 抗原**、呼吸道病毒 PCR、lactate
-> - 有危險因子時：加 **linezolid 600 mg IV q12h** 或 vancomycin（AUC 監測）；加 **piperacillin/tazobactam 4.5 g IV q6h** 或 cefepime；**48–72 小時依培養、PCR 降階**
+
+> [!example] 範例 B：有 Pseudomonas＋MRSA 危險因子（過去痰培養長過、90 天內住院＋IV 抗生素）
+> - **Piperacillin/tazobactam 4.5 g IV q6h**（或 **cefepime 2 g IV q8h**、meropenem 1 g IV q8h）——依腎功能調整
+>   - 台灣 2018：可再加 **levofloxacin 750 mg IV qd、ciprofloxacin 400 mg IV q8–12h 或 amikacin 15–20 mg/kg IV qd**，藥敏出來**降成單一有效藥**
+> - ＋ **linezolid 600 mg IV q12h**（不需腎調整），或 **vancomycin 15–20 mg/kg IV q8–12h**（依 AUC／trough 調整）
+> - ＋ **azithromycin**（覆蓋 Legionella 與免疫調節）
+> - **48–72 小時**依培養、MRSA nasal PCR／多套 PCR **降階**
+
+> [!example] 範例 C：流感後壞死性肺炎、疑 toxin 型 S. aureus
+> - **Linezolid 600 mg IV q12h**（同時抑制毒素）；或 vancomycin＋**clindamycin 600 mg IV q8h**
+> - 培養為 **MSSA** → **cefazolin 2 g IV q8h**（或 oxacillin 2 g IV q4–6h）± clindamycin
+> - **Oseltamivir 75 mg bid**；**不給類固醇**（流感）
 
 ## 🗺️ 總綱：重症 CAP 值班一張圖
 
@@ -199,11 +213,11 @@ tags:
 
 <div class="oc-rx">
 <div class="oc-rxh">💊 抗生素（依原書 Table 69-6 內容重新整理；🆕 ATS 2025、SCCM 2024）</div>
-<div class="oc-rr"><div class="oc-k k-o">標準</div><div class="oc-if"><b>經驗性</b><br/>無抗藥菌危險因子</div><div class="oc-drug"><b>Ceftriaxone＋azithromycin</b>（首選）｜替代：ceftriaxone＋FQ｜有 GNB 風險（酒癮、嚴重阻塞性肺病、bronchiectasis）或最近用過 macrolide → 考慮 FQ 合併</div></div>
-<div class="oc-rr"><div class="oc-k k-r">廣效</div><div class="oc-if"><b>當地驗證的危險因子</b><br/>之前長過、90 天內住院＋IV 抗生素</div><div class="oc-drug"><b>MRSA</b>：linezolid（或 vancomycin＋clindamycin、ceftaroline）｜<b>Pseudomonas</b>：piperacillin/tazobactam、cefepime｜<b>培養或 PCR 陰性 → 降階</b>（ICU 本身不是 MRSA 適應症）</div></div>
-<div class="oc-rr"><div class="oc-k k-a">Toxin</div><div class="oc-if"><b>Toxin 型 S. aureus</b><br/>Table 69-7</div><div class="oc-drug">到院時 cavity、早期壞死、大量純咳血、快速增加的積液、neutropenia、血小板低、類曬傷或紅斑皮疹 → <b>clindamycin 或 linezolid</b>（抑制毒素）</div></div>
-<div class="oc-rr"><div class="oc-k k-g">輔助</div><div class="oc-if"><b>抗病毒、類固醇</b></div><div class="oc-drug">流感 → <b>oseltamivir</b>｜🆕 Severe CAP → <b>hydrocortisone 200 mg/day</b>（CAPE COD）；<b>流感不給</b>｜IgG 缺乏 → IVIG</div></div>
-<div class="oc-rf"><b>療程</b>：臨床穩定即停，<b>至少 5 天</b>；5 天不穩定 → 找 empyema、膿瘍、心內膜炎、院內感染、藥物熱、mimic</div>
+<div class="oc-rr"><div class="oc-k k-o">標準</div><div class="oc-if"><b>經驗性</b><br/>無抗藥菌危險因子</div><div class="oc-drug"><b>Ceftriaxone 2 g IV qd＋azithromycin 500 mg qd</b>（或 clarithromycin 500 mg q12h）｜替代：ceftriaxone＋<b>levofloxacin 750 mg qd</b> 或 moxifloxacin 400 mg qd（<b>先排除 TB</b>）｜其他 β-lactam：cefotaxime 1–2 g q8h、amox/clav 1.2 g q8h、amp/sulb 1.5–3 g q6h｜有 GNB 風險或最近用過 macrolide → FQ 合併</div></div>
+<div class="oc-rr"><div class="oc-k k-r">廣效</div><div class="oc-if"><b>當地驗證的危險因子</b><br/>之前長過、90 天內住院＋IV 抗生素</div><div class="oc-drug"><b>MRSA</b>：<b>linezolid 600 mg q12h</b>、vancomycin 15–20 mg/kg q8–12h（AUC）、teicoplanin｜<b>Pseudomonas</b>：<b>pip/tazo 4.5 g q6h</b>、<b>cefepime 2 g q8h</b>、ceftazidime 2 g q8h、meropenem 1 g q8h（± levofloxacin 750 mg、ciprofloxacin 400 mg q8–12h 或 amikacin 15–20 mg/kg qd）｜<b>培養或 PCR 陰性 → 降階</b>（ICU 本身不是 MRSA 適應症）</div></div>
+<div class="oc-rr"><div class="oc-k k-a">Toxin</div><div class="oc-if"><b>Toxin 型 S. aureus</b><br/>Table 69-7</div><div class="oc-drug">到院時 cavity、早期壞死、大量純咳血、快速增加的積液、neutropenia、血小板低、類曬傷或紅斑皮疹 → <b>linezolid 600 mg q12h</b> 或加 <b>clindamycin 600 mg q8h</b>（抑制毒素）</div></div>
+<div class="oc-rr"><div class="oc-k k-g">輔助</div><div class="oc-if"><b>抗病毒、類固醇</b></div><div class="oc-drug">流感 → <b>oseltamivir 75 mg bid × 5 天</b>（CrCl 30–60：30 mg bid）｜🆕 Severe CAP → <b>hydrocortisone 200 mg/day</b>（CAPE COD，8 或 14 天含減量）；<b>流感不給</b>｜IgG 缺乏 → IVIG</div></div>
+<div class="oc-rf"><b>療程</b>：臨床穩定即停，<b>至少 5 天</b>（台灣 2018：重度 7 天）；<b>IV 2–4 天、穩定後可改口服</b>；菌血症肺炎鏈球菌 10–14 天、Legionella 重症可到 21 天、melioidosis 強化期 ≥ 14 天＋根除期；5 天不穩定 → 找 empyema、膿瘍、心內膜炎、院內感染、藥物熱、mimic</div>
 </div>
 
 <div class="oc-q"><span class="oc-n">3</span><div><span class="oc-qt">好不起來？</span><small>原書 Complications；Table 69-2</small></div></div>
@@ -215,6 +229,88 @@ tags:
 
 <div class="oc-note">依 Hall's Principles of Critical Care 5th ed, Chapter 69 整理，自製；🆕＝ATS 2025 CAP 指引、SCCM 2024 corticosteroid focused update</div>
 </div>
+
+## 💊 用藥與劑量速查（整合台灣肺炎診治指引 2018）
+
+> [!info] 這段的來源
+> - 劑量主要依 **台灣肺炎診治指引 2018**（表 2.7.1 經驗性、表 2.7.2 已知病原、類鼻疽治療），並對照原書 Table 69-6 的藥物選擇；完整內容見 [[infectious-disease/pneumonia/pna-3-cap-treatment|CAP 與 HCAP 治療]]、[[infectious-disease/pneumonia/pna-4-special-pathogens|特殊病原]]
+> - 劑量都是**腎功能正常的成人**；腎功能差依下方「腎功能」表與藥師調整
+> - 原書（Hall）只列藥名、沒有劑量；兩者選藥方向一致：**β-lactam＋macrolide 為首選**
+
+### 1. ICU 經驗性用藥（CURB-65 4–5、severe CAP）
+
+| 組成 | 藥物與劑量 | 重點 |
+| --- | --- | --- |
+| **β-lactam（擇一）** | **Ceftriaxone 2 g IV qd**（原書首選）<br/>Cefotaxime 1–2 g IV q8h<br/>Amox/clav 1.2 g IV q8h<br/>Ampicillin/sulbactam 1.5–3 g IV q6h<br/>Cefuroxime 1.5 g IV q8h<br/>Ertapenem 1 g IV qd（ESBL 風險、**沒有** Pseudomonas 風險時） | 原書：流行病學研究 **cephalosporin 死亡略低於 penicillin** |
+| **＋ macrolide**（首選合併） | **Azithromycin 500 mg qd**（3–5 天）<br/>**Clarithromycin 500 mg IV/PO q12h** | 菌血症肺炎鏈球菌、重症合併 macrolide 較好；**台灣 2018 指引：當時 macrolide 只有口服，重症吸收不穩** → BL＋FQ 並列；院內有 IV 劑型依藥典 |
+| **或＋ respiratory FQ** | **Levofloxacin 750 mg IV qd**<br/>**Moxifloxacin 400 mg IV qd** | GNB 風險（酒癮、嚴重肺病、bronchiectasis）、最近用過 macrolide、Legionella；**==懷疑 TB 先不用 FQ==**（延遲診斷約 19 天、FQ 抗藥風險約 2.8 倍） |
+
+> [!warning] 台灣的抗藥性
+> - **S. pneumoniae 對 azithromycin 已不可靠**：macrolide **不單用**，一定和 β-lactam 合併
+> - **H. influenzae**：ampicillin 抗藥約 56% → **不經驗性用 ampicillin**
+> - **M. catarrhalis** 幾乎都產 β-lactamase → 用 amox/clav
+> - **K. pneumoniae**：台灣 CAP 菌血症最常見的 GN 菌，死亡率高於肺炎鏈球菌
+
+### 2. 有危險因子才加的藥
+
+| 情境 | 藥物與劑量 | 重點 |
+| --- | --- | --- |
+| **Pseudomonas 風險**（過去培養長過、90 天內住院＋IV 抗生素；台灣 2018 另列嚴重肺病 FEV₁ < 30%、近 2 週口服類固醇 > 10 mg/day） | **Piperacillin/tazobactam 4.5 g IV q6–8h**<br/>**Cefepime 2 g IV q8h**<br/>Ceftazidime 2 g IV q8h<br/>Cefoperazone/sulbactam 4 g IV q12h<br/>Meropenem 1 g IV q8h；imipenem 500 mg q6h–1 g q8h<br/>**± ciprofloxacin 400 mg IV q8–12h、levofloxacin 750 mg IV qd 或 amikacin 15–20 mg/kg IV qd** | 台灣 2018：一開始**兩種** anti-pseudomonal 藥，藥敏出來**降成單一有效藥**；原書：多數是過度治療，**培養或 PCR 陰性就停** |
+| **MRSA 風險**（過去培養長過、90 天內住院＋IV 抗生素） | **Linezolid 600 mg IV/PO q12h**（原書首選）<br/>**Vancomycin 15–20 mg/kg IV q8–12h**（依 AUC／trough）<br/>Teicoplanin 6–12 mg/kg IV q12h × 3–5 劑後 qd<br/>Ceftaroline 600 mg IV q12h | **Vancomycin MIC ≥ 2 → 改 linezolid**；linezolid 可**抑制毒素**，副作用骨髓抑制；vancomycin 腎毒性 |
+| **Toxin 型 S. aureus**（Table 69-7：cavity、壞死、咳血、快速積液、neutropenia、皮疹） | **Linezolid 600 mg q12h**，或 β-lactam／vancomycin＋**clindamycin 600 mg IV q8h** | 原書：沒用抑制蛋白合成的藥死亡率明顯較高 |
+| **吸入、厭氧菌風險**（肺膿瘍、膿胸） | **Amox/clav 1.2 g IV q8h**、**ampicillin/sulbactam 1.5–3 g IV q6h**、moxifloxacin 400 mg qd、ertapenem 1 g qd<br/>或 cephalosporin＋**metronidazole 500 mg IV q8h** | 🆕 ATS/IDSA 2019：**不常規加 anaerobe coverage**，除非懷疑 lung abscess 或 empyema |
+| **流感** | **Oseltamivir 75 mg PO/NG bid × 5 天**<br/>無法口服：peramivir 600 mg IV | 不必等檢驗、快篩陰性也照給（有適應症時）；**不常規加倍劑量**、肥胖與 ECMO 不需調整 |
+
+### 3. 已知病原的用藥（台灣 2018 表 2.7.2，挑 ICU 常見者）
+
+| 病原 | 首選與劑量 | 另選 | 療程 |
+| --- | --- | --- | --- |
+| **S. pneumoniae**（penicillin MIC < 2） | **Penicillin G 2–3 MU IV q4h**；ampicillin 2 g IV q6h；amox/clav 1.2 g IV q12h | **Ceftriaxone 1–2 g IV**（q12–24h）；cefotaxime 1–2 g q8h；levofloxacin 750 mg qd；moxifloxacin 400 mg qd | 5–7 天；**==菌血症 10–14 天==**；重症（菌血症、休克、呼吸衰竭）可合併兩種 |
+| S. pneumoniae（penicillin MIC ≥ 2） | Ceftriaxone、cefotaxime、vancomycin、linezolid、FQ；高劑量 amoxicillin 3 g/day（MIC ≤ 4） | — | 同上 |
+| **MSSA** | **Cefazolin 2 g IV q8h**；oxacillin 2 g IV q4–6h | Clindamycin 600 mg q8h；levofloxacin 750 mg qd | **7–14 天**；菌血症可延長到 4 週 |
+| **MRSA** | **Linezolid 600 mg q12h**；**vancomycin 15–20 mg/kg q8–12h**（免疫不全 q6h）± rifampicin | TMP-SMX（TMP 8–20 mg/kg/day IV 分 q6–12h）；ceftaroline | 7–14 天 |
+| **Legionella** | **Levofloxacin 750 mg IV/PO qd**；**moxifloxacin 400 mg qd**；**azithromycin 1 g D1 → 500 mg qd** | Clarithromycin 500 mg q12h；doxycycline 100 mg q12h | **7–10 天**；**免疫不全或重症 21 天**；**β-lactam 無效**；重症 FQ 比 macrolide 好 |
+| **Mycoplasma** | Doxycycline 100 mg q12h；azithromycin 500 mg D1 → 250 mg qd（5 天）；levofloxacin 750 mg qd | 亞洲 macrolide 抗藥高 → doxycycline、minocycline 或 FQ | 5–14 天（依藥） |
+| **Enterobacterales**（全敏感，含 Klebsiella） | **Ceftriaxone 2 g IV qd**；cefotaxime 2 g q6–8h；cefepime 2 g q8h；ertapenem 1 g qd | Pip/tazo 4.5 g q6h；FQ | 7–10 天 |
+| **ESBL** | **Carbapenem**（ertapenem 1 g qd；重症 meropenem 1 g q8h） | FQ（依藥敏） | 7–10 天 |
+| **P. aeruginosa** | **Anti-pseudomonal β-lactam**（pip/tazo 4.5 g q6h、cefepime 2 g q8h、ceftazidime 2 g q8h、meropenem 1 g q8h）＋ ciprofloxacin 400 mg q8–12h、levofloxacin 750 mg qd 或 amikacin 20 mg/kg/day | 藥敏後單一有效藥 | 7–10 天 |
+| **H. influenzae**（產 β-lactamase） | Amox/clav 1.2 g q8h | **Ceftriaxone 2 g qd**；FQ | 7–14 天 |
+| **Acinetobacter** | Carbapenem（原書） | Ampicillin/sulbactam、minocycline | 依藥敏 |
+| **Melioidosis**（B. pseudomallei） | 強化期：**ceftazidime 50 mg/kg（最高 2 g）IV q6h** 或 **meropenem 25 mg/kg（最高 1 g）IV q8h**（重症偏好 meropenem）；深部感染加 TMP-SMX | 根除期：**TMP-SMX PO 依體重**（40–60 kg 240/1200 mg q12h、> 60 kg 320/1600 mg q12h）＋ folic acid | 強化期 **≥ 14 天**（重症、深部膿瘍 4–8 週）＋根除期 **3–6 個月** |
+
+### 4. 腎功能：哪些要調整？
+
+| 不需依腎功能調整 | 需要調整（依 CrCl、透析方式與藥師） |
+| --- | --- |
+| **Ceftriaxone**、**azithromycin**、**moxifloxacin**、**linezolid**、clindamycin、doxycycline、metronidazole（嚴重肝病另計） | **Levofloxacin**（CrCl < 50 延長間隔）、**cefepime**、**ceftazidime**、**piperacillin/tazobactam**、**meropenem**、imipenem、ertapenem、cefazolin、amox/clav、ampicillin/sulbactam、**vancomycin**（依血中濃度）、**amikacin**（依血中濃度）、clarithromycin（CrCl < 30）、TMP-SMX、**oseltamivir** |
+
+> [!info] Oseltamivir 的腎功能劑量（Tamiflu 仿單；詳見 [[infectious-disease/influenza-idsa/flu-2-treatment|流感治療]]）
+> | CrCl | 治療（× 5 天） |
+> | --- | --- |
+> | > 60 | 75 mg bid |
+> | > 30–60 | **30 mg bid** |
+> | > 10–30 | **30 mg qd** |
+> | 血液透析 | 30 mg 立即，之後每次透析後 30 mg |
+> | CRRT | 通常要減量（依藥師） |
+
+> [!danger] ICU 用藥安全
+> - **Cefepime**：腎功能差沒減量 → **neurotoxicity、NCSE**（見 [[critical-care/icu-seizures|ICU 的 Seizure]]）
+> - **Vancomycin＋piperacillin/tazobactam**：AKI 風險增加（原書列為 CAP 病人 AKI 的原因）
+> - **Macrolide、FQ**：**QTc**；合併其他延長 QT 的藥時追 ECG
+> - **Linezolid**：血小板低（> 2 週風險高）、和 SSRI 併用的 serotonin syndrome
+
+### 5. 療程、改口服、類固醇
+
+| 主題 | 台灣 2018 | 原書（ATS/IDSA 2019） | 🆕 ATS 2025 |
+| --- | --- | --- | --- |
+| **總療程** | 達臨床穩定後輕中度 **5–7 天**、**重度 7 天** | **達臨床穩定即停，至少 5 天** | 非嚴重 **3–5 天**；**嚴重 ≥ 5 天** |
+| **改口服** | **IV 2–4 天**、達臨床穩定後可改口服（不論嚴重度） | — | — |
+| **延長** | MRSA、melioidosis、黴菌、初始治療無效；菌血症肺炎鏈球菌 10–14 天；Legionella 重症 21 天 | 5 天不穩定 → 找 empyema、膿瘍、心內膜炎 | 需長療程的病原、併發症、MDR 風險不縮短 |
+| **類固醇** | 未討論 | 有爭議，不全面使用 | **Severe CAP 建議**；非嚴重、流感不建議 |
+
+- **臨床穩定**（台灣 2018）：T ≤ 37.8°C、HR ≤ 100、RR ≤ 24、SBP ≥ 90、room air SpO₂ ≥ 90% 或 PaO₂ ≥ 60、**能經口進食**、**意識正常**（後兩項是改口服與出院的條件）
+- **常見改口服**：amox/clav 1–2 g PO q12h（或 625 mg tid）、cefuroxime 500 mg PO q12h、levofloxacin 750 mg PO qd、moxifloxacin 400 mg PO qd、linezolid 600 mg PO q12h（生體可用率接近 100%）
+- **Hydrocortisone（CAPE COD）**：**200 mg/day IV**，符合嚴重度後 **24 小時內**開始；第 4 天評估——改善 → 4 天全劑量後減量（共 **8 天**）；未改善 → 7 天全劑量後減量（共 **14 天**）
 
 ## 📚 原書深入
 
@@ -836,4 +932,7 @@ tags:
 - 🆕 Jones BE, Ramirez JA, Oren E, et al. Diagnosis and management of community-acquired pneumonia. An official American Thoracic Society clinical practice guideline. *Am J Respir Crit Care Med*. Published online July 18, 2025. doi:10.1164/rccm.202507-1692ST
 - 🆕 Chaudhuri D, Nei AM, Rochwerg B, et al. 2024 focused update: guidelines on use of corticosteroids in sepsis, acute respiratory distress syndrome, and community-acquired pneumonia. *Crit Care Med*. 2024;52(5):e219–e233.
 - 🆕 Dequin PF, Meziani F, Quenot JP, et al. Hydrocortisone in severe community-acquired pneumonia（CAPE COD）. *N Engl J Med*. 2023;388(21):1931–1941.
+- 台灣感染症醫學會、台灣胸腔暨重症加護醫學會。台灣肺炎診治指引 2018。第二章 2-7-1 經驗性抗生素、2-7-2 已知病原菌治療（含類鼻疽）。（參考資料庫：感染科／台灣肺炎指引.pdf；💊 用藥與劑量速查的主要依據）
+- Uyeki TM, et al. Clinical Practice Guidelines by the IDSA: 2018 Update on Diagnosis, Treatment, Chemoprophylaxis, and Institutional Outbreak Management of Seasonal Influenza. *Clin Infect Dis*. 2019;68(6):e1–e47；Genentech. TAMIFLU (oseltamivir) Prescribing Information（腎功能劑量）.
+- Levaquin (levofloxacin) Prescribing Information. U.S. FDA（腎功能劑量）.
 - 內專考題：[內專刷題網站](http://imboard.dirty-wolf.com/)（113-031、111-081、107-108、108-111、112-090、105-108、112-077、106-102、108-114、108-119、112-024、107-105、108-024、114-083）
