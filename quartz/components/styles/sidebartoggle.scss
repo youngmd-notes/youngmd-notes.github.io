@@ -1,0 +1,107 @@
+// 左右側欄收合按鈕（桌機；平板只有左欄按鈕；手機不顯示）
+.sb-toggles {
+  display: none;
+}
+
+@media all and (min-width: 801px) {
+  .page > #quartz-body > .center > .sb-toggles {
+    display: block;
+    position: sticky;
+    top: calc(var(--topnav-h, 0px) + 0.75rem);
+    height: 0;
+    z-index: 6;
+  }
+
+  .sb-toggle {
+    position: absolute;
+    top: 0;
+    width: 1.6rem;
+    height: 1.6rem;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 1px solid var(--lightgray);
+    background: var(--light);
+    color: var(--darkgray);
+    cursor: pointer;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+    transition: background 0.15s ease, color 0.15s ease, transform 0.2s ease;
+
+    &:hover {
+      background: var(--secondary);
+      border-color: var(--secondary);
+      color: var(--light);
+    }
+
+    & svg {
+      transition: transform 0.2s ease;
+    }
+  }
+
+  .sb-toggle.sb-left {
+    left: -2.1rem;
+  }
+  .sb-toggle.sb-right {
+    right: -2.1rem;
+  }
+
+  // 收起時箭頭反向
+  :root[data-hide-left] .sb-toggle.sb-left svg,
+  :root[data-hide-right] .sb-toggle.sb-right svg {
+    transform: rotate(180deg);
+  }
+  // 收起後按鈕貼在中間欄邊緣
+  :root[data-hide-left] .sb-toggle.sb-left {
+    left: -1.1rem;
+  }
+  :root[data-hide-right] .sb-toggle.sb-right {
+    right: -1.1rem;
+  }
+
+  // 收左欄（桌機＋平板）
+  :root[data-hide-left] .page > #quartz-body > .sidebar.left {
+    display: none;
+  }
+}
+
+// 平板：右欄在內容下方，不需要右欄按鈕
+@media all and (min-width: 801px) and (max-width: 1199px) {
+  .sb-toggle.sb-right {
+    display: none;
+  }
+  :root[data-hide-left] .page > #quartz-body {
+    grid-template-columns: 0 auto;
+    padding-left: 2.2rem;
+  }
+}
+
+// 桌機：依收合狀態改欄寬，中間變大
+@media all and (min-width: 1200px) {
+  :root[data-hide-left] .page > #quartz-body {
+    grid-template-columns: 0 auto 320px;
+  }
+  :root[data-hide-right] .page > #quartz-body {
+    grid-template-columns: 320px auto 0;
+  }
+  :root[data-hide-left][data-hide-right] .page > #quartz-body {
+    grid-template-columns: 0 auto 0;
+  }
+  :root[data-hide-right] .page > #quartz-body > .sidebar.right {
+    display: none;
+  }
+  // 兩側收起時中間留一點邊，按鈕不會貼著文字
+  :root[data-hide-left] .page > #quartz-body > .center {
+    padding-left: 2rem;
+    box-sizing: border-box;
+  }
+  :root[data-hide-right] .page > #quartz-body > .center {
+    padding-right: 2rem;
+    box-sizing: border-box;
+  }
+  // 首頁沒有右欄
+  body[data-slug="index"] .sb-toggle.sb-right {
+    display: none;
+  }
+}

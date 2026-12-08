@@ -10,6 +10,7 @@ import CollapsibleSections from "./CollapsibleSections"
 import ClinicalCalc from "./ClinicalCalc"
 import QuizMode from "./QuizMode"
 import InstallApp from "./InstallApp"
+import SidebarToggle from "./SidebarToggle"
 import TopNav from "./TopNav"
 import HomeDashboard from "./HomeDashboard"
 import OrigFig from "./OrigFig"
@@ -44,6 +45,7 @@ export {
   ClinicalCalc,
   QuizMode,
   InstallApp,
+  SidebarToggle,
   TopNav,
   HomeDashboard,
   OrigFig,
