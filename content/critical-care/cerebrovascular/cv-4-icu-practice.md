@@ -18,6 +18,9 @@ tags:
 > [!info] 這篇怎麼用
 > 照著做的清單。**為什麼這樣做**在 ①–③ 分篇；整章邏輯見 [[critical-care/cerebrovascular/index|重症腦血管疾病總覽]]。實際藥物與劑量依院內藥典、中風團隊與神經外科意見調整。
 
+> [!tip] 💊 劑量一次查
+> 這篇提到的所有藥物（溶栓劑、降壓藥、反轉劑、mannitol、高張食鹽水、nimodipine…）的**劑量、途徑、頻率、上限**整理在 [[critical-care/cerebrovascular/cv-5-drug-dosing|⑤急性期用藥與劑量]]
+
 ## 🩸 三種中風的血壓目標總表
 
 | 情境 | 目標 | 為什麼 | 來源 |
@@ -178,7 +181,7 @@ tags:
 > - SAH 升壓時：**dopamine 心律不整**、**phenylephrine 可能降心輸出**；追 **K、Mg、P**
 
 > [!tip] 這一章的分篇
-> [[critical-care/cerebrovascular/index|總覽]]｜[[critical-care/cerebrovascular/cv-1-ischemic-stroke|①缺血性中風]]｜[[critical-care/cerebrovascular/cv-2-intracerebral-hemorrhage|②腦內出血]]｜[[critical-care/cerebrovascular/cv-3-subarachnoid-hemorrhage|③蜘蛛膜下腔出血]]｜[[critical-care/cerebrovascular/cv-4-icu-practice|④值班實戰]]｜[[critical-care/cerebrovascular/cv-exam|⑤內專考點]]
+> [[critical-care/cerebrovascular/index|總覽]]｜[[critical-care/cerebrovascular/cv-1-ischemic-stroke|①缺血性中風]]｜[[critical-care/cerebrovascular/cv-2-intracerebral-hemorrhage|②腦內出血]]｜[[critical-care/cerebrovascular/cv-3-subarachnoid-hemorrhage|③蜘蛛膜下腔出血]]｜[[critical-care/cerebrovascular/cv-4-icu-practice|④值班實戰]]｜[[critical-care/cerebrovascular/cv-5-drug-dosing|⑤用藥與劑量]]｜[[critical-care/cerebrovascular/cv-exam|⑥內專考點]]
 
 ## 相關筆記
 

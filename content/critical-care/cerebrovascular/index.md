@@ -21,7 +21,7 @@ cssclasses:
 > [!info] 這一章怎麼讀
 > - 來源：Powers WJ, Jordan JD. Chapter 86: Cerebrovascular Disease. *Hall's Principles of Critical Care*, 5th ed（參考資料庫：`重症醫學/Cerebrovascular disease重症.pdf`），以及原書之後的新指引（🆕）
 > - **原書約寫於 2021 年**，之後中風的指引改了很多：**2026 AHA/ASA 缺血性中風指引**（tenecteplase、大梗塞取栓）、**INTERACT3** 與 **ENRICH**（ICH 第一次有 RCT 顯示能改善預後）、**2023 AHA/ASA aSAH 指引**；新內容都用 🆕 標在原書旁邊
-> - 結構：**這頁**先用白話把整章串起來，再給值班一張圖；**①–③ 分篇**照三種中風各一篇；**④ 值班實戰**；**⑤ 內專考點**
+> - 結構：**這頁**先用白話把整章串起來，再給值班一張圖；**①–③ 分篇**照三種中風各一篇；**④ 值班實戰**；**⑤ 急性期用藥與劑量（一次查完）**；**⑥ 內專考點**
 
 ## 📖 先用五分鐘讀懂這一章
 
@@ -96,8 +96,12 @@ cssclasses:
 <div class="af-num">④</div>
 <div class="af-body"><div class="af-title">值班實戰</div><div class="af-desc">三種中風的血壓目標總表、查房五問、出狀況怎麼辦、護理師常問、醫囑範例、Pearls & Pitfalls</div><div class="af-cover">照著做的清單</div></div>
 </a>
-<a class="af-card internal" href="/critical-care/cerebrovascular/cv-exam">
+<a class="af-card internal" href="/critical-care/cerebrovascular/cv-5-drug-dosing">
 <div class="af-num">⑤</div>
+<div class="af-body"><div class="af-title">急性期用藥與劑量</div><div class="af-desc"><b>一次查完</b>：alteplase／tenecteplase 體重換算、溶栓前後降壓、溶栓出血與血管性水腫、抗栓藥反轉（PCC、protamine、idarucizumab）、<b>mannitol 與高張食鹽水</b>、nimodipine、DCI 升壓、低血鈉</div><div class="af-cover">劑量・途徑・頻率・上限・監測</div></div>
+</a>
+<a class="af-card internal" href="/critical-care/cerebrovascular/cv-exam">
+<div class="af-num">⑥</div>
 <div class="af-body"><div class="af-title">內專考點</div><div class="af-desc">AIS 血壓門檻、溶栓與取栓的選擇、DOAC 病人的溶栓、抗凝劑相關 ICH 的反轉、CAA、SAH 後低血鈉、CVT</div><div class="af-cover">18 張題目卡＋模擬題</div></div>
 </a>
 </div>
@@ -132,7 +136,7 @@ cssclasses:
 </div>
 
 > [!tip] 這一章的分篇
-> [[critical-care/cerebrovascular/index|總覽]]｜[[critical-care/cerebrovascular/cv-1-ischemic-stroke|①缺血性中風]]｜[[critical-care/cerebrovascular/cv-2-intracerebral-hemorrhage|②腦內出血]]｜[[critical-care/cerebrovascular/cv-3-subarachnoid-hemorrhage|③蜘蛛膜下腔出血]]｜[[critical-care/cerebrovascular/cv-4-icu-practice|④值班實戰]]｜[[critical-care/cerebrovascular/cv-exam|⑤內專考點]]
+> [[critical-care/cerebrovascular/index|總覽]]｜[[critical-care/cerebrovascular/cv-1-ischemic-stroke|①缺血性中風]]｜[[critical-care/cerebrovascular/cv-2-intracerebral-hemorrhage|②腦內出血]]｜[[critical-care/cerebrovascular/cv-3-subarachnoid-hemorrhage|③蜘蛛膜下腔出血]]｜[[critical-care/cerebrovascular/cv-4-icu-practice|④值班實戰]]｜[[critical-care/cerebrovascular/cv-5-drug-dosing|⑤用藥與劑量]]｜[[critical-care/cerebrovascular/cv-exam|⑥內專考點]]
 
 ## 相關筆記
 

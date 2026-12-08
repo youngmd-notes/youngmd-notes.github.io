@@ -25,6 +25,9 @@ tags:
 > 2. 怎麼**阻止血腫變大**？（凝血、血壓、止血藥）
 > 3. **什麼時候要開刀**、ICP 怎麼處理、**什麼時候可以重新抗凝**？
 
+> [!tip] 💊 劑量一次查
+> 這篇提到的所有藥物（溶栓劑、降壓藥、反轉劑、mannitol、高張食鹽水、nimodipine…）的**劑量、途徑、頻率、上限**整理在 [[critical-care/cerebrovascular/cv-5-drug-dosing|⑤急性期用藥與劑量]]
+
 > [!tip] 💡 先抓主線：ICH 的敵人是「血腫還在長」
 > 小血管破掉後，血腫在**前幾個小時**還會繼續變大（hematoma expansion），變越大預後越差。所以急性期所有處置都在做同一件事：**讓血盡快停**——
 > - 凝血有問題 → **反轉**（最有效、最急）
@@ -142,7 +145,7 @@ tags:
 
 *原圖：第 2 天與第 8 天 CT，血腫周圍低密度變大，但沒有 mass effect*
 
-- 處置：床頭 30°（證據不足）、**mannitol 或高張食鹽水**（降 ICP，預後沒差）、**類固醇沒用**、**短暫中度過度換氣（PaCO₂ 30–34）**
+- 處置：床頭 30°（證據不足）、**mannitol 或高張食鹽水**（降 ICP，預後沒差；NCS 2020 在 ICH **偏好高張食鹽水**；劑量見 [[critical-care/cerebrovascular/cv-5-drug-dosing#D. 腦水腫與 ICP 升高（三種中風共用）|⑤用藥 D]]）、**類固醇沒用**、**短暫中度過度換氣（PaCO₂ 30–34）**
 - **去顱減壓（不清血塊）**：研究品質差、無法評估；**ICH 的 ICP 變化和梗塞完全不同，梗塞的資料不能外推**
 - ICP 監測與治療的價值未知
 - **EVD**（水腦或腦室出血）：價值未知；**EVD 加 alteplase 沖洗**（CLEAR III）**180 天死亡或失能沒差**
@@ -170,7 +173,7 @@ tags:
 | **目標設定** | 預後評分幫助溝通；**病人偏好最重要** |
 
 > [!tip] 這一章的分篇
-> [[critical-care/cerebrovascular/index|總覽]]｜[[critical-care/cerebrovascular/cv-1-ischemic-stroke|①缺血性中風]]｜[[critical-care/cerebrovascular/cv-2-intracerebral-hemorrhage|②腦內出血]]｜[[critical-care/cerebrovascular/cv-3-subarachnoid-hemorrhage|③蜘蛛膜下腔出血]]｜[[critical-care/cerebrovascular/cv-4-icu-practice|④值班實戰]]｜[[critical-care/cerebrovascular/cv-exam|⑤內專考點]]
+> [[critical-care/cerebrovascular/index|總覽]]｜[[critical-care/cerebrovascular/cv-1-ischemic-stroke|①缺血性中風]]｜[[critical-care/cerebrovascular/cv-2-intracerebral-hemorrhage|②腦內出血]]｜[[critical-care/cerebrovascular/cv-3-subarachnoid-hemorrhage|③蜘蛛膜下腔出血]]｜[[critical-care/cerebrovascular/cv-4-icu-practice|④值班實戰]]｜[[critical-care/cerebrovascular/cv-5-drug-dosing|⑤用藥與劑量]]｜[[critical-care/cerebrovascular/cv-exam|⑥內專考點]]
 
 ## 相關筆記
 

@@ -27,6 +27,9 @@ tags:
 > 2. 怎麼**防止再出血**？（血壓、動脈瘤處理）
 > 3. 住 ICU 的兩週裡，**水腦、心肺併發症、低血鈉、血管痙攣**怎麼處理？
 
+> [!tip] 💊 劑量一次查
+> 這篇提到的所有藥物（溶栓劑、降壓藥、反轉劑、mannitol、高張食鹽水、nimodipine…）的**劑量、途徑、頻率、上限**整理在 [[critical-care/cerebrovascular/cv-5-drug-dosing|⑤急性期用藥與劑量]]
+
 > [!tip] 💡 先抓主線：SAH 是一場兩週的長期戰
 > 動脈瘤破掉後，病人不是撐過第一天就沒事：
 > 1. **第 1 天：怕再破**。破過的動脈瘤上的血塊很脆弱，**前 24 h 最容易再破**，再破的人**一半會死**。所以要**盡快把動脈瘤封起來**（coiling 或 clipping），封之前**血壓不要太高**
@@ -278,7 +281,7 @@ tags:
 - 提供資訊、預後因素幫助溝通；**病人的偏好最重要**
 
 > [!tip] 這一章的分篇
-> [[critical-care/cerebrovascular/index|總覽]]｜[[critical-care/cerebrovascular/cv-1-ischemic-stroke|①缺血性中風]]｜[[critical-care/cerebrovascular/cv-2-intracerebral-hemorrhage|②腦內出血]]｜[[critical-care/cerebrovascular/cv-3-subarachnoid-hemorrhage|③蜘蛛膜下腔出血]]｜[[critical-care/cerebrovascular/cv-4-icu-practice|④值班實戰]]｜[[critical-care/cerebrovascular/cv-exam|⑤內專考點]]
+> [[critical-care/cerebrovascular/index|總覽]]｜[[critical-care/cerebrovascular/cv-1-ischemic-stroke|①缺血性中風]]｜[[critical-care/cerebrovascular/cv-2-intracerebral-hemorrhage|②腦內出血]]｜[[critical-care/cerebrovascular/cv-3-subarachnoid-hemorrhage|③蜘蛛膜下腔出血]]｜[[critical-care/cerebrovascular/cv-4-icu-practice|④值班實戰]]｜[[critical-care/cerebrovascular/cv-5-drug-dosing|⑤用藥與劑量]]｜[[critical-care/cerebrovascular/cv-exam|⑥內專考點]]
 
 ## 相關筆記
 

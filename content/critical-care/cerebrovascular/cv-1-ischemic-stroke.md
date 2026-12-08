@@ -25,6 +25,9 @@ tags:
 > 1. 這個病人**能不能打通血管**？打血栓溶解劑、取栓，還是兩個都做？
 > 2. 沒辦法打通時，**抗血小板、抗凝**怎麼給？
 > 3. 住進 ICU 後，**哪些併發症**會要命（水腫、出血轉化），支持性照護要注意什麼？
+
+> [!tip] 💊 劑量一次查
+> 這篇提到的所有藥物（溶栓劑、降壓藥、反轉劑、mannitol、高張食鹽水、nimodipine…）的**劑量、途徑、頻率、上限**整理在 [[critical-care/cerebrovascular/cv-5-drug-dosing|⑤急性期用藥與劑量]]
 >
 > 三種中風的整體邏輯見 [[critical-care/cerebrovascular/index|重症腦血管疾病總覽]]
 
@@ -219,6 +222,7 @@ flowchart TB
   - 床頭抬高 30° 常用但證據不足
   - **短暫中度過度換氣（PaCO₂ 30–34 mmHg、pH 偏鹼）** 當作手術前的橋接
   - **Mannitol、高張食鹽水**可降 ICP 但**沒有改善預後**；RCT 中不如去顱減壓；**不是手術候選人**時可用
+    - 劑量：**mannitol 20% 0.25–1 g/kg IV**（急救常用 1 g/kg）；**3% NaCl 250 mL 15 分鐘**；**23.4% NaCl 30 mL 走中心靜脈**；追 Na、osmolality／osmolar gap（詳見 [[critical-care/cerebrovascular/cv-5-drug-dosing#D. 腦水腫與 ICP 升高（三種中風共用）|⑤用藥 D]]）
   - **低溫、類固醇、barbiturates 不建議**
 - **小腦梗塞＋阻塞性水腦**：先 **ventriculostomy**；EVD＋高滲治療仍惡化 → **枕下去顱減壓**
 
@@ -277,7 +281,7 @@ flowchart TB
 > 4. 大梗塞的危險在**幾天後**
 
 > [!tip] 這一章的分篇
-> [[critical-care/cerebrovascular/index|總覽]]｜[[critical-care/cerebrovascular/cv-1-ischemic-stroke|①缺血性中風]]｜[[critical-care/cerebrovascular/cv-2-intracerebral-hemorrhage|②腦內出血]]｜[[critical-care/cerebrovascular/cv-3-subarachnoid-hemorrhage|③蜘蛛膜下腔出血]]｜[[critical-care/cerebrovascular/cv-4-icu-practice|④值班實戰]]｜[[critical-care/cerebrovascular/cv-exam|⑤內專考點]]
+> [[critical-care/cerebrovascular/index|總覽]]｜[[critical-care/cerebrovascular/cv-1-ischemic-stroke|①缺血性中風]]｜[[critical-care/cerebrovascular/cv-2-intracerebral-hemorrhage|②腦內出血]]｜[[critical-care/cerebrovascular/cv-3-subarachnoid-hemorrhage|③蜘蛛膜下腔出血]]｜[[critical-care/cerebrovascular/cv-4-icu-practice|④值班實戰]]｜[[critical-care/cerebrovascular/cv-5-drug-dosing|⑤用藥與劑量]]｜[[critical-care/cerebrovascular/cv-exam|⑥內專考點]]
 
 ## 相關筆記
 
