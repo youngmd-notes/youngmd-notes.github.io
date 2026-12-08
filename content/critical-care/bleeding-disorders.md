@@ -48,7 +48,120 @@ tags:
 >   - [[critical-care/thrombotic-microangiopathy|TMA（TTP、HUS）]]：原書把 TTP 放在下一章，這篇只講鑑別
 >   - [[critical-care/ccu-orientation/ccu-2-anticoagulation|CCU 抗凝]]：heparin drip 怎麼調、HIT 流程投影片
 >   - [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-3-acute-bleeding|抗栓藥物與急性 GI 出血]]、[[cardiology/atrial-fibrillation/af-esc-2024-2-anticoagulation|AF 抗凝]]：抗凝劑出血在各科的處理
-> - **怎麼讀**：🔰 重症小白先讀（照著做）→ 🗺️ 總綱（值班一張圖）→ 📚 原書深入（為什麼）
+> - **怎麼讀**：🧠 先打通邏輯（四步驟地圖：機轉 → 檢驗 → 疾病 → 治療）→ 🔰 重症小白先讀（照著做）→ 🗺️ 總綱（值班一張圖）→ 📚 原書深入（細節與證據）
+
+## 🧠 先打通邏輯：從凝血機轉到治療
+
+> [!info] 這段在做什麼
+> 把整章串成**一張地圖**：止血分四步 → 每一步的「零件」→ 零件壞了是什麼病 → 哪個檢查看得到 → 補什麼或拿掉什麼。之後讀任何一個疾病，都回到這張地圖找位置。依原書 Table 93-3、Table 93-4、Table 93-9 與一般凝血生理整理。
+
+### 一張地圖：止血的四個步驟
+
+<div class="ov">
+<div class="ov-head">🧭 止血四步驟：壞在哪一步，就補哪一步</div>
+<div class="ov-grid">
+<div class="ov-card"><div class="ov-t">① 血小板栓（primary hemostasis）</div><ul><li><b>零件</b>：血管壁、<b>血小板</b>（數量＋功能）、<b>vWF</b>（把血小板黏到 collagen）</li><li><b>壞掉</b>：血小板少（ITP、sepsis、稀釋）、功能差（aspirin、clopidogrel、<b>尿毒</b>）、vWD／後天 vWS（ECMO、AS）</li><li><b>檢查</b>：血小板數、抹片；TEG <b>MA</b>；<b>PT／aPTT 看不到功能異常</b></li><li><b>修</b>：<b>血小板</b>、<b>DDAVP</b>（放出 vWF）、停藥、透析</li></ul></div>
+<div class="ov-card"><div class="ov-t">② 凝血因子 → thrombin → fibrin（secondary hemostasis）</div><ul><li><b>零件</b>：VII（外源）、XII／XI／IX／VIII（內源）、<b>X、V、II、fibrinogen</b>（共同）＋Ca</li><li><b>壞掉</b>：<b>抗凝劑</b>、vitamin K 缺乏、肝病、血友病、<b>inhibitor</b>、稀釋、消耗（DIC）</li><li><b>檢查</b>：<b>PT、aPTT</b>、TT、fibrinogen；TEG <b>R、K、α</b></li><li><b>修</b>：<b>解藥</b>（protamine、vitamin K、idarucizumab）、<b>PCC</b>、<b>FFP</b>、<b>cryo</b>（fibrinogen）</li></ul></div>
+<div class="ov-card"><div class="ov-t">③ 凝塊穩定（交聯）</div><ul><li><b>零件</b>：<b>FXIII</b> 把 fibrin 交聯成牢固的網</li><li><b>壞掉</b>：FXIII 缺乏（罕見）→ <b>延遲性出血</b></li><li><b>檢查</b>：<b>PT、aPTT、TT、fibrinogen 全部正常</b>（內專 112-132）</li><li><b>修</b>：cryo（含 FXIII）、FXIII 濃縮劑</li></ul></div>
+<div class="ov-card"><div class="ov-t">④ 纖溶（把凝塊拆掉）</div><ul><li><b>零件</b>：plasminogen → <b>plasmin</b>（tPA 啟動）</li><li><b>壞掉</b>：<b>纖溶亢進</b>（外傷、肝病、DIC 某些型、大量輸血）</li><li><b>檢查</b>：D-dimer／FDP（只說「有在拆」）；TEG <b>LY30</b>（拆太快）</li><li><b>修</b>：<b>TXA</b>、aminocaproic acid</li></ul></div>
+</div>
+</div>
+
+> [!tip] 整個系統的「環境」：Ca、體溫、pH
+> 四個步驟都是酵素反應或細胞功能，所以**低血鈣、低體溫、嚴重酸中毒會讓每一步同時變差**——這就是為什麼大量輸血要先補 Ca、加溫（第 4 節）。
+
+### PT 和 aPTT 各看到哪一段
+
+```mermaid
+flowchart TB
+    subgraph PTONLY["只有 PT 看得到"]
+        F7["VII"]
+    end
+    subgraph APTTONLY["只有 aPTT 看得到"]
+        direction LR
+        F12["XII"] --> F11["XI"] --> F9["IX"] --> F8["VIII（vWF 保護）"]
+    end
+    subgraph COMMON["PT、aPTT 都看得到（共同路徑）"]
+        direction LR
+        X["X"] --> V["V"] --> II["II（prothrombin → thrombin）"] --> FG["Fibrinogen → fibrin"]
+    end
+    F7 --> X
+    F8 --> X
+    FG --> TT["TT／fibrinogen 只看最後一步"]
+    style PTONLY fill:#eef6ff,stroke:#5b8def
+    style APTTONLY fill:#fff4e5,stroke:#e0a040
+    style COMMON fill:#fde8e8,stroke:#d9534f
+    style TT fill:#e8f7ee,stroke:#3a9a5b
+```
+
+*依原書 Figure 93-1 與 Table 93-9 的內容重新繪製*
+
+把疾病和藥物放到這張圖上，Table 93-9 就不用背：
+
+| 壞在哪 | 結果 | 例子 | 為什麼 |
+| --- | --- | --- | --- |
+| **只有 VII** | **只有 PT 長** | **Warfarin 初期**、**輕度 vitamin K 缺乏**、**肝病早期** | Vitamin K 依賴因子是 **II、VII、IX、X**；其中 **FVII 半衰期最短（幾小時）**，所以最先掉、PT 最先長 |
+| **只有內源段** | **只有 aPTT 長** | **UFH**、血友病 A／B（VIII／IX）、**vWD**、**anti-FVIII inhibitor**、lupus anticoagulant、FXII 缺乏 | UFH 讓 antithrombin 抑制 thrombin 與 Xa，臨床用 aPTT 監測；**vWD 因為 VIII 失去 vWF 保護**；FXII 只影響試管、不出血 |
+| **共同路徑或多段一起** | **兩者都長** | **DIC**、**大量出血／稀釋**、**嚴重肝病**、**嚴重 vitamin K 缺乏**、**Xa 抑制劑**、低 fibrinogen | 掉的因子在共同段，或很多段一起掉 |
+| **在 fibrin 之後** | **全部正常** | **FXIII 缺乏** | 檢查在 fibrin 形成時就停了，看不到交聯 |
+| **不在凝血因子** | **PT、aPTT 正常** | **血小板少或功能差**、vWD 輕型、**ITP、TTP、HELLP** | 要看血小板數、抹片、TEG MA |
+
+> [!tip] 只有 aPTT 長時，用 mixing test 分「缺零件」還是「有破壞者」
+> - 加入正常血漿 → **補回零件** → aPTT 回正常 = **缺乏**（血友病、vWD）
+> - 加了還是長 = **有東西在抑制**：heparin（先排除）、lupus anticoagulant（加 phospholipid 會矯正）、**anti-FVIII**（37°C 孵育 1–2 小時後**更長**）
+
+### 出血長相也指向是哪一步
+
+| | ① 血小板栓的問題 | ② 凝血因子的問題 |
+| --- | --- | --- |
+| **出血部位** | **皮膚黏膜**：petechiae、瘀斑、牙齦、鼻、GI、月經 | **深部**：肌肉血腫、**後腹腔**、關節 |
+| **時間** | 傷口**一開始就流**（第一道栓塞沒形成） | **先止住、之後又流**（血小板栓有了，但沒有 fibrin 加固） |
+| **ICU 例子** | 導管口、插管處滲血、GI 黏膜出血 | 自發性肌肉或後腹腔血腫（**後天血友病**、抗凝過量） |
+
+*依一般凝血生理整理（原書在各疾病段落分別描述）*
+
+### 一個關鍵轉折：血小板低，不一定是「缺」
+
+<div class="oncall">
+<div class="oc-start">血小板低或凝血因子低的時候，先問：<b>它們是被「用掉在血栓裡」了嗎？</b></div>
+<div class="oc-split">
+<div class="oc-box b"><span class="oc-ans">真的缺（出血病）</span><br/>生成少、稀釋、被抗體清掉、功能差、被藥物抑制<br/>例：大量輸血稀釋、warfarin、血友病、ITP、尿毒<br/>→ <b>補零件或給解藥</b></div>
+<div class="oc-box r"><span class="oc-ans">被血栓用掉（血栓病）</span><br/><b>HIT</b>：抗體活化血小板 → 血栓<br/><b>TTP</b>：大型 vWF → 微血管血小板栓<br/><b>DIC</b>：全身凝血活化 → 消耗<br/><b>APS</b>：aPTT 長卻是血栓<br/>→ <b>關掉引擎</b>（停 heparin＋抗凝、TPE、治療原因）；<b>沒出血不補血小板</b></div>
+</div>
+<div class="oc-note">這就是為什麼 HIT、TTP 不預防性輸血小板，而 DIC 只在出血或高風險時補</div>
+</div>
+
+### 治療也是同一張地圖
+
+| 哪一步 | 補零件 | 移除破壞者／解藥 | 原書重點 |
+| --- | --- | --- | --- |
+| **環境** | **Ca**（iCa > 1.1）、**加溫** | — | 不用 bicarbonate 止血 |
+| **① 血小板栓** | **血小板**（random 每單位 +5–10k；apheresis +30–60k） | 停 aspirin、clopidogrel；**透析**（尿毒） | **DDAVP**：放出 vWF、FVIII → 尿毒、vWD、輕型血友病 A |
+| **② 凝血因子** | **4F-PCC**（濃縮的 II、VII、IX、X）、**FFP**（全部因子但稀、量大）、**cryo**（fibrinogen、VIII、vWF、XIII） | **Protamine**（UFH）、**vitamin K**（warfarin，要時間）、**idarucizumab**（dabigatran） | Warfarin：vitamin K **重新製造**＋PCC **立刻補上**，兩個一起給 |
+| **③ 交聯** | Cryo、FXIII 濃縮劑 | — | — |
+| **④ 纖溶** | — | **TXA**（擋 plasminogen） | 外傷 3 小時內有效；GI 出血沒效、VTE 增加 |
+
+> [!tip] 為什麼 PCC 比 FFP 快？
+> FFP 是「稀的全套零件」：1 mL ≈ 1 單位因子，要 15–30 mL/kg 才夠（70 kg 就是 1–2 公升），還要解凍、配血型、擔心容積與 TRALI。PCC 是**只濃縮 warfarin 缺的那幾個**（II、VII、IX、X），小體積、幾分鐘推完。
+
+**TEG 也是同一張地圖**：R time ＝ ② 開始得慢（缺因子、heparin）→ FFP／PCC／protamine；K、α ＝ ② 長得慢（fibrinogen）→ cryo；MA ＝ ① 不夠硬（血小板）→ 血小板、DDAVP；LY30 ＝ ④ 拆太快 → TXA。
+
+### 用同一套三個問題推理
+
+> [!example] 三個問題
+> 1. **壞在哪一步？**：出血長相＋血小板數＋PT／aPTT／fibrinogen（必要時 mixing test、TEG）
+> 2. **為什麼壞？**：缺（生成少、稀釋、抗體清除）、被抑制（藥物、inhibitor）、還是**被血栓用掉**
+> 3. **怎麼修？**：補那一步缺的零件、給解藥或移除原因；**血栓病就先關引擎**
+
+| 病人 | ① 壞在哪一步 | ② 為什麼 | ③ 怎麼修 |
+| --- | --- | --- | --- |
+| **吃 warfarin、GI 出血、INR 4.5** | ②；PT 長（II、VII、IX、X 少） | **被藥物抑制**（肝臟做不出有功能的因子） | **Vitamin K**（重新製造，要數小時）＋**4F-PCC**（馬上補）；PCC 沒有才 FFP |
+| **Heparin 第 8 天血小板 240k → 88k、新 DVT** | ①；血小板少、PT／aPTT 正常 | **被血栓用掉**（抗 PF4-heparin 抗體活化血小板） | **關引擎**：停所有 heparin、argatroban；**不輸血小板**；血小板恢復前不開 warfarin（protein C 半衰期短，太早開更容易血栓） |
+| **Septic shock、血小板 40k、INR 2.1、fibrinogen 80、D-dimer 很高、導管口滲血** | ①＋②＋④ 都有 | **全身凝血被 sepsis 活化 → 消耗**（DIC） | **治療 sepsis**；正在出血 → 血小板 > 50k、FFP 讓 INR ≤ 1.5、cryo 讓 fibrinogen > 100；有血栓才 heparin |
+| **70 歲、自發後腹腔血腫、PT 正常、aPTT 長、mixing 孵育後更長** | ②；只有內源段（VIII） | **被抑制**（anti-FVIII 自體抗體） | 補 VIII 會被抗體吃掉 → **繞過 VIII**：rFVIIa、aPCC；免疫抑制拿掉抗體 |
+
+> [!tip] 讀完這段再往下
+> 🔰 小白版是「怎麼做」、🗺️ 總綱是「值班一張圖」、📚 原書深入是「細節與證據」；每個疾病都可以先問：**它在四步驟的哪一步？是缺、被抑制，還是被血栓用掉？**
 
 ## 🔰 重症小白先讀：血小板低、INR 高、一直滲血的病人
 
