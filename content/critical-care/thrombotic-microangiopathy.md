@@ -729,6 +729,7 @@ tags:
 
 ## 相關筆記
 
+- [[critical-care/bleeding-disorders|ICU 出血疾病與凝血檢查]]（HIT、DIC、抗凝劑反轉、massive transfusion、TEG）
 - [[nephrology/therapeutic-plasma-exchange|血漿置換 TPE]]（TPE 處方、ASFA category、腎科 TMA 考題）
 - [[nephrology/nephrotic-syndrome|腎病症候群]]（腎臟 TMA 與 secondary FSGS）
 - [[critical-care/icu-seizures|ICU 的 Seizure 與 SE]]（TTP 的 seizure、NCSE、cEEG）

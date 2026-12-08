@@ -197,6 +197,7 @@ tags:
 
 ## 相關筆記
 
+- [[critical-care/bleeding-disorders|ICU 出血疾病與凝血檢查]]（HIT、DIC、抗凝劑反轉、massive transfusion、TEG）
 - [[cardiology/acs-esc-2023/acs23-3-antithrombotic|ACS 抗血栓治療（ESC 2023）]]
 - [[cardiology/pulmonary-embolism-esc/pe-esc-4-acute-treatment|PE 急性治療]]
 - [[gastroenterology/antithrombotic-endoscopy-bsg-esge/index|抗栓藥物與內視鏡]]

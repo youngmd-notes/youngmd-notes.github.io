@@ -772,6 +772,7 @@ flowchart LR
 
 ## 相關筆記
 
+- [[critical-care/bleeding-disorders|ICU 出血疾病與凝血檢查]]（HIT、DIC、抗凝劑反轉、massive transfusion、TEG）
 - [[critical-care/massive-hemoptysis|大量咳血]]（DAH 的診斷與處置）
 - [[hemodialysis-emergencies|血液透析急症]]（ACEI＋AN69 膜的 bradykinin 反應、ethylene oxide 過敏、空氣栓塞）
 - [[nephrotic-syndrome|腎病症候群]]（FSGS）

@@ -746,6 +746,7 @@ tags:
 
 ## 相關筆記
 
+- [[critical-care/bleeding-disorders|ICU 出血疾病與凝血檢查]]（HIT、DIC、抗凝劑反轉、massive transfusion、TEG）
 - [[nephrology/calcium-phosphate-disorders|鈣磷異常]]（高血鈣的鑑別與治療）
 - [[nephrology/hemodialysis-emergencies|透析急症]]（高血鉀處理、緊急透析）
 - [[critical-care/ccu-orientation/ccu-1-workflow|CCU：流程與電解質]]（K、Ca、P 的補充與監測）
