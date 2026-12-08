@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **549 次考題**，分布在 **45 篇筆記、189 個考點**。
+目前共整理 **568 次考題**，分布在 **46 篇筆記、195 個考點**。
 
 ## 最常考的考點
 
@@ -22,6 +22,7 @@ title: 內專考點總覽
 | [[critical-care/bleeding-disorders/bd-exam#血小板低：ITP 的處置與檢查\|血小板低：ITP 的處置與檢查]] | [[critical-care/bleeding-disorders/bd-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 8 | 104、106、107、108、110、111、113 |
 | [[cardiology/acs-esc-2023/acs23-exam#急診初步處置與用藥\|急診初步處置與用藥]] | [[cardiology/acs-esc-2023/acs23-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 7 | 105、107、108、110、111、114 |
 | [[cardiology/dyslipidemia-esc/lipid-esc-exam#嚴重高 TG：先控糖，LDL-C 已達標就加 fenofibrate\|嚴重高 TG：先控糖，LDL-C 已達標就加 fenofibrate]] | [[cardiology/dyslipidemia-esc/lipid-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 7 | 104、105、106、108、111、112、114 |
+| [[critical-care/cerebrovascular/cv-exam#病因與定位\|病因與定位]] | [[critical-care/cerebrovascular/cv-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 7 | 104、106、108、109、114 |
 | [[cardiology/heart-failure-esc-2026/hf26-exam#Decompensated HF 與心因性休克\|Decompensated HF 與心因性休克]] | [[cardiology/heart-failure-esc-2026/hf26-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 6 | 107、108、110、111、112、114 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#AS 與動態聽診\|AS 與動態聽診]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 6 | 104、107、108、114 |
 | [[infectious-disease/c-difficile-idsa/cdi-exam#治療\|治療]] | [[infectious-disease/c-difficile-idsa/cdi-exam#🎯 內專考點\|④內專考點 Board Exam Review]] | 6 | 105、106、108、110、114 |
@@ -54,6 +55,7 @@ title: 內專考點總覽
 | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#VT、lidocaine 與 TdP\|VT、lidocaine 與 TdP]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 4 | 106、107、112、113 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#VT 與 wide complex tachycardia\|VT 與 wide complex tachycardia]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 4 | 104、108、109、113 |
 | [[infectious-disease/pneumonia/pna-exam#CURB-65 與門診處置\|CURB-65 與門診處置]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 4 | 104、109、111、113 |
+| [[critical-care/cerebrovascular/cv-exam#腦內出血與抗凝劑反轉\|腦內出血與抗凝劑反轉]] | [[critical-care/cerebrovascular/cv-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 4 | 104、111、113 |
 | [[critical-care/oncologic-emergencies#惡性腫瘤的高血鈣\|惡性腫瘤的高血鈣]] | [[critical-care/oncologic-emergencies#🎯 內專考點\|腫瘤急症 Oncologic Emergencies]] | 4 | 105、108、109、113 |
 | [[infectious-disease/covid-19-idsa/covid-exam#治療藥物：機轉、適應症與劑量\|治療藥物：機轉、適應症與劑量]] | [[infectious-disease/covid-19-idsa/covid-exam#🎯 內專考點\|⑦內專考點 Board Exam Review]] | 4 | 110、111、112 |
 | [[gastroenterology/ulcerative-colitis-acg/uc-exam#UC vs Crohn's disease\|UC vs Crohn's disease]] | [[gastroenterology/ulcerative-colitis-acg/uc-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 4 | 105、108、109、112 |
@@ -79,6 +81,7 @@ title: 內專考點總覽
 | [[infectious-disease/pneumonia/pna-exam#吸入性肺炎、肺膿瘍與厭氧菌\|吸入性肺炎、肺膿瘍與厭氧菌]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 108、112、113 |
 | [[gastroenterology/acute-biliary-infection/tg18-exam#膽管擴張：CBD stone 還是其他？\|膽管擴張：CBD stone 還是其他？]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 109、110、113 |
 | [[endocrinology/dka-hhs#SGLT2 inhibitor\|SGLT2 inhibitor]] | [[endocrinology/dka-hhs#🎯 內專考點\|糖尿病酮酸中毒與高血糖高滲透壓狀態 DKA & HHS]] | 3 | 108、109、113 |
+| [[critical-care/cerebrovascular/cv-exam#溶栓與取栓\|溶栓與取栓]] | [[critical-care/cerebrovascular/cv-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 3 | 107、108、113 |
 | [[infectious-disease/c-difficile-idsa/cdi-exam#菌的特性、毒素與傳播\|菌的特性、毒素與傳播]] | [[infectious-disease/c-difficile-idsa/cdi-exam#🎯 內專考點\|④內專考點 Board Exam Review]] | 3 | 105、107、112 |
 | [[infectious-disease/pneumonia/pna-exam#流感後肺炎與 CA-MRSA\|流感後肺炎與 CA-MRSA]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 107、108、112 |
 | [[infectious-disease/pneumonia/pna-exam#重症 CAP 族群與治療\|重症 CAP 族群與治療]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 104、108、112 |
@@ -106,6 +109,7 @@ title: 內專考點總覽
 | [[nephrology/therapeutic-plasma-exchange#Myasthenia gravis crisis\|Myasthenia gravis crisis]] | [[nephrology/therapeutic-plasma-exchange#🎯 內專考點\|治療性血漿置換 Therapeutic Plasma Exchange]] | 2 | 110、114 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#HCM：型態與 murmur 動態變化\|HCM：型態與 murmur 動態變化]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 2 | 111、114 |
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Gallstone pancreatitis\|Gallstone pancreatitis]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 109、114 |
+| [[critical-care/cerebrovascular/cv-exam#缺血性中風的血壓\|缺血性中風的血壓]] | [[critical-care/cerebrovascular/cv-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 107、114 |
 | [[critical-care/icu-book/icu-11-fluid-management#Sepsis 初始輸液\|Sepsis 初始輸液]] | [[critical-care/icu-book/icu-11-fluid-management#🎯 內專考點\|ICU Book 11｜輸液管理 Fluid Management]] | 2 | 105、114 |
 | [[critical-care/thrombotic-microangiopathy#TTP 的辨識與處置\|TTP 的辨識與處置]] | [[critical-care/thrombotic-microangiopathy#🎯 內專考點\|血栓性微血管病變 TTP、HUS and Thrombotic Microangiopathies]] | 2 | 107、114 |
 | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#指引觀念與預防\|指引觀念與預防]] | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 109、113 |
@@ -122,6 +126,7 @@ title: 內專考點總覽
 | [[cardiology/heart-failure-esc-2026/hf26-exam#病理生理\|病理生理]] | [[cardiology/heart-failure-esc-2026/hf26-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 112 |
 | [[cardiology/resuscitation-aha-2025/cpr25-exam#心跳停止的第一步與心律判讀\|心跳停止的第一步與心律判讀]] | [[cardiology/resuscitation-aha-2025/cpr25-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 106、112 |
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Cholecystitis 的手術時機\|Cholecystitis 的手術時機]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 111、112 |
+| [[critical-care/cerebrovascular/cv-exam#SAH 後低血鈉\|SAH 後低血鈉]] | [[critical-care/cerebrovascular/cv-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 110、112 |
 | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#Pre-excited AF：哪些藥不能給\|Pre-excited AF：哪些藥不能給]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 2 | 105、111 |
 | [[cardiology/resuscitation-aha-2025/cpr25-exam#AMI 後心室心律不整與猝死預防\|AMI 後心室心律不整與猝死預防]] | [[cardiology/resuscitation-aha-2025/cpr25-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 106、111 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#Brugada syndrome\|Brugada syndrome]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 2 | 105、111 |
@@ -167,6 +172,7 @@ title: 內專考點總覽
 | [[nephrology/high-anion-gap-metabolic-acidosis#Lactic acidosis：Metformin\|Lactic acidosis：Metformin]] | [[nephrology/high-anion-gap-metabolic-acidosis#🎯 內專考點\|高陰離子間隙代謝性酸中毒 High Anion Gap Metabolic Acidosis]] | 1 | 110 |
 | [[endocrinology/dka-hhs#DKA 處置\|DKA 處置]] | [[endocrinology/dka-hhs#🎯 內專考點\|糖尿病酮酸中毒與高血糖高滲透壓狀態 DKA & HHS]] | 1 | 110 |
 | [[critical-care/aortic-dissection#危險因子：Marfan syndrome\|危險因子：Marfan syndrome]] | [[critical-care/aortic-dissection#🎯 內專考點\|主動脈剝離 Aortic Dissection]] | 1 | 110 |
+| [[critical-care/cerebrovascular/cv-exam#腦靜脈竇血栓\|腦靜脈竇血栓]] | [[critical-care/cerebrovascular/cv-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 1 | 110 |
 | [[critical-care/icu-nutrition#Refeeding syndrome\|Refeeding syndrome]] | [[critical-care/icu-nutrition#🎯 內專考點\|重症營養 Nutrition for Critically Ill Patients]] | 1 | 110 |
 | [[critical-care/icu-sedation#ICU-acquired weakness\|ICU-acquired weakness]] | [[critical-care/icu-sedation#🎯 內專考點\|ICU 止痛、鎮靜與肌肉鬆弛劑 Pain Control, Sedation, and Neuromuscular Blockade]] | 1 | 110 |
 | [[nephrology/calcium-phosphate-disorders#高血鈣：Primary hyperparathyroidism\|高血鈣：Primary hyperparathyroidism]] | [[nephrology/calcium-phosphate-disorders#🎯 內專考點\|鈣磷鎂異常 Calcium, Phosphate and Magnesium Disorders]] | 1 | 109 |
@@ -1183,6 +1189,44 @@ title: 內專考點總覽
 - 111-136｜TRALI 的敘述哪些正確？
 - 112-133｜TRALI 的敘述何者錯誤？
 
+### ⑤內專考點 Board Exam Review
+
+**[[critical-care/cerebrovascular/cv-exam#缺血性中風的血壓|缺血性中風的血壓]]**（2 次）
+
+- 107-183｜急性缺血中風的血壓調控，哪一項較不建議常規執行？
+- 114-147｜發病 2 小時、BP 210/115 的 AIS，血壓怎麼處理？
+
+**[[critical-care/cerebrovascular/cv-exam#溶栓與取栓|溶栓與取栓]]**（3 次）
+
+- 107-181｜AF 沒吃藥、NIHSS 18、CT 沒出血、發病 120 分鐘
+- 113-145｜NIHSS 19、發病 5 小時、CT 沒出血
+- 108-181｜規則吃 dabigatran 110、NIHSS 7、發病 120 分鐘
+
+**[[critical-care/cerebrovascular/cv-exam#病因與定位|病因與定位]]**（7 次）
+
+- 104-181｜年輕女性複視＋偏癱、心雜音、發燒體重減輕
+- 106-179｜單眼短暫失明 10 分鐘，先做什麼？
+- 108-184｜哪個部位的梗塞較不像心因性栓塞？
+- 106-185｜哪些屬於小血管病變？
+- 109-180｜左頂葉急性梗塞，哪一個症狀除外？
+- 114-149｜胰臟癌化療中多發性散在梗塞，沒有 AF
+- 106-182｜中風二級預防，NNT 由小到大
+
+**[[critical-care/cerebrovascular/cv-exam#腦內出血與抗凝劑反轉|腦內出血與抗凝劑反轉]]**（4 次）
+
+- 104-200｜換瓣＋AF 服 warfarin，腦出血、INR 5.5：怎麼最快矯正？
+- 111-149、113-150｜口服抗凝劑相關 ICH 的處置，哪些正確？
+- 111-145｜62 歲沒有高血壓，4 個月內兩次不同葉的出血
+
+**[[critical-care/cerebrovascular/cv-exam#SAH 後低血鈉|SAH 後低血鈉]]**（2 次）
+
+- 110-147｜SAH 夾動脈瘤術後第 3 天，Na 124，何者較不正確？
+- 112-146｜SAH 第 5 天 Na 120，何者為非？
+
+**[[critical-care/cerebrovascular/cv-exam#腦靜脈竇血栓|腦靜脈竇血栓]]**（1 次）
+
+- 110-149｜關於 CVT，哪些較正確？
+
 ### ICU Book 10｜靜脈輸液 Intravenous Fluids
 
 **[[critical-care/icu-book/icu-10-iv-fluids#HES 與 sepsis 輸液|HES 與 sepsis 輸液]]**（1 次）
@@ -1424,6 +1468,11 @@ title: 內專考點總覽
 - [[critical-care/ccu-orientation/ccu-6-arrhythmia|⑥CCU 心律不整 Arrhythmias in CCU]]（重症醫學 Critical Care）
 - [[critical-care/ccu-orientation/ccu-7-other|⑦其他 CCU 常見急症 Other CCU Emergencies]]（重症醫學 Critical Care）
 - [[critical-care/ccu-orientation/index|CCU 住院醫師 orientation（2026）CCU Orientation]]（重症醫學 Critical Care）
+- [[critical-care/cerebrovascular/cv-1-ischemic-stroke|①急性缺血性中風 Acute Ischemic Stroke]]（重症醫學 Critical Care）
+- [[critical-care/cerebrovascular/cv-2-intracerebral-hemorrhage|②腦內出血 Intracerebral Hemorrhage]]（重症醫學 Critical Care）
+- [[critical-care/cerebrovascular/cv-3-subarachnoid-hemorrhage|③動脈瘤性蜘蛛膜下腔出血 Aneurysmal Subarachnoid Hemorrhage]]（重症醫學 Critical Care）
+- [[critical-care/cerebrovascular/cv-4-icu-practice|④值班實戰 Bedside Approach to Acute Stroke in the ICU]]（重症醫學 Critical Care）
+- [[critical-care/cerebrovascular/index|重症腦血管疾病 Cerebrovascular Disease in the ICU]]（重症醫學 Critical Care）
 - [[critical-care/icu-book/index|重症醫學教科書 The ICU Book]]（重症醫學 Critical Care）
 
 點開各考點即可跳到筆記裡的題目重點卡；原題與詳解請到 [內專刷題網站](http://imboard.dirty-wolf.com/) 依題號查詢。

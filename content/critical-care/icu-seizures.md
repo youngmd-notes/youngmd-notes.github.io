@@ -793,6 +793,7 @@ tags:
 
 ## 相關筆記
 
+- [[critical-care/cerebrovascular/index|重症腦血管疾病]]（AIS 溶栓與取栓、ICH 血壓與反轉、SAH 的 nimodipine、低血鈉與血管痙攣）
 - [[neurology/seizure-management|Seizure 處置]]（SE 時間軸 JICS 2025、first seizure、選藥、super-refractory SE 免疫治療）
 - [[critical-care/icu-sedation|ICU 止痛與鎮靜]]（propofol、midazolam、PRIS、NMBA 時的清醒麻痺）
 - [[critical-care/targeted-temperature-management|目標溫度管理 TTM]]（心跳停止後的 seizure、myoclonus 與預後）

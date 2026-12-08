@@ -162,6 +162,7 @@ flowchart TB
 
 ## 相關筆記
 
+- [[critical-care/cerebrovascular/index|重症腦血管疾病]]（AIS 溶栓與取栓、ICH 血壓與反轉、SAH 的 nimodipine、低血鈉與血管痙攣）
 - [[cardiology/atrial-fibrillation/af-esc-2024-2-anticoagulation|AF 抗凝]]（OAC 出血的處置）
 - [[gastroenterology/antithrombotic-endoscopy-bsg-esge/ate-3-acute-bleeding|抗栓藥物與急性 GI 出血]]
 - [[critical-care/ccu-orientation/ccu-2-anticoagulation|CCU 抗凝]]（heparin drip）

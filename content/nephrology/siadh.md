@@ -44,6 +44,7 @@ tags:
 
 ## 相關筆記
 
+- [[critical-care/cerebrovascular/index|重症腦血管疾病]]（AIS 溶栓與取栓、ICH 血壓與反轉、SAH 的 nimodipine、低血鈉與血管痙攣）
 - [[hyponatremia|低血鈉 Hyponatremia]]
 
 ## 參考資料

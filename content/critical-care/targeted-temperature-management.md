@@ -825,6 +825,7 @@ xychart-beta
 
 ## 相關筆記
 
+- [[critical-care/cerebrovascular/index|重症腦血管疾病]]（AIS 溶栓與取栓、ICH 血壓與反轉、SAH 的 nimodipine、低血鈉與血管痙攣）
 - [[cardiology/resuscitation-aha-2025/cpr25-3-post-arrest-special|AHA 2025 ③ROSC 後照護與特殊情況]]（整個 ROSC 後照護、神經預後）
 - [[cardiology/resuscitation-aha-2025/cpr25-2-adult-als|AHA 2025 ②成人 ALS]]
 - [[critical-care/ccu-orientation/ccu-3-resuscitation|CCU：急救、ROSC 後照護與 ECPR]]
