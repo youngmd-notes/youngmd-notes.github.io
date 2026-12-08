@@ -257,7 +257,7 @@ flowchart TD
 
 ## 相關筆記
 
-- [[critical-care/bleeding-disorders|ICU 出血疾病與凝血檢查]]（HIT、DIC、抗凝劑反轉、massive transfusion、TEG）
+- [[critical-care/bleeding-disorders/index|ICU 出血疾病與凝血檢查]]（HIT、DIC、抗凝劑反轉、massive transfusion、TEG）
 - [[gastroenterology/upper-gi-bleeding-acg/ugib-1-initial#補充：吃抗凝血劑或抗血小板藥的人（ACG-CAG 2022）|UGIB ① 抗凝血劑與抗血小板藥（ACG-CAG 2022）]]：美國與加拿大指引對急性出血的建議
 - [[gastroenterology/upper-gi-bleeding-acg/index|ACG 上消化道與潰瘍出血指引]]：GBS、輸血、PPI、內視鏡時機
 - [[cardiology/atrial-fibrillation/af-esc-2024-2-anticoagulation#Figure 11：OAC 相關出血的處置|AF ② Figure 11 OAC 相關出血的處置]]

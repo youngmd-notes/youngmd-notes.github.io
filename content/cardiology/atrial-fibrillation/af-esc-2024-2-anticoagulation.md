@@ -239,7 +239,7 @@ flowchart TD
 
 ## 相關筆記
 
-- [[critical-care/bleeding-disorders|ICU 出血疾病與凝血檢查]]（HIT、DIC、抗凝劑反轉、massive transfusion、TEG）
+- [[critical-care/bleeding-disorders/index|ICU 出血疾病與凝血檢查]]（HIT、DIC、抗凝劑反轉、massive transfusion、TEG）
 - [[gastroenterology/antithrombotic-endoscopy-bsg-esge/index|抗栓藥物與內視鏡（BSG/ESGE 2021）]]：內視鏡前後 DOAC、warfarin 怎麼停與恢復（PAUSE）
 - [[cardiology/atrial-fibrillation/af-esc-2024-1-overview|AF 指引圖表①定義、診斷與 AF-CARE]]：Figure 3 的 [A] 五步驟
 - [[cardiology/atrial-fibrillation/af-esc-2024-3-rate-rhythm|AF 指引圖表③ Rate 與 rhythm control]]：cardioversion 前後的抗凝

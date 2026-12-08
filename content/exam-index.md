@@ -18,8 +18,8 @@ title: 內專考點總覽
 | [[cardiology/acs-esc-2023/acs23-exam#ECG 判讀與罪犯血管\|ECG 判讀與罪犯血管]] | [[cardiology/acs-esc-2023/acs23-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 9 | 104、105、106、108、109、110、112、113、114 |
 | [[infectious-disease/pneumonia/pna-exam#病原與宿主或暴露的配對\|病原與宿主或暴露的配對]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 8 | 104、107、108、109、111、112、113、114 |
 | [[critical-care/ards#哪些治療降死亡\|哪些治療降死亡]] | [[critical-care/ards#🎯 內專考點\|急性呼吸窘迫症候群 Acute Respiratory Distress Syndrome (ARDS)]] | 8 | 105、108、109、111、112、113、114 |
-| [[critical-care/bleeding-disorders#血品：cryo 與 TRALI\|血品：cryo 與 TRALI]] | [[critical-care/bleeding-disorders#🎯 內專考點\|ICU 出血疾病與凝血檢查 Bleeding Disorders and Tests for Assessing Coagulation]] | 8 | 108、109、111、112、113、114 |
-| [[critical-care/bleeding-disorders#血小板低：ITP 的處置與檢查\|血小板低：ITP 的處置與檢查]] | [[critical-care/bleeding-disorders#🎯 內專考點\|ICU 出血疾病與凝血檢查 Bleeding Disorders and Tests for Assessing Coagulation]] | 8 | 104、106、107、108、110、111、113 |
+| [[critical-care/bleeding-disorders/bd-exam#血品：cryo 與 TRALI\|血品：cryo 與 TRALI]] | [[critical-care/bleeding-disorders/bd-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 8 | 108、109、111、112、113、114 |
+| [[critical-care/bleeding-disorders/bd-exam#血小板低：ITP 的處置與檢查\|血小板低：ITP 的處置與檢查]] | [[critical-care/bleeding-disorders/bd-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 8 | 104、106、107、108、110、111、113 |
 | [[cardiology/acs-esc-2023/acs23-exam#急診初步處置與用藥\|急診初步處置與用藥]] | [[cardiology/acs-esc-2023/acs23-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 7 | 105、107、108、110、111、114 |
 | [[cardiology/dyslipidemia-esc/lipid-esc-exam#嚴重高 TG：先控糖，LDL-C 已達標就加 fenofibrate\|嚴重高 TG：先控糖，LDL-C 已達標就加 fenofibrate]] | [[cardiology/dyslipidemia-esc/lipid-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 7 | 104、105、106、108、111、112、114 |
 | [[cardiology/heart-failure-esc-2026/hf26-exam#Decompensated HF 與心因性休克\|Decompensated HF 與心因性休克]] | [[cardiology/heart-failure-esc-2026/hf26-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 6 | 107、108、110、111、112、114 |
@@ -32,14 +32,14 @@ title: 內專考點總覽
 | [[cardiology/acs-esc-2023/acs23-exam#心因性休克與機械併發症\|心因性休克與機械併發症]] | [[cardiology/acs-esc-2023/acs23-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 5 | 108、109、110、113、114 |
 | [[cardiology/pulmonary-embolism-esc/pe-esc-exam#治療\|治療]] | [[cardiology/pulmonary-embolism-esc/pe-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 5 | 104、106、110、112、114 |
 | [[gastroenterology/acute-biliary-infection/tg18-exam#有症狀膽結石與膽囊疾病\|有症狀膽結石與膽囊疾病]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 5 | 105、107、113、114 |
-| [[critical-care/bleeding-disorders#Mixing test 與後天血友病 A\|Mixing test 與後天血友病 A]] | [[critical-care/bleeding-disorders#🎯 內專考點\|ICU 出血疾病與凝血檢查 Bleeding Disorders and Tests for Assessing Coagulation]] | 5 | 105、107、108、109、114 |
+| [[critical-care/bleeding-disorders/bd-exam#Mixing test 與後天血友病 A\|Mixing test 與後天血友病 A]] | [[critical-care/bleeding-disorders/bd-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 5 | 105、107、108、109、114 |
 | [[nephrology/nephrotic-syndrome#Membranous nephropathy：anti-PLA2R 與治療時機\|Membranous nephropathy：anti-PLA2R 與治療時機]] | [[nephrology/nephrotic-syndrome#🎯 內專考點\|腎病症候群 Nephrotic Syndrome]] | 5 | 104、108、110、112、113 |
 | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#Amiodarone 的器官毒性與交互作用\|Amiodarone 的器官毒性與交互作用]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 5 | 105、106、107、108、113 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#寬 QRS 心搏過速與 VT 的判讀\|寬 QRS 心搏過速與 VT 的判讀]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 5 | 104、108、109、112、113 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#猝死流行病學、ECG 風險與急救\|猝死流行病學、ECG 風險與急救]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 5 | 106、111、112、113 |
 | [[infectious-disease/influenza-idsa/flu-exam#流感疫苗\|流感疫苗]] | [[infectious-disease/influenza-idsa/flu-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 5 | 107、108、109、113 |
 | [[gastroenterology/abnormal-liver-tests/liver-exam#肝指數型態判讀\|肝指數型態判讀]] | [[gastroenterology/abnormal-liver-tests/liver-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 5 | 105、109、110、113 |
-| [[critical-care/bleeding-disorders#PT／aPTT 的組合\|PT／aPTT 的組合]] | [[critical-care/bleeding-disorders#🎯 內專考點\|ICU 出血疾病與凝血檢查 Bleeding Disorders and Tests for Assessing Coagulation]] | 5 | 104、106、108、110、112 |
+| [[critical-care/bleeding-disorders/bd-exam#PT／aPTT 的組合\|PT／aPTT 的組合]] | [[critical-care/bleeding-disorders/bd-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 5 | 104、106、108、110、112 |
 | [[critical-care/severe-community-acquired-pneumonia#Legionella\|Legionella]] | [[critical-care/severe-community-acquired-pneumonia#🎯 內專考點\|重症社區型肺炎 Severe Community-Acquired Pneumonia]] | 5 | 105、106、108、112 |
 | [[cardiology/pulmonary-embolism-esc/pe-esc-exam#從情境認出 PE\|從情境認出 PE]] | [[cardiology/pulmonary-embolism-esc/pe-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 5 | 107、108、110 |
 | [[infectious-disease/pneumonia/pna-exam#HAP／VAP\|HAP／VAP]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 5 | 104、106、107、110 |
@@ -99,7 +99,7 @@ title: 內專考點總覽
 | [[cardiology/atrial-fibrillation/af-exam#DOAC 的機轉與解毒劑\|DOAC 的機轉與解毒劑]] | [[cardiology/atrial-fibrillation/af-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 105、107、109 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#HCM：猝死危險因子\|HCM：猝死危險因子]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 3 | 104、108、109 |
 | [[endocrinology/dka-hhs#鑑別診斷\|鑑別診斷]] | [[endocrinology/dka-hhs#🎯 內專考點\|糖尿病酮酸中毒與高血糖高滲透壓狀態 DKA & HHS]] | 3 | 106、107、109 |
-| [[critical-care/bleeding-disorders#抗凝劑的解藥\|抗凝劑的解藥]] | [[critical-care/bleeding-disorders#🎯 內專考點\|ICU 出血疾病與凝血檢查 Bleeding Disorders and Tests for Assessing Coagulation]] | 3 | 104、107、109 |
+| [[critical-care/bleeding-disorders/bd-exam#抗凝劑的解藥\|抗凝劑的解藥]] | [[critical-care/bleeding-disorders/bd-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 104、107、109 |
 | [[nephrology/nephrotic-syndrome#高凝血狀態與 renal vein thrombosis\|高凝血狀態與 renal vein thrombosis]] | [[nephrology/nephrotic-syndrome#🎯 內專考點\|腎病症候群 Nephrotic Syndrome]] | 3 | 104、105、108 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#ICD 的適應症與時機\|ICD 的適應症與時機]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 3 | 107、108 |
 | [[nephrology/renal-tubular-acidosis#鑑別：低血鉀但是鹼中毒\|鑑別：低血鉀但是鹼中毒]] | [[nephrology/renal-tubular-acidosis#🎯 內專考點\|腎小管酸中毒 Renal Tubular Acidosis]] | 2 | 104、114 |
@@ -129,7 +129,7 @@ title: 內專考點總覽
 | [[infectious-disease/covid-19-idsa/covid-exam#感染管制\|感染管制]] | [[infectious-disease/covid-19-idsa/covid-exam#🎯 內專考點\|⑦內專考點 Board Exam Review]] | 2 | 106、111 |
 | [[infectious-disease/pneumonia/pna-exam#診斷檢查\|診斷檢查]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 104、111 |
 | [[neurology/seizure-management#Generalized epilepsy syndromes\|Generalized epilepsy syndromes]] | [[neurology/seizure-management#🎯 內專考點\|癲癇發作的臨床處置 Seizure Management]] | 2 | 108、111 |
-| [[critical-care/bleeding-disorders#HIT\|HIT]] | [[critical-care/bleeding-disorders#🎯 內專考點\|ICU 出血疾病與凝血檢查 Bleeding Disorders and Tests for Assessing Coagulation]] | 2 | 105、111 |
+| [[critical-care/bleeding-disorders/bd-exam#HIT\|HIT]] | [[critical-care/bleeding-disorders/bd-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 105、111 |
 | [[critical-care/massive-hemoptysis#穩定病人下一步\|穩定病人下一步]] | [[critical-care/massive-hemoptysis#🎯 內專考點\|大量咳血 Massive Hemoptysis]] | 2 | 107、111 |
 | [[emergency-medicine/poisoning-general-management#Enhanced elimination：哪些藥 HD 洗不掉\|Enhanced elimination：哪些藥 HD 洗不掉]] | [[emergency-medicine/poisoning-general-management#🎯 內專考點\|中毒病人的一般處置 General Management of Poisoned Patients]] | 2 | 104、111 |
 | [[cardiology/heart-failure-esc-2026/hf26-exam#裝置與心肌病\|裝置與心肌病]] | [[cardiology/heart-failure-esc-2026/hf26-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 110 |
@@ -1136,14 +1136,14 @@ title: 內專考點總覽
 - 112-033｜PC mode，FiO2 0.85、PEEP 6，PaO2 55：該調哪個？
 - 113-034、114-032｜VC mode，Vt 560 mL（80 kg），pH 7.47、PaCO2 31：該調哪個？
 
-### ICU 出血疾病與凝血檢查 Bleeding Disorders and Tests for Assessing Coagulation
+### ⑥內專考點 Board Exam Review
 
-**[[critical-care/bleeding-disorders#HIT|HIT]]**（2 次）
+**[[critical-care/bleeding-disorders/bd-exam#HIT|HIT]]**（2 次）
 
 - 105-164｜HIT 的敘述何者錯誤？
 - 111-133｜沒用過 heparin 的人，HIT 最常在何時出現？
 
-**[[critical-care/bleeding-disorders#血小板低：ITP 的處置與檢查|血小板低：ITP 的處置與檢查]]**（8 次）
+**[[critical-care/bleeding-disorders/bd-exam#血小板低：ITP 的處置與檢查|血小板低：ITP 的處置與檢查]]**（8 次）
 
 - 108-169｜34 歲、只有皮膚紫斑、血小板 12k：哪些治療適當？
 - 107-160｜35 歲偶有瘀青、血小板 47k、檢查都陰性：怎麼處置？
@@ -1153,7 +1153,7 @@ title: 內專考點總覽
 - 104-160｜難治 ITP 準備脾切，術前用什麼？
 - 106-163｜Eltrombopag 的作用機轉？
 
-**[[critical-care/bleeding-disorders#PT／aPTT 的組合|PT／aPTT 的組合]]**（5 次）
+**[[critical-care/bleeding-disorders/bd-exam#PT／aPTT 的組合|PT／aPTT 的組合]]**（5 次）
 
 - 104-166｜vWD 大多會出現哪些檢驗異常？
 - 106-167｜哪些狀況 PT 正常但 aPTT 延長？
@@ -1161,7 +1161,7 @@ title: 內專考點總覽
 - 112-132｜INR 1.1、aPTT 39 秒，何者不是可能原因？
 - 108-091｜PT 和 aPTT 都延長，最不可能是什麼？
 
-**[[critical-care/bleeding-disorders#Mixing test 與後天血友病 A|Mixing test 與後天血友病 A]]**（5 次）
+**[[critical-care/bleeding-disorders/bd-exam#Mixing test 與後天血友病 A|Mixing test 與後天血友病 A]]**（5 次）
 
 - 105-167｜55 歲兩腳瘀青、血腫，PT 正常、aPTT 58，mixing 0 小時 37、2 小時 54
 - 107-161｜68 歲腹內 5 公分血腫、PT 正常、aPTT 55、混合後 48
@@ -1169,13 +1169,13 @@ title: 內專考點總覽
 - 109-098｜58 歲小腿瘀青腫痛，aPTT 77，混合 39 → 1 小時 51
 - 114-133｜65 歲後腹腔血腫，aPTT 40、混合後 37
 
-**[[critical-care/bleeding-disorders#抗凝劑的解藥|抗凝劑的解藥]]**（3 次）
+**[[critical-care/bleeding-disorders/bd-exam#抗凝劑的解藥|抗凝劑的解藥]]**（3 次）
 
 - 104-200｜換瓣＋AF 服 warfarin，腦出血、INR 5.5：怎麼最快矯正？
 - 107-019｜口服抗凝劑的機轉與 warfarin 中和，選出錯誤的組合
 - 109-015｜抗凝劑的解毒劑，何者錯誤？
 
-**[[critical-care/bleeding-disorders#血品：cryo 與 TRALI|血品：cryo 與 TRALI]]**（8 次）
+**[[critical-care/bleeding-disorders/bd-exam#血品：cryo 與 TRALI|血品：cryo 與 TRALI]]**（8 次）
 
 - 108-167、112-080、113-136｜Cryoprecipitate 可治療哪些病人？
 - 109-168、114-136｜Cryoprecipitate 含哪些凝血因子？
@@ -1410,6 +1410,12 @@ title: 內專考點總覽
 - [[gastroenterology/abnormal-liver-tests/liver-3-viral|③病毒性肝炎 Viral Hepatitis]]（腸胃肝膽科 GI & Hepatology）
 - [[gastroenterology/abnormal-liver-tests/liver-4-others|④其他重要病因 Other Important Causes]]（腸胃肝膽科 GI & Hepatology）
 - [[gastroenterology/abnormal-liver-tests/liver-5-cases|⑤三個病例推理 Case-Based Reasoning]]（腸胃肝膽科 GI & Hepatology）
+- [[critical-care/bleeding-disorders/bd-1-mechanism-tests|①凝血機轉、出血評估與檢查 Hemostasis and Coagulation Tests]]（重症醫學 Critical Care）
+- [[critical-care/bleeding-disorders/bd-2-platelets|②血小板疾病 Platelet Disorders and HIT]]（重症醫學 Critical Care）
+- [[critical-care/bleeding-disorders/bd-3-factors-anticoagulants|③凝血因子異常與抗凝劑反轉 Coagulation Factor Disorders and Anticoagulant Reversal]]（重症醫學 Critical Care）
+- [[critical-care/bleeding-disorders/bd-4-dic-transfusion|④DIC、大量輸血與血品 DIC, Massive Transfusion and Blood Products]]（重症醫學 Critical Care）
+- [[critical-care/bleeding-disorders/bd-5-icu-practice|⑤值班實戰 Bedside Approach to Bleeding in the ICU]]（重症醫學 Critical Care）
+- [[critical-care/bleeding-disorders/index|ICU 出血疾病與凝血檢查 Bleeding Disorders and Tests for Assessing Coagulation]]（重症醫學 Critical Care）
 - [[critical-care/ccu-orientation/ccu-1-workflow|①CCU 的一天：流程、交班、電解質 CCU Workflow & Electrolytes]]（重症醫學 Critical Care）
 - [[critical-care/ccu-orientation/ccu-2-anticoagulation|②抗凝與導管相關 Anticoagulation & Catheter Care in CCU]]（重症醫學 Critical Care）
 - [[critical-care/ccu-orientation/ccu-3-resuscitation|③急救與復甦後照護 Resuscitation & Post-Arrest Care in CCU]]（重症醫學 Critical Care）

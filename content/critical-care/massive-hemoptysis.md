@@ -762,7 +762,7 @@ tags:
 
 ## 相關筆記
 
-- [[critical-care/bleeding-disorders|ICU 出血疾病與凝血檢查]]（HIT、DIC、抗凝劑反轉、massive transfusion、TEG）
+- [[critical-care/bleeding-disorders/index|ICU 出血疾病與凝血檢查]]（HIT、DIC、抗凝劑反轉、massive transfusion、TEG）
 - [[pulmonology/emergent-airway-management|緊急氣道處置]]（插管、困難氣道）
 - [[nephrology/therapeutic-plasma-exchange|血漿置換]]（anti-GBM、ANCA vasculitis 合併 DAH）
 - [[critical-care/ards|ARDS]]（DAH 可以完全像 ARDS）
