@@ -52,7 +52,7 @@ cssclasses:
 <div class="af-cards">
 <a class="af-card internal" href="/emergency-medicine/ed-survival/ed-1-workflow">
 <div class="af-num">①</div>
-<div class="af-body"><div class="af-title">上班流程、病歷與系統</div><div class="af-desc">班別、PGY 看診範圍、接舊病人、場地、會診、留觀、出院、SOAP 病歷範本、啟動 ACS／CVA、隔離病人住院、超音波</div><div class="af-cover">2024 Survival guide＋2026 PGY orientation</div></div>
+<div class="af-body"><div class="af-title">上班流程、病歷與系統</div><div class="af-desc">班別、PGY 看診範圍、接舊病人、場地、會診、留觀、出院、SOAP 病歷範本、啟動 ACS／CVA、隔離病人住院、超音波（含上傳 PACS 步驟）</div><div class="af-cover">2024 Survival guide＋2026 PGY orientation</div></div>
 </a>
 <a class="af-card internal" href="/emergency-medicine/ed-survival/ed-2-chief-complaints">
 <div class="af-num">②</div>

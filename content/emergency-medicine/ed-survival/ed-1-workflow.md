@@ -200,6 +200,42 @@ tags:
 <div class="orig-fig" data-src="急診生存/originals/system/g24-p15.png,急診生存/originals/system/g24-p16.png,急診生存/originals/system/g24-p17.png" data-label="📸 系統截圖：超音波機台、按鍵、輸入病人資料、End exam 上傳 PACS"></div>
 
 
+### 📤 超音波圖上傳 PACS（才會進健保雲端）
+
+> [!important] 為什麼一定要做
+> 急診掃的超音波圖要**全部上傳 PACS**，才會傳到**健保署雲端系統**；沒上傳，VS 和之後看病人的醫師都看不到圖。
+> 有兩種方法：**有開單 → 方法二（推薦）**；沒開單 → 方法一（手動輸入）。
+
+#### 方法二：有開單（推薦）
+
+1. 開 **Emergency Echo（5320020）** 的單 → 在醫囑畫面點 **「執行」**，系統會把病人資料傳到超音波機
+
+<div class="orig-fig" data-src="急診生存/originals/us-pacs/step-03.png" data-label="📸 方法二 ①：開單後點「執行」"></div>
+
+2. 超音波機上點 **Update Worklist** → 在 **Find** 欄位打**病歷號**（打一部分就可以）
+3. 下方清單跳出病人 → **核對身分**正確後點選 → 按 **OK**
+
+<div class="orig-fig" data-src="急診生存/originals/us-pacs/step-04.png" data-label="📸 方法二 ②③：Update Worklist、Find 病歷號、點選病人"></div>
+
+4. 基本資料（MRN、姓名、Accession number、檢查項目）會**自動帶入**，不用掃條碼 → 再核對一次 → **OK 開始掃描**
+
+<div class="orig-fig" data-src="急診生存/originals/us-pacs/step-05.png" data-label="📸 方法二 ④：資料自動帶入，核對後 OK"></div>
+
+#### 方法一：手動輸入（沒開單時）
+
+1. 鍵盤按 **Patient** 進入病人選擇畫面 → 用軌跡球和右鍵點 **Manual Entry**
+
+<div class="orig-fig" data-src="急診生存/originals/us-pacs/step-01.png" data-label="📸 方法一 ①：Patient → Manual Entry"></div>
+
+2. 輸入**病歷號（MRN）**、**姓（Last）**；有開單的話再輸入**檢查單號（Accession Number）**
+   - 建議用**條碼掃描機**掃手圈或單子，掃完再核對一次
+3. 按 **OK** 就可以開始掃
+
+<div class="orig-fig" data-src="急診生存/originals/us-pacs/step-02.png" data-label="📸 方法一 ②③：輸入 MRN、姓名、Accession Number"></div>
+
+> [!warning] 最後一步不能忘
+> 掃完一定按 **End exam**，圖才會真正上傳 PACS；回 PACS 確認看得到圖，再跟 VS 報告。
+
 ## 💬 溫馨提醒
 
 - 急診是團隊合作、高壓環境：卡關就問，**只有你能幫你的病人爭取最好的照顧**
@@ -219,3 +255,4 @@ tags:
 
 - 本院急診醫學科：PGY 急診醫學訓練 Orientation 暨 Survival Guide（2024-09 版）
 - 本院急診醫學科：急診 PGY orientation（2026-03）
+- 本院急診：操作手冊－超音波圖片上傳至 PACS 系統（達到圖片至健保署雲端系統）
