@@ -163,16 +163,61 @@ tags:
 
 ### Canadian CT Head Rule（成人）
 
-**適用**：GCS 13–15，頭部外傷＋**短暫 LOC、失憶或混亂**其中之一
-**不適用**：**< 16 歲**、明顯 seizure、**抗凝血**（==有吃抗凝血通常直接切==，不確定問 VS）
+> [!abstract] CCHR 在回答什麼問題？
+> - 對象：**輕微頭部外傷**的成人，也就是 GCS 13–15，而且受傷後有 **LOC、失憶或定向感混亂**其中之一（有人目擊）
+> - 它幫你挑出**不用切 CT 也安全**的人：==7 項都沒有 → 可以不切==
+> - **5 項高危險**抓「需要神經外科處置」的病人，原始研究敏感度 **100%**；加上 **2 項中危險**，抓「CT 上有臨床意義的 brain injury」，敏感度約 **98%**
+> - 只用高危險 5 項時，約 **32%** 的病人需要 CT；7 項全用約一半，比「全部都切」少很多
 
-| 高危險（需要神經外科處置）→ 一定 CT | 中危險（CT 上有 brain injury）→ CT |
-| --- | --- |
-| 受傷 **2 小時後 GCS 仍 < 15** | 受傷**前**失憶 ≥ 30 分鐘 |
-| 懷疑 open 或 depressed skull fracture | **Dangerous mechanism**：行人被撞、從車內彈出、從 > 3 呎或 > 5 階樓梯摔下 |
-| **Basilar skull fracture** 徵象（hemotympanum、raccoon eyes、Battle sign、CSF otorrhea／rhinorrhea） | |
-| **嘔吐 ≥ 2 次** | |
-| **年齡 ≥ 65 歲** | |
+<div class="oncall">
+<div class="oc-start">成人頭部鈍傷 → 先確定 C-spine 也一起評估（NEXUS 或 Canadian C-spine rule）</div>
+
+<div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">這個病人可以用 CCHR 嗎？</span><small>下面任何一項成立 → 規則不適用，<b>直接照臨床判斷，通常就是切</b></small></div></div>
+<div class="oc-split">
+<div class="oc-box r"><span class="oc-ans">不適用（原始研究排除）</span><br/>年齡 <b>&lt; 16 歲</b> → 改用 PECARN<br/><b>吃抗凝血</b>或有 bleeding disorder<br/>GCS &lt; 13、<b>vital signs 不穩定</b><br/>急性 <b>focal neurologic deficit</b><br/>明顯 penetrating 或 depressed skull fracture<br/>到院前或評估前有 <b>seizure</b><br/>同一傷勢回診再評估、<b>懷孕</b></div>
+<div class="oc-box b"><span class="oc-ans">沒有 LOC、失憶、混亂</span><br/>屬於 <b>minimal head injury</b>，本來就不在規則範圍<br/>PE 正常、沒有其他紅旗 → 通常不需要 CT<br/>還是要做完整 NE 與衛教</div>
+</div>
+
+<div class="oc-q"><span class="oc-n">2</span><div><span class="oc-qt">有沒有任何一項「高危險」？</span><small>預測需要神經外科處置（開刀、ICP monitor 等）</small></div></div>
+<div class="oc-check">
+<div>受傷 <b>2 小時後 GCS 仍 &lt; 15</b></div>
+<div>懷疑 <b>open 或 depressed</b> skull fracture</div>
+<div><b>Basilar skull fracture</b> 徵象：hemotympanum、raccoon eyes、Battle sign、CSF otorrhea／rhinorrhea</div>
+<div><b>嘔吐 ≥ 2 次</b></div>
+<div><b>年齡 ≥ 65 歲</b></div>
+</div>
+<div class="oc-split side">
+<div class="oc-box r"><span class="oc-ans">有任何一項 → 切 CT</span><br/>結果出來跟 VS 確認；有出血 → 會診神外</div>
+<div class="oc-box b"><span class="oc-ans">都沒有 → 看第 3 題</span></div>
+</div>
+
+<div class="oc-q"><span class="oc-n">3</span><div><span class="oc-qt">有沒有任何一項「中危險」？</span><small>預測 CT 上看得到、有臨床意義的 brain injury</small></div></div>
+<div class="oc-check">
+<div>受傷<b>之前</b>的事情記不得 <b>≥ 30 分鐘</b>（retrograde amnesia）</div>
+<div><b>Dangerous mechanism</b>：行人被車撞、從車內被拋出、從 &gt; 3 呎（約 90 cm）或 &gt; 5 階樓梯摔下</div>
+</div>
+<div class="oc-split">
+<div class="oc-box a"><span class="oc-ans">有 → 切 CT</span><br/>這群人大多不用開刀，但 CT 可能有出血，需要觀察或住院</div>
+<div class="oc-box g"><span class="oc-ans">7 項都沒有 → 可以不切</span><br/>寫下你評估了哪些項目<br/>給<b>頭部外傷衛教單</b>：越來越頭痛、一直吐、嗜睡叫不醒、單側無力 → 立刻回診<br/>最好有家人陪同觀察</div>
+</div>
+<div class="oc-foot">口訣：<b>高危險 5 項</b>（GCS、開放／凹陷骨折、顱底骨折、吐 ≥ 2 次、≥ 65 歲）＋<b>中危險 2 項</b>（受傷前失憶 ≥ 30 分、危險機轉）</div>
+</div>
+
+#### 實際例子
+
+| 病人 | 用 CCHR 怎麼判斷 | 結果 |
+| --- | --- | --- |
+| 30 歲騎機車自摔，短暫 LOC，現在 GCS 15，沒吐，記得事發經過 | 適用；高危險 0 項、中危險 0 項 | **可以不切**，衛教後回家 |
+| 70 歲在家跌倒撞頭，短暫混亂，GCS 15 | **≥ 65 歲**是高危險 | **切** |
+| 40 歲，受傷 2 小時後 GCS 仍是 14（E3V5M6） | GCS 2 小時後仍 &lt; 15 | **切** |
+| 25 歲行人被汽車撞，LOC，GCS 15 | **Dangerous mechanism** | **切** |
+| 55 歲吃 **apixaban**，跌倒撞頭，沒有 LOC | 吃抗凝血 → **CCHR 不適用** | **==照臨床判斷，本院通常直接切==**，不確定問 VS |
+
+> [!warning] 用 CCHR 常犯的錯
+> - **喝醉、用藥的病人**：GCS 可能是酒精造成的，不能當成「GCS 回到 15」；==要等到 2 小時再評估==，還是不清楚就切
+> - **2 小時**是從**受傷**起算，不是從到院起算
+> - 規則只回答「要不要切頭」：**C-spine 要另外評估**，臉部骨折另外看
+> - 規則是幫你**不切**，不是禁止你切：臨床覺得不對（劇烈頭痛、反應變慢、家屬說跟平常不一樣）就切，並找 VS
 
 ### PECARN（兒童頭部外傷）
 
@@ -227,6 +272,7 @@ tags:
 - 本院急診醫學科：受訓醫師看診檢查表（撕裂傷或割傷）
 - 本院急診醫學科：急診 PGY orientation（2026-03）外科章節；PGY 急診 Survival Guide（2024-09 版）
 - Stiell IG, et al. The Canadian CT Head Rule for patients with minor head injury. *Lancet* 2001
+- Stiell IG, et al. Comparison of the Canadian CT Head Rule and the New Orleans Criteria in patients with minor head injury. *JAMA* 2005
 - Kuppermann N, et al. Identification of children at very low risk of clinically-important brain injuries after head trauma (PECARN). *Lancet* 2009
 - California ACEP／Choosing Wisely. Pediatric Head Trauma CT Decision Guide
 - CDC. Tetanus: Clinical Guidance — wound management（Td／Tdap、TIG）
