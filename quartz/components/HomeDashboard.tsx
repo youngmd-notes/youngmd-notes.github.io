@@ -30,6 +30,7 @@ const ICON: Record<string, string> = Object.fromEntries(CATEGORIES.map(([c, i]) 
 
 // 值班快速入口（要增減就改這裡）
 const ONCALL: [string, string][] = [
+  ["emergency-medicine/ed-survival/index", "急診生存"],
   ["cardiology/resuscitation-aha-2025/index", "CPR／ACLS"],
   ["cardiology/acs-esc-2023/index", "ACS"],
   ["cardiology/atrial-fibrillation/index", "AF"],
