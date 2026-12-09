@@ -132,6 +132,9 @@ tags:
 - 步驟：serum Osm → urine Osm → urine Na → volume status；有嚴重症狀（seizure、意識改變）→ hypertonic saline，並注意 **24 小時矯正上限**
 - 完整流程與劑量 → [[nephrology/hyponatremia|低血鈉筆記]]（原 orientation 建議查 UpToDate）
 
+<div class="orig-fig" data-src="急診生存/originals/system/o26-p66.png,急診生存/originals/system/o26-p67.png" data-label="📸 系統截圖：低血鈉鑑別流程與 UpToDate"></div>
+
+
 ## 相關筆記
 
 - [[emergency-medicine/ed-survival/index|急診生存總覽]]

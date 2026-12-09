@@ -53,6 +53,9 @@ tags:
 > [!tip] 熟了以後的效率
 > 可以先讓病人去照 X 光、領藥、留尿，再回來抽血；**頭上的板夾**有護理師夾的紙條（病人 complain、異常 vital signs），要常看。
 
+<div class="orig-fig" data-src="急診生存/originals/system/o26-p09.png,急診生存/originals/system/o26-p10.png,急診生存/originals/system/o26-p11.png" data-label="📸 系統截圖：急救室、診間看病流程、轉留觀 order"></div>
+
+
 ### 病人分科
 
 | 分類 | 常見 | 備註 |
@@ -72,6 +75,11 @@ tags:
 - **出院（MBD）**：**==一定先跟 VS 說==** → 出院帶藥、**Disposition note**、預掛門診、衛教單
 - **診斷書**：寫完一定請 VS 看過才給病人；保險用的通常回門診開
 
+<div class="orig-fig" data-src="急診生存/originals/system/o26-p29.png" data-label="📸 系統截圖：診斷書怎麼開"></div>
+
+<div class="orig-fig" data-src="急診生存/originals/system/o26-p12.png" data-label="📸 系統截圖：常用同意書（加入同意書清單）"></div>
+
+
 > [!note] 三管
 > **CBC 管**（CBC/DC/Plt）＋**生化管**（Na/K/Cr/AST）＋**藍頭管**（PT/aPTT）
 
@@ -88,6 +96,29 @@ tags:
   5. Disposition note
 - **ICD-10**：點看診後先填一個主訴碼，確定診斷後**改成正確診斷**（例如 appendicitis 改 `K3580`）→ [[emergency-medicine/ed-survival/ed-5-icd10|⑤ 常用 ICD-10]]
 - 每班找一個病人寫 **Chart Round**，請 VS 核簽當教學紀錄
+
+<div class="orig-fig" data-src="急診生存/originals/system/g24-p03.png,急診生存/originals/system/g24-p04.png" data-label="📸 系統截圖：檢驗醫囑、全院套餐、CT 開單與 indication"></div>
+
+<div class="orig-fig" data-src="急診生存/originals/system/g24-p05.png,急診生存/originals/system/g24-p06.png" data-label="📸 系統截圖：病歷紀錄：Progress／Other note、CT indication"></div>
+
+<div class="orig-fig" data-src="急診生存/originals/system/o26-p06.png,急診生存/originals/system/o26-p07.png" data-label="📸 系統截圖：Progress note for ED 範例"></div>
+
+
+## 🧪 實例：一個腹痛病人從看診到住院開刀
+
+照著截圖走一次，第一天上班就不會卡在系統：
+
+1. **點看診** → 看 vital signs → **先填 ICD-10**（腹痛 `R109`）
+2. 評估要不要馬上處理：止痛（本院 **Keto 15 mg IV**、IM 才打 30 mg）
+3. 開檢查：三管（CBC、生化、PT/aPTT）、**驗孕**（之後可能要 CT）、**NPO**、NS 60 mL/h；等 Cr 決定打藥 CT
+4. CT 顯示 acute suppurative appendicitis → 寫 **Radiographic Initial Report** → 確認 Pre-OP 項目（三管、EKG、CXR）→ **ICD-10 改成 `K3580`**
+5. 抬頭看**會診電子白板** → 打電話給值班 R → 同意後發會診單
+6. 外科決定急診等刀 → 開 **Pre-OP order＋住院單**
+7. **病人被叫刀**才開轉送級數（A／B 才開，預設 C）與住院動向
+
+<div class="orig-fig" data-src="急診生存/originals/system/g24-p07.png,急診生存/originals/system/g24-p08.png" data-label="📸 系統截圖：範例一：看診、ICD-10、止痛、開檢查、Radiographic report"></div>
+
+<div class="orig-fig" data-src="急診生存/originals/system/g24-p09.png,急診生存/originals/system/g24-p10.png" data-label="📸 系統截圖：範例一：Pre-OP order、住院單、轉送級數"></div>
 
 ## 📝 內科病歷範本（SOAP）
 
@@ -132,6 +163,9 @@ tags:
 - Lab、**COVID／Flu 快篩（全自費）**、U/A＋U/C（有 Foley 寫 F/A）、Echo、CXR、KUB、EKG、TSH／free T4、brain CT
 - **D-dimer → 有抽就要照 protocol**（Wells score、YEARS algorithm），需要時 CTPE
 
+<div class="orig-fig" data-src="急診生存/originals/system/o26-p36.png" data-label="📸 系統截圖：內科病歷 P：常開項目"></div>
+
+
 ## 🚨 啟動與特殊住院
 
 | 情境 | 怎麼做 |
@@ -140,6 +174,9 @@ tags:
 | **急性中風** | 確認啟動 **CVA 6 或 24** → call 當班 **Neuro 總醫師**；做**吞嚥測試** |
 | **COVID／Flu 肺炎或需隔離住院** | 白天 → call **感控**告知病況與住院需求，照感控指示；感控下班後 → 先問急診櫃台有無**感控床（負壓／正壓）** → 再 call **內科總值**（告知已確認有床） |
 | COVID 確診但非肺炎住院 | 照一般判科住院原則；確診病人可以進診間看診 |
+
+<div class="orig-fig" data-src="急診生存/originals/system/o26-p68.png,急診生存/originals/system/o26-p69.png" data-label="📸 系統截圖：啟動 STEMI、啟動 CVA 6／24"></div>
+
 
 ### COVID-19 與流感檢驗
 
@@ -150,12 +187,18 @@ tags:
   - 選擇 **Paxlovid** 或 **Molnupiravir**（BID × 5 天）
   - **==Paxlovid 要依 Cr 調整劑量、並查藥物交互作用==**；開 Molnupiravir 要在病歷寫不開 Paxlovid 的理由；兩者都不開也要寫理由
 
+<div class="orig-fig" data-src="急診生存/originals/system/g24-p02.png,急診生存/originals/system/g24-p03.png" data-label="📸 系統截圖：COVID／Flu 快篩醫囑與抗病毒藥"></div>
+
+
 ## 🔊 急診超音波
 
 - 兩台：**CX50（可移動，隨時要插電）**、Clearvue 550（固定）；**不要隨便關機**
 - 流程：病人到超音波室躺好（或推 CX50 到床邊）→ 輸入病人資料 → 掃 → **==按 End exam 圖才會上傳 PACS==** → 回 PACS 看圖 → 跟 VS 報告
 - 腰痛掃 hydronephrosis 時，**順便掃 aorta**（排除 AAA），不然會被問
 - PGY 目標：至少學會 **FAST、hydronephrosis、aorta、右上腹（膽囊、biliary tract）**；線上不忙時請學長姐帶
+
+<div class="orig-fig" data-src="急診生存/originals/system/g24-p15.png,急診生存/originals/system/g24-p16.png,急診生存/originals/system/g24-p17.png" data-label="📸 系統截圖：超音波機台、按鍵、輸入病人資料、End exam 上傳 PACS"></div>
+
 
 ## 💬 溫馨提醒
 

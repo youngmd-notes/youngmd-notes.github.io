@@ -70,6 +70,9 @@ tags:
 > [!tip] 本院習慣 vs 指引
 > ESC 建議 **0h/1h 或 0h/2h** hs-troponin algorithm；本院習慣第一次抽血時間 **+3 小時**再抽，原因之一是報告出來本來就超過 1 小時。兩次 TnI 正常、症狀改善 → Disposition note、MBD、約門診。
 
+<div class="orig-fig" data-src="急診生存/originals/system/g24-p13.png,急診生存/originals/system/g24-p14.png" data-label="📸 系統截圖：範例三：胸痛病人的開單、TnI 追蹤、MBD note"></div>
+
+
 <div class="orig-fig" data-src="急診生存/originals/checklist-chest-pain.png" data-label="原檢查表：胸痛或胸悶"></div>
 
 ## 🫃 腹痛 Abdominal Pain
@@ -212,6 +215,9 @@ tags:
 - 急性肺水腫、COPD AE 的處置 → [[emergency-medicine/ed-survival/ed-3-medical-emergencies|③ 內科急症]]
 - PE 細節 → [[cardiology/pulmonary-embolism-esc/index|PE 指引筆記]]
 
+<div class="orig-fig" data-src="急診生存/originals/system/o26-p39.png,急診生存/originals/system/o26-p40.png" data-label="📸 系統截圖：喘 DDx 與 lung ultrasound（BLUE protocol）"></div>
+
+
 ## 🌀 頭暈 Dizziness／Vertigo
 
 ### Red flags
@@ -245,6 +251,9 @@ tags:
 
 > [!tip] 可以不做影像就讓病人回家的條件
 > 沒有任何 central feature＋head impulse **異常**＋skew 正常＋gaze 測試看不到眼震換方向。
+
+<div class="orig-fig" data-src="急診生存/originals/system/o26-p60.png,急診生存/originals/system/o26-p61.png,急診生存/originals/system/o26-p62.png,急診生存/originals/system/o26-p63.png,急診生存/originals/system/o26-p64.png" data-label="📸 系統截圖：HINTS 三項檢查示範、VN（含 peripheral vs central 對照表）"></div>
+
 
 | Peripheral vertigo | Central vertigo |
 | --- | --- |

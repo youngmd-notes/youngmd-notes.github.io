@@ -55,6 +55,11 @@ tags:
 > [!note] 換藥怎麼 charge
 > 以**一個部位所有傷口加總長度**計算，幾個部位就 charge 幾次。例：右手 3 cm＋5 cm、左腳 8 cm＋3 cm → 右手小換藥 ×1＋左腳中換藥 ×1。**臉部縫合要 charge 臉部創傷處理**。
 
+<div class="orig-fig" data-src="急診生存/originals/system/o26-p17.png" data-label="📸 系統截圖：擦傷：開藥膏、破傷風、止痛"></div>
+
+<div class="orig-fig" data-src="急診生存/originals/system/g24-p11.png,急診生存/originals/system/g24-p12.png" data-label="📸 系統截圖：範例二：撕裂傷 key ISS、拍照、開藥、換藥 charge"></div>
+
+
 ## ✂️ 撕裂傷 Laceration
 
 ### Red flags
@@ -72,6 +77,9 @@ tags:
 4. 簽**局部麻醉同意書** → 請 NP 幫忙或自己縫
 5. 複雜傷口（tendon／muscle exposure、活動受限、沒有 pulse、明顯麻木）→ X 光（−）→ 記 NPO 時間 → **call 整外**
 6. 回診：原則上 **2 天後**回診看傷口換藥（或 3 天內回整外門診）
+
+<div class="orig-fig" data-src="急診生存/originals/system/o26-p19.png" data-label="📸 系統截圖：撕裂傷：局部麻醉、縫合、call 整外"></div>
+
 
 ### 什麼時候縫
 
@@ -122,6 +130,9 @@ tags:
 | 處置 | 藥膏、破傷風、止痛 | **有骨折** → 記 NPO 時間、上石膏、找骨科（或胸外）<br/>**沒骨折** → 很痛 Keto IM；不痛 → 口服止痛 |
 | 其他 | 需不需要診斷書 | 需不需要診斷書 |
 
+<div class="orig-fig" data-src="急診生存/originals/system/o26-p18.png" data-label="📸 系統截圖：扭傷：X 光、石膏、止痛"></div>
+
+
 ### 石膏
 
 1. **量長度**：用手指從指尖量到膝下（短腿）、肘下（短臂）、腋下（長臂）、髖下（長腿）再加 3 指幅
@@ -146,6 +157,9 @@ tags:
 - **==還不能確定要不要開刀的病人，不可以開口服藥==**（保持 NPO）
 - 打完止痛還是很痛、或反應變慢、怪怪的 → **找 VS**
 - 切完 CT，結果跟 VS 確認
+
+<div class="orig-fig" data-src="急診生存/originals/system/o26-p21.png" data-label="📸 系統截圖：頭部鈍挫傷：開 CT（含 C-spine、facial bone）"></div>
+
 
 ### Canadian CT Head Rule（成人）
 
@@ -179,6 +193,9 @@ tags:
 3. **E-FAST**（不會就請學長姐帶；有開單要打報告）
 4. 以上有 finding → **跟 VS 討論**
 5. **==打完止痛還是很痛、或一開始就痛得不成比例 → 找 VS（internal bleeding）==**
+
+<div class="orig-fig" data-src="急診生存/originals/system/o26-p25.png,急診生存/originals/system/o26-p27.png" data-label="📸 系統截圖：胸腹鈍挫傷開單、E-FAST 掃描位置"></div>
+
 
 ### 肋骨骨折
 
