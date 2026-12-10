@@ -18,7 +18,7 @@ cssclasses:
 > 1. **育齡女性**腹痛、出血、暈厥、休克 → **==先驗孕==**；月經史、性行為史、避孕、結紮**都不能**排除懷孕
 > 2. **懷孕＋腹痛或出血 ＝ ==ectopic pregnancy，直到證明不是==**
 > 3. **懷孕 ≥ 20 週陰道出血 → ==先超音波，不內診、不放 speculum==**（placenta previa 一碰就大出血）
-> 4. **≥ 20 週到產後 4–6 週**：BP ≥ 140/90＋頭痛、視覺異常、RUQ／epigastric pain、抽搐 → **preeclampsia／HELLP／eclampsia** → **==MgSO4 4–6 g IV==**＋降壓＋call OB
+> 4. **≥ 20 週到產後 4–6 週**：BP ≥ 140/90＋頭痛、視覺異常、RUQ／epigastric pain、抽搐 → **preeclampsia／HELLP／eclampsia** → **==MgSO4 4–6 g IV==** ＋降壓＋call OB
 > 5. 沒懷孕的單側下腹劇痛 → **ovarian torsion** 是時間競賽；**==Doppler 正常不能排除==**，臨床懷疑就會診
 > 6. 性活躍女性下腹痛＋**cervical motion tenderness 或 uterine／adnexal tenderness**，沒有別的解釋 → **直接當 PID 治療**（寧可多治）
 > 7. 懷孕**不是**延誤必要檢查或治療的理由：胎兒劑量 **< 50 mGy** 安全（一次 abdominal CT 約 25–35 mGy）；≥ 20 週記得**左側躺**
@@ -386,8 +386,52 @@ cssclasses:
 
 ## 📚 分篇（Tintinalli 逐章細節）
 
-> [!note] 逐章筆記整理中
-> 值班總綱先上線。Ch 96–105 的逐章細節（機轉、完整表格、原書圖表、內專考點）會陸續加在這個專區下面。
+<div class="af-cards">
+<a class="af-card internal" href="/emergency-medicine/obgyn-emergencies/ob-1-abnormal-uterine-bleeding">
+<div class="af-num">①</div>
+<div class="af-body"><div class="af-title">異常子宮出血</div><div class="af-desc">月經生理、PALM-COEIN、依年齡的原因、IV estrogen／TXA／OCP／progestin／NSAIDs、誰要做 endometrial biopsy</div><div class="af-cover">Tintinalli Ch 96</div></div>
+</a>
+<a class="af-card internal" href="/emergency-medicine/obgyn-emergencies/ob-2-pelvic-pain-nonpregnant">
+<div class="af-num">②</div>
+<div class="af-body"><div class="af-title">非懷孕女性的腹痛與骨盆痛</div><div class="af-desc">US 還是 CT、ovarian cyst、ovarian torsion 的機轉與影像陷阱、OHSS、endometriosis</div><div class="af-cover">Tintinalli Ch 97</div></div>
+</a>
+<a class="af-card internal" href="/emergency-medicine/obgyn-emergencies/ob-3-ectopic-first-20-weeks">
+<div class="af-num">③</div>
+<div class="af-body"><div class="af-title">Ectopic pregnancy 與懷孕前 20 週</div><div class="af-desc">驗孕原理與偽陰性、β-hCG 動態、discriminatory zone、methotrexate、流產分類、septic abortion、molar pregnancy、hyperemesis</div><div class="af-cover">Tintinalli Ch 98</div></div>
+</a>
+<a class="af-card internal" href="/emergency-medicine/obgyn-emergencies/ob-4-comorbid-disorders-pregnancy">
+<div class="af-num">④</div>
+<div class="af-body"><div class="af-title">懷孕合併內科疾病</div><div class="af-desc">DM／DKA、甲狀腺、arrhythmia、ACS、VTE／PE 影像與抗凝、asthma、UTI、頭痛中風、appendicitis、癲癇、HIV、用藥與輻射劑量表</div><div class="af-cover">Tintinalli Ch 99</div></div>
+</a>
+<a class="af-card internal" href="/emergency-medicine/obgyn-emergencies/ob-5-after-20-weeks-peripartum">
+<div class="af-num">⑤</div>
+<div class="af-body"><div class="af-title">懷孕 20 週後與周產期急症</div><div class="af-desc">Preeclampsia／HELLP／eclampsia 與 Mg、abruption／previa／vasa previa、PROM、postpartum endometritis、peripartum cardiomyopathy</div><div class="af-cover">Tintinalli Ch 100</div></div>
+</a>
+<a class="af-card internal" href="/emergency-medicine/obgyn-emergencies/ob-6-emergency-delivery">
+<div class="af-num">⑥</div>
+<div class="af-body"><div class="af-title">急產與產後大出血</div><div class="af-desc">產程、接生步驟、Apgar、shoulder dystocia、cord prolapse、breech、PPH 4T 與用藥、uterine inversion／rupture、AFE、resuscitative hysterotomy</div><div class="af-cover">Tintinalli Ch 101</div></div>
+</a>
+<a class="af-card internal" href="/emergency-medicine/obgyn-emergencies/ob-7-vulvovaginitis">
+<div class="af-num">⑦</div>
+<div class="af-body"><div class="af-title">外陰陰道炎</div><div class="af-desc">BV、Candida、Trichomonas 的 pH 與鏡檢、genital herpes、contact／atrophic vaginitis、Bartholin abscess 與 Word catheter、異物、蟯蟲</div><div class="af-cover">Tintinalli Ch 102</div></div>
+</a>
+<a class="af-card internal" href="/emergency-medicine/obgyn-emergencies/ob-8-pelvic-inflammatory-disease">
+<div class="af-num">⑧</div>
+<div class="af-body"><div class="af-title">骨盆腔發炎 PID</div><div class="af-desc">上行感染機轉、三層診斷標準、CDC 2021 處方、IUD／HIV／青少年、tubo-ovarian abscess、住院條件</div><div class="af-cover">Tintinalli Ch 103</div></div>
+</a>
+<a class="af-card internal" href="/emergency-medicine/obgyn-emergencies/ob-9-breast-disorders">
+<div class="af-num">⑨</div>
+<div class="af-body"><div class="af-title">乳房疾病</div><div class="af-desc">Galactorrhea、mastitis 與 abscess、inflammatory breast cancer、nipple discharge、Paget、植入物</div><div class="af-cover">Tintinalli Ch 104</div></div>
+</a>
+<a class="af-card internal" href="/emergency-medicine/obgyn-emergencies/ob-10-gyn-procedure-complications">
+<div class="af-num">⑩</div>
+<div class="af-body"><div class="af-title">婦科處置的併發症</div><div class="af-desc">術後發燒時間軸、腹腔鏡與 hysteroscopy、hysterectomy 後、conization 出血、人工流產、IUD、OHSS、子宮動脈栓塞</div><div class="af-cover">Tintinalli Ch 105</div></div>
+</a>
+<a class="af-card internal" href="/emergency-medicine/obgyn-emergencies/ob-exam">
+<div class="af-num">✎</div>
+<div class="af-body"><div class="af-title">考題重點卡</div><div class="af-desc">急診專科考試婦產急症 111–114 年＋內專懷孕相關考題，附模擬題</div><div class="af-cover">自我測驗</div></div>
+</a>
+</div>
 
 ## 相關筆記
 
@@ -400,7 +444,8 @@ cssclasses:
 
 ## 參考資料
 
-- Tintinalli JE, Ma OJ, Yealy DM, et al., eds. *Tintinalli's Emergency Medicine: A Comprehensive Study Guide*. 9th ed. McGraw-Hill; 2020. Section 11 Obstetrics and Gynecology, Chapters 96–105（Hang BS; Heniff M, Fleming HRB; Heaton HA; Whelan LJ; Young JS; Frasure SE, Kerrigan K; Barclay-Buchanan CJ, Barton MA; Weiss B, Shepherd SM）.（Young 於對話中上傳的 `OBGYN急診.pdf`，檔案過大未放入參考資料庫）
+- Tintinalli JE, Ma OJ, Yealy DM, et al., eds. *Tintinalli's Emergency Medicine: A Comprehensive Study Guide*. 9th ed. McGraw-Hill; 2020. Section 11 Obstetrics and Gynecology, Chapters 96–105（Hang BS; Heniff M, Fleming HRB; Heaton HA; Whelan LJ; Young JS; Frasure SE, Kerrigan K; Barclay-Buchanan CJ, Barton MA; Weiss B, Shepherd SM）.（Young 於對話中上傳的 `OBGYN急診.pdf`，檔案過大未放入參考資料庫；原書 Table／Figure 裁切圖在 `急診醫學/obgyn-originals/`）
+- American College of Obstetricians and Gynecologists. Clinical Guidance for the Integration of the Findings of the Chronic Hypertension and Pregnancy (CHAP) Study. Practice Advisory. 2022.
 - Workowski KA, Bachmann LH, Chan PA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. *MMWR Recomm Rep*. 2021;70(4):1–187.（PID、trichomoniasis 療程更新）
 - World Health Organization. *WHO recommendation on tranexamic acid for the treatment of postpartum haemorrhage*. 2017；WOMAN Trial Collaborators. *Lancet*. 2017;389:2105–2116.
 - American College of Obstetricians and Gynecologists. Clinical Practice Update: Rh D Immune Globulin Administration After Abortion or Pregnancy Loss at Less Than 12 Weeks of Gestation. *Obstet Gynecol*. 2024;144(6):e140–e143.

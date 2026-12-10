@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **568 次考題**，分布在 **46 篇筆記、195 個考點**。
+目前共整理 **583 次考題**，分布在 **47 篇筆記、198 個考點**。
 
 ## 最常考的考點
 
@@ -20,6 +20,7 @@ title: 內專考點總覽
 | [[critical-care/ards#哪些治療降死亡\|哪些治療降死亡]] | [[critical-care/ards#🎯 內專考點\|急性呼吸窘迫症候群 Acute Respiratory Distress Syndrome (ARDS)]] | 8 | 105、108、109、111、112、113、114 |
 | [[critical-care/bleeding-disorders/bd-exam#血品：cryo 與 TRALI\|血品：cryo 與 TRALI]] | [[critical-care/bleeding-disorders/bd-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 8 | 108、109、111、112、113、114 |
 | [[critical-care/bleeding-disorders/bd-exam#血小板低：ITP 的處置與檢查\|血小板低：ITP 的處置與檢查]] | [[critical-care/bleeding-disorders/bd-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 8 | 104、106、107、108、110、111、113 |
+| [[emergency-medicine/obgyn-emergencies/ob-exam#懷孕高血壓的用藥\|懷孕高血壓的用藥]] | [[emergency-medicine/obgyn-emergencies/ob-exam#🎯 內專考點\|婦產科急診：考題重點卡]] | 8 | 104、105、108、109、110、111、112、113 |
 | [[cardiology/acs-esc-2023/acs23-exam#急診初步處置與用藥\|急診初步處置與用藥]] | [[cardiology/acs-esc-2023/acs23-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 7 | 105、107、108、110、111、114 |
 | [[cardiology/dyslipidemia-esc/lipid-esc-exam#嚴重高 TG：先控糖，LDL-C 已達標就加 fenofibrate\|嚴重高 TG：先控糖，LDL-C 已達標就加 fenofibrate]] | [[cardiology/dyslipidemia-esc/lipid-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 7 | 104、105、106、108、111、112、114 |
 | [[critical-care/cerebrovascular/cv-exam#病因與定位\|病因與定位]] | [[critical-care/cerebrovascular/cv-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 7 | 104、106、108、109、114 |
@@ -40,6 +41,7 @@ title: 內專考點總覽
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#猝死流行病學、ECG 風險與急救\|猝死流行病學、ECG 風險與急救]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 5 | 106、111、112、113 |
 | [[infectious-disease/influenza-idsa/flu-exam#流感疫苗\|流感疫苗]] | [[infectious-disease/influenza-idsa/flu-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 5 | 107、108、109、113 |
 | [[gastroenterology/abnormal-liver-tests/liver-exam#肝指數型態判讀\|肝指數型態判讀]] | [[gastroenterology/abnormal-liver-tests/liver-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 5 | 105、109、110、113 |
+| [[emergency-medicine/obgyn-emergencies/ob-exam#甲狀腺、抗生素、腰痛\|甲狀腺、抗生素、腰痛]] | [[emergency-medicine/obgyn-emergencies/ob-exam#🎯 內專考點\|婦產科急診：考題重點卡]] | 5 | 104、105、108、111、113 |
 | [[critical-care/bleeding-disorders/bd-exam#PT／aPTT 的組合\|PT／aPTT 的組合]] | [[critical-care/bleeding-disorders/bd-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 5 | 104、106、108、110、112 |
 | [[critical-care/severe-community-acquired-pneumonia#Legionella\|Legionella]] | [[critical-care/severe-community-acquired-pneumonia#🎯 內專考點\|重症社區型肺炎 Severe Community-Acquired Pneumonia]] | 5 | 105、106、108、112 |
 | [[cardiology/pulmonary-embolism-esc/pe-esc-exam#從情境認出 PE\|從情境認出 PE]] | [[cardiology/pulmonary-embolism-esc/pe-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 5 | 107、108、110 |
@@ -136,6 +138,7 @@ title: 內專考點總覽
 | [[neurology/seizure-management#Generalized epilepsy syndromes\|Generalized epilepsy syndromes]] | [[neurology/seizure-management#🎯 內專考點\|癲癇發作的臨床處置 Seizure Management]] | 2 | 108、111 |
 | [[critical-care/bleeding-disorders/bd-exam#HIT\|HIT]] | [[critical-care/bleeding-disorders/bd-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 105、111 |
 | [[critical-care/massive-hemoptysis#穩定病人下一步\|穩定病人下一步]] | [[critical-care/massive-hemoptysis#🎯 內專考點\|大量咳血 Massive Hemoptysis]] | 2 | 107、111 |
+| [[emergency-medicine/obgyn-emergencies/ob-exam#Preeclampsia 與 HELLP\|Preeclampsia 與 HELLP]] | [[emergency-medicine/obgyn-emergencies/ob-exam#🎯 內專考點\|婦產科急診：考題重點卡]] | 2 | 107、111 |
 | [[emergency-medicine/poisoning-general-management#Enhanced elimination：哪些藥 HD 洗不掉\|Enhanced elimination：哪些藥 HD 洗不掉]] | [[emergency-medicine/poisoning-general-management#🎯 內專考點\|中毒病人的一般處置 General Management of Poisoned Patients]] | 2 | 104、111 |
 | [[cardiology/heart-failure-esc-2026/hf26-exam#裝置與心肌病\|裝置與心肌病]] | [[cardiology/heart-failure-esc-2026/hf26-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 110 |
 | [[critical-care/massive-hemoptysis#Pulmonary-renal syndrome（DAH）\|Pulmonary-renal syndrome（DAH）]] | [[critical-care/massive-hemoptysis#🎯 內專考點\|大量咳血 Massive Hemoptysis]] | 2 | 106、110 |
@@ -1416,6 +1419,25 @@ title: 內專考點總覽
 
 ## 急診醫學 Emergency Medicine
 
+### 婦產科急診：考題重點卡
+
+**[[emergency-medicine/obgyn-emergencies/ob-exam#懷孕高血壓的用藥|懷孕高血壓的用藥]]**（8 次）
+
+- 104-077、105-092、110-076｜IgA nephropathy 女性懷孕後高血壓
+- 108-069、109-080、111-059、112-057｜懷孕高血壓可以用哪些藥
+- 113-057｜慢性高血壓孕婦 18 週血壓 156/102、蛋白尿 2+
+
+**[[emergency-medicine/obgyn-emergencies/ob-exam#Preeclampsia 與 HELLP|Preeclampsia 與 HELLP]]**（2 次）
+
+- 107-077｜26 週新發高血壓、蛋白尿 2+，要安排什麼
+- 111-067｜30 週孕婦 Hb 從 10 掉到 6、platelet 從 18 萬掉到 8 萬、smear 有破碎紅血球
+
+**[[emergency-medicine/obgyn-emergencies/ob-exam#甲狀腺、抗生素、腰痛|甲狀腺、抗生素、腰痛]]**（5 次）
+
+- 108-121、111-097｜懷孕與 Graves' disease
+- 104-103、105-109｜懷孕的抗生素分級
+- 113-070｜30 週孕婦突發右側絞痛、放射到鼠蹊
+
 ### 中毒病人的一般處置 General Management of Poisoned Patients
 
 **[[emergency-medicine/poisoning-general-management#Enhanced elimination：哪些藥 HD 洗不掉|Enhanced elimination：哪些藥 HD 洗不掉]]**（2 次）
@@ -1475,5 +1497,22 @@ title: 內專考點總覽
 - [[critical-care/cerebrovascular/cv-5-drug-dosing|⑤急性期用藥與劑量 Acute Stroke Drug Dosing]]（重症醫學 Critical Care）
 - [[critical-care/cerebrovascular/index|重症腦血管疾病 Cerebrovascular Disease in the ICU]]（重症醫學 Critical Care）
 - [[critical-care/icu-book/index|重症醫學教科書 The ICU Book]]（重症醫學 Critical Care）
+- [[emergency-medicine/ed-survival/ed-1-workflow|① 急診上班流程、病歷與系統 ED Workflow]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/ed-survival/ed-2-chief-complaints|② 急診五大主訴 Chest Pain, Abdominal Pain, Fever, Dyspnea, Dizziness]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/ed-survival/ed-3-medical-emergencies|③ 急診內科急症處置重點 ED Medical Emergencies]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/ed-survival/ed-4-trauma-wounds|④ 急診外傷與傷口 ED Trauma and Wound Care]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/ed-survival/ed-5-icd10|⑤ 急診常用 ICD-10 ED Common ICD-10 Codes]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/ed-survival/index|急診生存 ED Survival Guide]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/obgyn-emergencies/index|婦產科急診 OB/GYN Emergencies]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/obgyn-emergencies/ob-1-abnormal-uterine-bleeding|① 異常子宮出血 Abnormal Uterine Bleeding]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/obgyn-emergencies/ob-10-gyn-procedure-complications|⑩ 婦科處置的併發症 Complications of Gynecologic Procedures]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/obgyn-emergencies/ob-2-pelvic-pain-nonpregnant|② 非懷孕女性的腹痛與骨盆痛 Abdominal and Pelvic Pain in the Nonpregnant Female]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/obgyn-emergencies/ob-3-ectopic-first-20-weeks|③ Ectopic Pregnancy 與懷孕前 20 週急症 Emergencies in the First 20 Weeks]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/obgyn-emergencies/ob-4-comorbid-disorders-pregnancy|④ 懷孕合併內科疾病 Comorbid Disorders in Pregnancy]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/obgyn-emergencies/ob-5-after-20-weeks-peripartum|⑤ 懷孕 20 週後與周產期急症 Maternal Emergencies After 20 Weeks]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/obgyn-emergencies/ob-6-emergency-delivery|⑥ 急產與產後大出血 Emergency Delivery]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/obgyn-emergencies/ob-7-vulvovaginitis|⑦ 外陰陰道炎 Vulvovaginitis]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/obgyn-emergencies/ob-8-pelvic-inflammatory-disease|⑧ 骨盆腔發炎 Pelvic Inflammatory Disease]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/obgyn-emergencies/ob-9-breast-disorders|⑨ 乳房疾病 Breast Disorders]]（急診醫學 Emergency Medicine）
 
 點開各考點即可跳到筆記裡的題目重點卡；原題與詳解請到 [內專刷題網站](http://imboard.dirty-wolf.com/) 依題號查詢。
