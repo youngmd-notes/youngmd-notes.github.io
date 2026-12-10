@@ -24,14 +24,34 @@ cssclasses:
 > 7. 懷孕**不是**延誤必要檢查或治療的理由：胎兒劑量 **< 50 mGy** 安全（一次 abdominal CT 約 25–35 mGy）；≥ 20 週記得**左側躺**
 
 > [!info] 這個專區怎麼用
-> - **值班時只看這一頁**：照「病人怎麼來」找對應的流程，每個流程都是「先排除會死的 → 開什麼 → 給什麼藥 → 誰可以回家」
+> - **值班時只看這一頁**：照「病人怎麼來」找到對應的段落
+> - 每段最上面是 **🧭 一步步** 表：由上往下照順序做，左邊是要**評估**什麼，右邊是要**做**什麼
+> - 表格下面是每一步的細節：判讀、劑量、禁忌、誰可以回家
 > - 想知道為什麼、要查完整劑量或原書圖表 → 點最下面的分篇（Tintinalli 9th ed Ch 96–105 逐章整理）
 > - 🆕＝原書（2020）之後已被新版指引更新的地方
+
+> [!tip] 📞 會診婦產科，30 秒報完
+> 1. **誰**：年齡、G／P、**懷孕幾週**（或 LMP）、驗孕結果
+> 2. **主訴**：出血量（一小時幾片）、腹痛位置、多久了
+> 3. **穩不穩**：HR、BP；≥ 20 週加報胎心音
+> 4. **做了什麼**：β-hCG 數值、Hb、**blood type 與 Rh**、超音波看到什麼（IUP、free fluid、胎盤位置）
+> 5. **內診**（有做的話）：os 開或關、有無組織、cervical motion tenderness
+> 6. **你要對方做什麼**：現在來看、安排手術、收住院，或安排 48 小時追蹤
 
 ## 🚪 第一步：每個育齡女性都先分三類
 
 <div class="oncall">
 <div class="oc-start">女性病人：腹痛、陰道出血、暈厥、不明原因低血壓、噁心嘔吐、頭痛、喘</div>
+<div class="oc-time">
+<div class="oc-tt">🧭 一步步：每個育齡女性的前 10 分鐘</div>
+<div class="oc-tr oc-th"><div>步驟</div><div>👀 評估什麼</div><div>✋ 做什麼</div></div>
+<div class="oc-tr"><div class="oc-sit">① 看</div><div class="ac-now" data-l="👀 評估：">意識、<b>HR</b>、BP、SpO2、臉色、<b>出血量</b>（一小時幾片）｜年輕女性心跳稍快就要當真</div><div class="yes" data-l="✋ 做：">不穩 → <b>2 條 large-bore IV</b>、輸液、CBC、type &amp; cross、<b>bedside US</b>、<b>call 婦產科</b></div></div>
+<div class="oc-tr"><div class="oc-sit">② 驗孕</div><div class="ac-now" data-l="👀 評估：">每一位育齡女性（只有子宮＋卵巢都切除才免）</div><div class="yes" data-l="✋ 做：">Urine hCG；陰性但仍懷疑 → serum β-hCG</div></div>
+<div class="oc-tr"><div class="oc-sit">③ 問</div><div class="ac-now" data-l="👀 評估："><b>LMP</b>、週數、G／P｜出血量、有無組織｜腹痛位置｜發燒、分泌物｜避孕、<b>IUD、結紮、IVF</b>｜過去 ectopic、PID、骨盆手術｜知不知道 Rh</div><div class="yes" data-l="✋ 做：">記下高風險因子</div></div>
+<div class="oc-tr"><div class="oc-sit">④ 估週數</div><div class="ac-now" data-l="👀 評估：">子宮底到<b>肚臍 ≈ 20 週</b></div><div class="yes" data-l="✋ 做：">≥ 20 週：量 BP、聽<b>胎心音</b>、<b>左側躺</b></div></div>
+<div class="oc-tr"><div class="oc-sit">⑤ 內診之前先想</div><div class="ac-now" data-l="👀 評估：">懷孕 ≥ 20 週＋出血？</div><div class="yes" data-l="✋ 做：">是 → <b>先超音波</b>，不內診、不放 speculum</div></div>
+<div class="oc-tr"><div class="oc-sit">⑥ 分流</div><div class="ac-now" data-l="👀 評估：">驗孕結果＋週數</div><div class="yes" data-l="✋ 做：">懷孕 &lt; 20 週 → <b>A</b>｜≥ 20 週到產後 → <b>B、C</b>｜沒懷孕 → <b>D、E、F</b>｜孕婦的內科問題 → <b>G、H</b></div></div>
+</div>
 
 <div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">穩定嗎？</span><small>年輕女性代償很好：失血到 30% 血壓才掉，第一個徵象常常只是心跳稍快；ruptured ectopic 甚至會 relative bradycardia</small></div></div>
 <div class="oc-split">
@@ -53,6 +73,17 @@ cssclasses:
 
 <div class="oncall">
 <div class="oc-start">驗孕陽性＋腹痛、陰道出血、暈厥，或單純「月經沒來又肚子怪怪的」</div>
+<div class="oc-time">
+<div class="oc-tt">🧭 一步步：懷孕 &lt; 20 週出血或腹痛</div>
+<div class="oc-tr oc-th"><div>步驟</div><div>👀 評估什麼</div><div>✋ 做什麼</div></div>
+<div class="oc-tr"><div class="oc-sit">① 先看</div><div class="ac-now" data-l="👀 評估：">Vital signs、腹部 peritoneal sign、<b>肩痛</b>、暈厥</div><div class="yes" data-l="✋ 做：">不穩或 bedside US 有 <b>free fluid</b> → 當 ruptured ectopic：輸液輸血、<b>立刻 call 婦產科</b></div></div>
+<div class="oc-tr"><div class="oc-sit">② 抽血</div><div class="ac-now" data-l="👀 評估：">—</div><div class="yes" data-l="✋ 做："><b>Quantitative β-hCG</b>、CBC、<b>blood type＋Rh</b>、U/A</div></div>
+<div class="oc-tr"><div class="oc-sit">③ 超音波</div><div class="ac-now" data-l="👀 評估：">子宮內有沒有<b>含 yolk sac 的 gestational sac</b>（IUP）｜adnexal mass｜free fluid</div><div class="yes" data-l="✋ 做：">Bedside 先掃，再請婦產科或放射科做 transvaginal US</div></div>
+<div class="oc-tr"><div class="oc-sit">④ 判讀</div><div class="ac-now" data-l="👀 評估：">三種結果</div><div class="yes" data-l="✋ 做："><b>看到 IUP</b> → 步驟 ⑤｜<b>子宮空＋β-hCG &gt; 1500，或有 mass、free fluid</b> → 當場會診婦產科｜<b>子宮空＋β-hCG &lt; 1500</b> → 會診，或穩定低風險者 48 h 重抽＋再照</div></div>
+<div class="oc-tr"><div class="oc-sit">⑤ IUP 在出血：內診</div><div class="ac-now" data-l="👀 評估："><b>Cervical os 開了沒、有沒有組織</b>、發燒或惡臭分泌物</div><div class="yes" data-l="✋ 做：">Os 關 → threatened，可回家｜os 開或有組織 → 會診｜發燒 → septic abortion：抗生素、住院</div></div>
+<div class="oc-tr"><div class="oc-sit">⑥ Rh</div><div class="ac-now" data-l="👀 評估：">Rh(−)？</div><div class="yes" data-l="✋ 做：">≥ 12 週 → RhIG 300 µg IM｜&lt; 12 週 → 🆕 可不打</div></div>
+<div class="oc-tr"><div class="oc-sit">⑦ 去向</div><div class="ac-now" data-l="👀 評估：">穩定＋（IUP 或已會診安排追蹤）</div><div class="yes" data-l="✋ 做：">回家，交代：每小時濕透 &gt; 1 片持續 6 h、腹痛加劇、頭暈、發燒就回來</div></div>
+</div>
 
 <div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">腦中只有一件事：是不是 ectopic？</span><small>90% 有腹痛、70% 有 4–12 週 amenorrhea，但 <b>15% 沒有 missed menses</b>；不痛、出血很多、PE 正常都<b>不能排除</b></small></div></div>
 <div class="oc-rx">
@@ -102,6 +133,16 @@ cssclasses:
 
 <div class="oncall">
 <div class="oc-start">懷孕後半陰道出血：abruptio placentae、placenta previa、vasa previa 都可以大出血</div>
+<div class="oc-time">
+<div class="oc-tt">🧭 一步步：懷孕 ≥ 20 週陰道出血</div>
+<div class="oc-tr oc-th"><div>步驟</div><div>👀 評估什麼</div><div>✋ 做什麼</div></div>
+<div class="oc-tr"><div class="oc-sit">① 先看</div><div class="ac-now" data-l="👀 評估：">Vital signs、出血量、<b>子宮硬不硬、痛不痛</b>、宮縮、胎動</div><div class="yes" data-l="✋ 做：">2 條 large-bore IV、CBC、PT/aPTT、<b>fibrinogen</b>、type &amp; cross、左側躺｜<b>call 婦產科（每一位）</b></div></div>
+<div class="oc-tr"><div class="oc-sit">② 忍住</div><div class="ac-now" data-l="👀 評估：">—</div><div class="yes" data-l="✋ 做："><b>超音波前不內診、不放 speculum</b></div></div>
+<div class="oc-tr"><div class="oc-sit">③ 胎兒</div><div class="ac-now" data-l="👀 評估："><b>胎心音</b>（120–160）、cardiotocography</div><div class="yes" data-l="✋ 做：">Tracing 異常 → 催婦產科</div></div>
+<div class="oc-tr"><div class="oc-sit">④ 超音波</div><div class="ac-now" data-l="👀 評估："><b>胎盤位置</b></div><div class="yes" data-l="✋ 做：">蓋住 os → previa｜US 正常<b>不能排除 abruption</b></div></div>
+<div class="oc-tr"><div class="oc-sit">⑤ 臨床判斷</div><div class="ac-now" data-l="👀 評估：">痛＋子宮硬 → <b>abruption</b>｜不痛＋鮮紅 → <b>previa</b>｜破水瞬間出血＋胎心音掉 → <b>vasa previa</b></div><div class="yes" data-l="✋ 做：">輸血、矯正 DIC、準備生產｜Rh(−) → RhIG</div></div>
+<div class="oc-tr"><div class="oc-sit">⑥ 去向</div><div class="ac-now" data-l="👀 評估：">—</div><div class="yes" data-l="✋ 做：">全部住院或留產房觀察</div></div>
+</div>
 
 <div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">手先不要伸進去</span><small><b>超音波確認胎盤位置前，不做 digital exam，也不放 speculum</b></small></div></div>
 <div class="oc-rx">
@@ -125,6 +166,16 @@ cssclasses:
 
 <div class="oncall">
 <div class="oc-start">≥ 20 週或產後：BP ≥ 140/90，或頭痛、視力模糊、RUQ／epigastric pain、喘、抽搐</div>
+<div class="oc-time">
+<div class="oc-tt">🧭 一步步：≥ 20 週到產後的高血壓、頭痛、抽搐</div>
+<div class="oc-tr oc-th"><div>步驟</div><div>👀 評估什麼</div><div>✋ 做什麼</div></div>
+<div class="oc-tr"><div class="oc-sit">① 量 BP</div><div class="ac-now" data-l="👀 評估："><b>≥ 140/90</b>？<b>≥ 160/110</b>？（幾分鐘後再量一次）</div><div class="yes" data-l="✋ 做：">正在抽或剛抽完 → <b>直接給 MgSO4</b>，不等檢查</div></div>
+<div class="oc-tr"><div class="oc-sit">② 問與查</div><div class="ac-now" data-l="👀 評估：">頭痛、<b>視覺異常</b>、<b>RUQ 或 epigastric pain</b>、喘｜反射亢進、clonus、水腫、肺部 rales</div><div class="yes" data-l="✋ 做：">—</div></div>
+<div class="oc-tr"><div class="oc-sit">③ 開</div><div class="ac-now" data-l="👀 評估：">CBC＋smear、Cr、<b>AST/ALT、LDH、bilirubin</b>、PT/aPTT、U/A 或 urine protein/creatinine ratio｜<b>胎心音</b></div><div class="yes" data-l="✋ 做：">—</div></div>
+<div class="oc-tr"><div class="oc-sit">④ 判讀</div><div class="ac-now" data-l="👀 評估：">有沒有 severe features（下方 6 格）或 HELLP</div><div class="yes" data-l="✋ 做：">有 → <b>MgSO4 4–6 g IV 滴 20–30 分鐘 → 2 g/h</b>＋<b>call 婦產科</b>｜BP ≥ 160/110 → labetalol 20 mg IV、hydralazine 5 mg IV 或 nifedipine 10 mg PO</div></div>
+<div class="oc-tr"><div class="oc-sit">⑤ 給了 Mg 之後</div><div class="ac-now" data-l="👀 評估：">每小時 <b>patellar reflex、呼吸速率、尿量</b></div><div class="yes" data-l="✋ 做：">反射消失或呼吸變慢 → 停 Mg、calcium gluconate 1 g IV</div></div>
+<div class="oc-tr"><div class="oc-sit">⑥ 去向</div><div class="ac-now" data-l="👀 評估：">有 severe features、HELLP、eclampsia？</div><div class="yes" data-l="✋ 做：">有 → 住院｜沒有 → 會診後可門診密切追蹤，給回診警訊</div></div>
+</div>
 
 <div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">是不是 preeclampsia？有沒有 severe features？</span><small>定義：≥ 20 週新發生 BP ≥ 140/90（間隔 4 h 兩次）＋<b>proteinuria 或任一器官受損</b>；<b>沒有蛋白尿也可以診斷</b></small></div></div>
 <div class="oc-check">
@@ -158,6 +209,13 @@ cssclasses:
 ### B-3. 破水、早產、產後發燒、產後喘
 
 <div class="oncall">
+<div class="oc-time">
+<div class="oc-tt">🧭 一步步：破水、產後發燒、產後喘</div>
+<div class="oc-tr oc-th"><div>步驟</div><div>👀 評估什麼</div><div>✋ 做什麼</div></div>
+<div class="oc-tr"><div class="oc-sit">「水流出來了」</div><div class="ac-now" data-l="👀 評估：">胎心音、宮縮、<b>體溫</b>｜sterile speculum 看 pooling、nitrazine、ferning</div><div class="yes" data-l="✋ 做："><b>不做 digital exam</b>｜call 婦產科（steroid、抗生素由婦產科決定）</div></div>
+<div class="oc-tr"><div class="oc-sit">產後發燒</div><div class="ac-now" data-l="👀 評估："><b>Lochia 有沒有惡臭、子宮壓痛</b>｜乳房、傷口、腰、小腿、肺</div><div class="yes" data-l="✋ 做：">CBC、U/A、B/C｜當 endometritis：clindamycin＋gentamicin，住院</div></div>
+<div class="oc-tr"><div class="oc-sit">懷孕末期或產後喘</div><div class="ac-now" data-l="👀 評估：">SpO2、BP、rales、JVD、水腫、單側腳腫</div><div class="yes" data-l="✋ 做：">ECG、CXR、<b>echo</b>｜BP 很高 → preeclampsia 肺水腫｜懷疑 PE → 見 G</div></div>
+</div>
 <div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">「水流出來了」：premature rupture of membranes</span><small>未滿 37 週叫 preterm PROM；破水後 50% 在 5 小時內、95% 在 28 小時內生</small></div></div>
 <div class="oc-split">
 <div class="oc-box b"><span class="oc-ans">怎麼確認</span><br/><b>Sterile speculum</b>（<b>不抹 lubricant</b>），請病人咳嗽或 Valsalva 看有沒有 pooling<br/><b>Nitrazine paper 變藍</b>（羊水 pH 7.0–7.4；陰道 4.5–5.5）；偽陽性：血、精液、BV、trichomonas、lubricant<br/><b>Ferning</b>：抹片乾了看羊齒狀結晶（取陰道壁或 posterior fornix，不取 cervical mucus）<br/>順便採 chlamydia、gonorrhea、<b>GBS</b></div>
@@ -183,6 +241,16 @@ cssclasses:
 
 <div class="oncall">
 <div class="oc-start">陣痛的孕婦衝進急診，或在外面生完大出血送來</div>
+<div class="oc-time">
+<div class="oc-tt">🧭 一步步：急產與產後大出血</div>
+<div class="oc-tr oc-th"><div>步驟</div><div>👀 評估什麼</div><div>✋ 做什麼</div></div>
+<div class="oc-tr"><div class="oc-sit">① 來得及嗎</div><div class="ac-now" data-l="👀 評估：">有出血 → 先超音波｜沒出血 → 內診：<b>cervix 開幾公分、宮縮時看得到胎頭嗎</b></div><div class="yes" data-l="✋ 做：">全開或 crowning → <b>就地接生</b>：call 婦產科＋小兒科、delivery kit、infant warmer、IV、備 oxytocin｜來得及 → 左側躺、送產房</div></div>
+<div class="oc-tr"><div class="oc-sit">② 接生</div><div class="ac-now" data-l="👀 評估：">照下方 7 步</div><div class="yes" data-l="✋ 做：">控制胎頭 → 摸脖子 → 前肩 → 後肩 → 擦乾保暖 → 等胎盤 → 子宮按摩＋oxytocin</div></div>
+<div class="oc-tr"><div class="oc-sit">③ 卡住</div><div class="ac-now" data-l="👀 評估：">頭出來又縮回去（turtle sign）｜摸到會跳的臍帶</div><div class="yes" data-l="✋ 做：">Shoulder dystocia → <b>McRoberts＋suprapubic pressure</b>｜cord prolapse → 手把胎頭往上頂、送開刀房</div></div>
+<div class="oc-tr"><div class="oc-sit">④ 生完</div><div class="ac-now" data-l="👀 評估："><b>子宮硬不硬</b>、出血量、胎盤完整嗎、有沒有裂傷</div><div class="yes" data-l="✋ 做：">子宮按摩＋<b>oxytocin 10 U IM</b></div></div>
+<div class="oc-tr"><div class="oc-sit">⑤ 出血 &gt; 500 mL</div><div class="ac-now" data-l="👀 評估：">4 個 T：<b>Tone</b>（子宮軟）、Trauma、Tissue、Thrombin</div><div class="yes" data-l="✋ 做：">Bimanual massage｜oxytocin → <b>TXA 1 g IV</b> → methylergonovine → carboprost → misoprostol｜輸血、call 婦產科</div></div>
+<div class="oc-tr"><div class="oc-sit">⑥ 孕婦 arrest</div><div class="ac-now" data-l="👀 評估：">子宮底到肚臍以上？</div><div class="yes" data-l="✋ 做："><b>子宮推向左</b>、ACLS 照常｜4 分鐘沒回來 → resuscitative hysterotomy</div></div>
+</div>
 
 <div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">來得及送產房嗎？</span><small>有出血先 US 排除 previa；沒出血才內診</small></div></div>
 <div class="oc-split">
@@ -245,6 +313,16 @@ cssclasses:
 
 <div class="oncall">
 <div class="oc-start">驗孕陰性的 abnormal uterine bleeding（先確認真的是陰道來的，不是尿道或直腸）</div>
+<div class="oc-time">
+<div class="oc-tt">🧭 一步步：沒懷孕的陰道出血</div>
+<div class="oc-tr oc-th"><div>步驟</div><div>👀 評估什麼</div><div>✋ 做什麼</div></div>
+<div class="oc-tr"><div class="oc-sit">① 先看</div><div class="ac-now" data-l="👀 評估：">Vital signs、出血量、臉色</div><div class="yes" data-l="✋ 做：">不穩 → 輸液輸血、CBC、PT/aPTT、<b>緊急會診婦產科</b></div></div>
+<div class="oc-tr"><div class="oc-sit">② 確認兩件事</div><div class="ac-now" data-l="👀 評估："><b>驗孕陰性</b>｜血是從陰道來的（不是尿道、直腸）</div><div class="yes" data-l="✋ 做：">—</div></div>
+<div class="oc-tr"><div class="oc-sit">③ 問</div><div class="ac-now" data-l="👀 評估：">年齡（<b>停經了嗎</b>）｜週期與出血量｜藥（OCP、抗凝劑、tamoxifen）｜從小容易流血或瘀青嗎｜性行為後出血、外傷</div><div class="yes" data-l="✋ 做：">停經後出血 → 一定轉診</div></div>
+<div class="oc-tr"><div class="oc-sit">④ 查與開</div><div class="ac-now" data-l="👀 評估：">內診：<b>外傷、異物、cervix 病灶</b></div><div class="yes" data-l="✋ 做：">CBC｜有線索才驗 PT/aPTT、TSH｜超音波可急做或門診做</div></div>
+<div class="oc-tr"><div class="oc-sit">⑤ 止血處方</div><div class="ac-now" data-l="👀 評估：">先看禁忌：VTE、中風、乳癌、肝病、抽菸且 &gt; 35 歲、高血壓</div><div class="yes" data-l="✋ 做：">能用 estrogen → OCP｜不能或年長 → medroxyprogesterone｜都不行 → NSAIDs、TXA</div></div>
+<div class="oc-tr"><div class="oc-sit">⑥ 去向</div><div class="ac-now" data-l="👀 評估：">穩定、Hb 可接受</div><div class="yes" data-l="✋ 做：">回家＋婦產科門診｜<b>&gt; 45 歲、停經後、或有危險因子 → 門診 endometrial biopsy</b></div></div>
+</div>
 
 <div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">穩不穩定？</span></div></div>
 <div class="oc-split">
@@ -267,6 +345,17 @@ cssclasses:
 
 <div class="oncall">
 <div class="oc-start">驗孕陰性的女性下腹／骨盆痛：婦科、腸胃、泌尿三個系統症狀重疊</div>
+<div class="oc-time">
+<div class="oc-tt">🧭 一步步：沒懷孕的下腹痛</div>
+<div class="oc-tr oc-th"><div>步驟</div><div>👀 評估什麼</div><div>✋ 做什麼</div></div>
+<div class="oc-tr"><div class="oc-sit">① 先看</div><div class="ac-now" data-l="👀 評估：">Vital signs、peritoneal sign</div><div class="yes" data-l="✋ 做：">不穩 → 輸液、bedside US、會診</div></div>
+<div class="oc-tr"><div class="oc-sit">② 驗</div><div class="ac-now" data-l="👀 評估："><b>驗孕</b>、U/A、CBC</div><div class="yes" data-l="✋ 做：">U/A 有 WBC 不要急著下 UTI</div></div>
+<div class="oc-tr"><div class="oc-sit">③ 問</div><div class="ac-now" data-l="👀 評估："><b>突然還是漸進</b>｜單側？｜噁心嘔吐｜和月經週期、性行為的關係｜分泌物、發燒｜IUD、<b>做過試管或打排卵針</b></div><div class="yes" data-l="✋ 做：">突然＋單側＋嘔吐 → torsion｜試管後 → OHSS（不做 bimanual exam）</div></div>
+<div class="oc-tr"><div class="oc-sit">④ 查</div><div class="ac-now" data-l="👀 評估：">腹部＋內診：<b>cervical motion tenderness、uterine tenderness、adnexal tenderness</b>、mass、分泌物</div><div class="yes" data-l="✋ 做：">採 GC／CT</div></div>
+<div class="oc-tr"><div class="oc-sit">⑤ 影像</div><div class="ac-now" data-l="👀 評估：">像婦科還是像腸胃泌尿</div><div class="yes" data-l="✋ 做：">婦科 → <b>超音波＋Doppler</b>｜腸胃泌尿 → CT</div></div>
+<div class="oc-tr"><div class="oc-sit">⑥ 判讀</div><div class="ac-now" data-l="👀 評估：">三個不能漏的</div><div class="yes" data-l="✋ 做："><b>懷疑 torsion → 影像陰性也會診</b>｜cyst rupture 且穩定 → 止痛、門診｜內診任一項 tenderness、沒有別的解釋 → <b>當 PID 治療</b></div></div>
+<div class="oc-tr"><div class="oc-sit">⑦ 去向</div><div class="ac-now" data-l="👀 評估：">住院條件</div><div class="yes" data-l="✋ 做：">TOA、懷孕、不能排除外科急症、很 toxic、吃不下藥 → 住院｜其餘門診治療，<b>72 h 內回診</b></div></div>
+</div>
 
 <div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">先開哪個影像？</span><small>WBC 正常不能排除任何東西；U/A 有 WBC 也可能只是旁邊在發炎，<b>不要太快下 UTI 的診斷</b></small></div></div>
 <div class="oc-split">
@@ -305,6 +394,16 @@ cssclasses:
 
 <div class="oncall">
 <div class="oc-start">Vaginal discharge、itching、odor：三大感染用 pH 和味道就能分；性活躍者一律加驗 GC／CT，育齡者驗孕</div>
+<div class="oc-time">
+<div class="oc-tt">🧭 一步步：分泌物、搔癢、外陰腫痛</div>
+<div class="oc-tr oc-th"><div>步驟</div><div>👀 評估什麼</div><div>✋ 做什麼</div></div>
+<div class="oc-tr"><div class="oc-sit">① 驗</div><div class="ac-now" data-l="👀 評估："><b>驗孕</b>；性活躍者加 GC／CT</div><div class="yes" data-l="✋ 做：">—</div></div>
+<div class="oc-tr"><div class="oc-sit">② 問</div><div class="ac-now" data-l="👀 評估：">顏色、<b>味道</b>、<b>癢不癢</b>｜痛、解尿痛｜性伴侶｜最近用抗生素、DM｜停經了嗎｜異物（tampon）</div><div class="yes" data-l="✋ 做：">—</div></div>
+<div class="oc-tr"><div class="oc-sit">③ 看與驗</div><div class="ac-now" data-l="👀 評估：">Speculum：分泌物樣子、cervix｜<b>pH</b>、whiff test、wet mount／KOH</div><div class="yes" data-l="✋ 做：">—</div></div>
+<div class="oc-tr"><div class="oc-sit">④ 判讀</div><div class="ac-now" data-l="👀 評估：">魚腥味＋pH &gt; 4.5 → <b>BV</b>｜很癢＋pH 正常 → <b>Candida</b>｜泡沫黃綠＋pH &gt; 4.5 → <b>Trichomonas</b></div><div class="yes" data-l="✋ 做：">Metronidazole 500 mg BID × 7 天｜fluconazole 150 mg 單次（孕婦只用 topical）｜metronidazole × 7 天＋伴侶一起治</div></div>
+<div class="oc-tr"><div class="oc-sit">⑤ 別漏</div><div class="ac-now" data-l="👀 評估：">下腹痛、cervical motion tenderness？</div><div class="yes" data-l="✋ 做：">有 → 當 PID，回 <b>E</b></div></div>
+<div class="oc-tr"><div class="oc-sit">⑥ 外陰</div><div class="ac-now" data-l="👀 評估：">4 或 8 點鐘方向腫塊｜成群疼痛水泡</div><div class="yes" data-l="✋ 做：">Bartholin abscess → 引流＋Word catheter｜herpes → acyclovir 或 valacyclovir</div></div>
+</div>
 <div class="oc-split three">
 <div class="oc-box b"><span class="oc-ans">Bacterial vaginosis（最常見）</span><br/><b>魚腥味</b>、稀薄灰白、不太癢<br/><b>pH &gt; 4.5</b>、whiff test（+）、clue cells<br/>→ <b>Metronidazole 500 mg PO BID ×7 天</b><br/>或 metronidazole gel 0.75% 睡前 ×5 天、clindamycin cream 2% 睡前 ×7 天<br/>伴侶不用治；孕婦有症狀同樣治</div>
 <div class="oc-box a"><span class="oc-ans">Candida</span><br/><b>很癢</b>、白色乳酪狀、沒味道<br/><b>pH 正常 4.0–4.5</b>、KOH 看到 pseudohyphae<br/>→ <b>Fluconazole 150 mg PO 單次</b>，或 topical azole 1–7 天<br/><b>孕婦：只用 topical azole ×7 天</b><br/>嚴重、復發：fluconazole 150 mg 第 1、4、7 天<br/>誘因：抗生素、DM、懷孕、OCP</div>

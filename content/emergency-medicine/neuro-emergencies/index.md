@@ -25,15 +25,35 @@ cssclasses:
 > 8. **急性無力先看呼吸**：GBS、myasthenic crisis、botulism 的死因都是 respiratory failure；==SpO2 和 ABG 是最後才變差的指標==，要看 vital capacity、single breath count、吞嚥與咳嗽
 
 > [!info] 這個專區怎麼用
-> - **值班時只看這一頁**：照「病人怎麼來」找流程，每個流程都是「先排除會死的 → 做什麼檢查 → 給什麼藥 → 誰可以回家」
+> - **值班時只看這一頁**：照「病人怎麼來」找到對應的段落
+> - 每段最上面是 **🧭 一步步** 表：由上往下照順序做，左邊是要**評估**什麼，右邊是要**做**什麼
+> - 表格下面是每一步的細節：鑑別、劑量、禁忌、誰可以回家
 > - 想知道為什麼、查完整劑量或原書圖表 → 點最下面的分篇（Tintinalli 9th ed Ch 165–172 逐章整理）
 > - 🆕＝原書（2020）之後已被新版指引更新的地方
 > - 中風、ICH、SAH 住進 ICU 之後的處置在 [[critical-care/cerebrovascular/index|重症腦血管疾病]]；SE 的完整時間軸在 [[neurology/seizure-management|癲癇發作的臨床處置]]
+
+> [!tip] 📞 會診 Neuro 或神經外科，30 秒報完
+> 1. **誰**：年齡、性別、慣用手、平常能不能自己走（baseline）
+> 2. **什麼時候**：last known well 幾點幾分、到院幾點
+> 3. **現在怎樣**：GCS、瞳孔、NIHSS 或主要缺損（例：右側 0 分、aphasia、gaze 偏左）
+> 4. **做了什麼**：F/S、BP、CT／CTA 結果
+> 5. **會影響決定的事**：抗凝劑與最後服藥時間、INR、platelet、近期手術或出血
+> 6. **你要對方做什麼**：評估溶栓或取栓、手術、收住院
 
 ## 🚪 第一步：每個神經科病人都先過這一關
 
 <div class="oncall">
 <div class="oc-start">頭痛、手腳無力、臉歪嘴斜、講話不清、意識改變、頭暈、走路不穩、抽搐</div>
+<div class="oc-time">
+<div class="oc-tt">🧭 一步步：每個神經科病人的前 10 分鐘</div>
+<div class="oc-tr oc-th"><div>步驟</div><div>👀 評估什麼</div><div>✋ 做什麼</div></div>
+<div class="oc-tr"><div class="oc-sit">① 0–2 分鐘：看一眼</div><div class="ac-now" data-l="👀 評估：">叫得醒嗎、呼吸、SpO2、<b>是不是正在抽</b></div><div class="yes" data-l="✋ 做：">不穩或 GCS ≤ 8 → 急救室、monitor、IV、準備 airway｜正在抽 → 計時，跳到 <b>F</b></div></div>
+<div class="oc-tr"><div class="oc-sit">② 2–3 分鐘：F/S</div><div class="ac-now" data-l="👀 評估："><b>每一個</b>神經學症狀都驗</div><div class="yes" data-l="✋ 做：">&lt; 60 → <b>D50W 50 mL IV</b>（酗酒、營養差先 thiamine 100 mg IV）</div></div>
+<div class="oc-tr"><div class="oc-sit">③ 3–5 分鐘：問三題</div><div class="ac-now" data-l="👀 評估："><b>幾點幾分還正常</b>（LKW）｜<b>怎麼開始的</b>（秒、小時、天）｜<b>吃什麼藥</b>（抗凝劑、降血糖藥、ASM）</div><div class="yes" data-l="✋ 做：">突然的 focal deficit＋LKW &lt; 24 h → <b>現在就啟動 CVA 流程（B）</b>，後面步驟邊走邊做</div></div>
+<div class="oc-tr"><div class="oc-sit">④ 5–8 分鐘：2 分鐘神經學檢查</div><div class="ac-now" data-l="👀 評估：">意識與語言 → 視野與眼球 → 臉 → 四肢 drift → 感覺 → finger-nose → <b>站起來走</b>｜回答兩件事：<b>有沒有 focal sign、兩邊對不對稱</b></div><div class="yes" data-l="✋ 做：">記下 GCS、瞳孔、四肢肌力（stroke 記 NIHSS）；之後每次變化都和這次比</div></div>
+<div class="oc-tr"><div class="oc-sit">⑤ 分流</div><div class="ac-now" data-l="👀 評估：">依主訴與 focal sign</div><div class="yes" data-l="✋ 做：">Focal → <b>B</b>｜意識不對 → <b>C</b>｜頭痛 → <b>A</b>｜頭暈 → <b>D</b>｜走不穩 → <b>E</b>｜抽搐 → <b>F</b>｜兩側無力、臉癱 → <b>G</b></div></div>
+<div class="oc-tr"><div class="oc-sit">⑥ 每個人離開前</div><div class="ac-now" data-l="👀 評估："><b>能走嗎、能吞嗎、有人陪嗎</b></div><div class="yes" data-l="✋ 做：">三個都可以才談出院；寫下回診警訊</div></div>
+</div>
 
 <div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">ABC＋F/S＋vital signs</span><small>Hypoglycemia 可以表現成 hemiparesis、aphasia、coma、seizure，全部都可逆</small></div></div>
 <div class="oc-split">
@@ -55,6 +75,16 @@ cssclasses:
 
 <div class="oncall">
 <div class="oc-start">主訴頭痛。目標不是診斷哪一種 migraine，而是<b>不要漏掉會死、會瞎、會癱的頭痛</b></div>
+<div class="oc-time">
+<div class="oc-tt">🧭 一步步：頭痛</div>
+<div class="oc-tr oc-th"><div>步驟</div><div>👀 評估什麼</div><div>✋ 做什麼</div></div>
+<div class="oc-tr"><div class="oc-sit">① 先看</div><div class="ac-now" data-l="👀 評估：">Vital signs、意識、<b>發燒＋頸部僵硬</b>、focal sign</div><div class="yes" data-l="✋ 做：">發燒＋頸僵或意識差 → B/C 後<b>立刻抗生素</b>，再排 CT、LP｜focal sign → CT</div></div>
+<div class="oc-tr"><div class="oc-sit">② 問 6 題</div><div class="ac-now" data-l="👀 評估："><b>多快到最痛</b>（1 分鐘內？）｜<b>做什麼時發生</b>（用力、性行為、外傷）｜<b>和以前的頭痛一樣嗎</b>｜&gt; 50 歲、免疫低下、癌症、懷孕或產後、抗凝劑？｜發燒、視力變化、頸痛、抽搐、暈倒？｜同住的人也痛嗎？</div><div class="yes" data-l="✋ 做：">任何一題「是」＝ red flag → 步驟 ④</div></div>
+<div class="oc-tr"><div class="oc-sit">③ 查</div><div class="ac-now" data-l="👀 評估：">神經學檢查＋<b>眼底</b>（papilledema）＋頸部活動＋顳動脈壓痛＋眼睛（紅、瞳孔）＋<b>走路</b></div><div class="yes" data-l="✋ 做：">任何異常 → 步驟 ④</div></div>
+<div class="oc-tr"><div class="oc-sit">④ 有 red flag：選檢查</div><div class="ac-now" data-l="👀 評估：">對照下方「不能漏的頭痛」</div><div class="yes" data-l="✋ 做：">Thunderclap → <b>CT</b>（&gt; 6 h 陰性再 LP 或 CTA）｜頸痛、Horner → CTA neck｜產後、OCP → CTV／MRV｜&gt; 50 歲顳側痛 → ESR、CRP＋prednisone｜紅眼 → 眼壓｜多人同時 → COHb</div></div>
+<div class="oc-tr"><div class="oc-sit">⑤ 沒有 red flag：止痛</div><div class="ac-now" data-l="👀 評估：">確認是 primary headache 的型態</div><div class="yes" data-l="✋ 做："><b>N/S＋metoclopramide 10 mg IV＋ketorolac</b> → 30–60 分鐘再評估 → 不夠再加（見下方）｜<b>不用 opioid</b></div></div>
+<div class="oc-tr"><div class="oc-sit">⑥ 去向</div><div class="ac-now" data-l="👀 評估：">痛明顯改善？神經學正常？能走能吃？</div><div class="yes" data-l="✋ 做：">都是 → 出院前 dexamethasone 10 mg IV、給回診警訊｜否 → 留觀或會診，回頭重想 red flag</div></div>
+</div>
 
 <div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">有沒有 red flag？</span><small>有任何一項 → 需要影像或 LP，不能只止痛</small></div></div>
 <div class="oc-check">
@@ -94,6 +124,17 @@ cssclasses:
 
 <div class="oncall">
 <div class="oc-start">突然臉歪、單側無力或麻、講不出話或聽不懂、視野缺損、複視、走路偏一邊</div>
+<div class="oc-time">
+<div class="oc-tt">🧭 一步步：Stroke code（目標：20 分鐘內 CT、60 分鐘內溶栓）</div>
+<div class="oc-tr oc-th"><div>步驟</div><div>👀 評估什麼</div><div>✋ 做什麼</div></div>
+<div class="oc-tr"><div class="oc-sit">① 0–5 分鐘</div><div class="ac-now" data-l="👀 評估：">ABC、<b>F/S</b>、<b>LKW</b>、抗凝劑種類與<b>最後服藥時間</b></div><div class="yes" data-l="✋ 做："><b>啟動 CVA 6 或 24、call Neuro 總醫師</b>｜IV、monitor、NPO</div></div>
+<div class="oc-tr"><div class="oc-sit">② 5–10 分鐘</div><div class="ac-now" data-l="👀 評估："><b>NIHSS</b>（至少：意識、gaze、視野、臉、手腳、語言、neglect）｜<b>BP</b></div><div class="yes" data-l="✋ 做：">抽血（CBC、PT/aPTT、BUN/Cr、電解質、troponin）＋ECG，<b>不等報告</b>就去照 CT</div></div>
+<div class="oc-tr"><div class="oc-sit">③ ≤ 20 分鐘：CT</div><div class="ac-now" data-l="👀 評估：">Noncontrast CT 只回答一件事：<b>有沒有出血</b></div><div class="yes" data-l="✋ 做：">NIHSS ≥ 6 或有皮質症狀 → <b>同時做 CTA</b>｜LKW 6–24 h → 加 perfusion 或 MRI</div></div>
+<div class="oc-tr"><div class="oc-sit">④ 沒有出血</div><div class="ac-now" data-l="👀 評估：">LKW ≤ 4.5 h？<b>Disabling</b>？逐條看禁忌｜BP &lt; 185/110？｜CTA 有大血管阻塞？</div><div class="yes" data-l="✋ 做：">BP 高 → labetalol 10–20 mg IV 或 nicardipine → <b>溶栓</b>（Neuro 決定）｜大血管阻塞 → <b>取栓</b>｜都不做 → aspirin；BP &lt; 220/120 不降</div></div>
+<div class="oc-tr"><div class="oc-sit">⑤ 是 ICH</div><div class="ac-now" data-l="👀 評估：">抗凝劑？血腫位置與大小、IVH、hydrocephalus、GCS</div><div class="yes" data-l="✋ 做："><b>反轉抗凝劑</b>＋<b>SBP 降到 140（130–150）</b>＋<b>call 神經外科</b>｜床頭 30°</div></div>
+<div class="oc-tr"><div class="oc-sit">⑥ 是 SAH</div><div class="ac-now" data-l="👀 評估：">GCS、有沒有 motor deficit（分級）</div><div class="yes" data-l="✋ 做："><b>CTA＋call 神經外科</b>｜SBP &lt; 160、止痛止吐｜nimodipine 60 mg q4h</div></div>
+<div class="oc-tr"><div class="oc-sit">⑦ 去向</div><div class="ac-now" data-l="👀 評估：">—</div><div class="yes" data-l="✋ 做：">全部住院（stroke unit 或 ICU）｜症狀已完全恢復的 TIA 見本段最下方</div></div>
+</div>
 
 <div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">前 10 分鐘：四件事同時做</span><small>院內流程：確認啟動 <b>CVA 6 或 24</b> → call 當班 <b>Neuro 總醫師</b></small></div></div>
 <div class="oc-rx">
@@ -149,6 +190,17 @@ cssclasses:
 
 <div class="oncall">
 <div class="oc-start">家屬說「怪怪的」、嗜睡、亂講話、躁動，或叫不醒</div>
+<div class="oc-time">
+<div class="oc-tt">🧭 一步步：意識改變與昏迷</div>
+<div class="oc-tr oc-th"><div>步驟</div><div>👀 評估什麼</div><div>✋ 做什麼</div></div>
+<div class="oc-tr"><div class="oc-sit">① 先救</div><div class="ac-now" data-l="👀 評估：">ABC、<b>F/S</b>、SpO2、體溫、<b>瞳孔</b>、呼吸速率</div><div class="yes" data-l="✋ 做：">低血糖 → D50W｜呼吸慢＋瞳孔小 → <b>naloxone 0.4–2 mg IV</b>｜酗酒、營養差 → thiamine｜GCS ≤ 8 → 保護 airway</div></div>
+<div class="oc-tr"><div class="oc-sit">② 是哪一種</div><div class="ac-now" data-l="👀 評估：">叫不醒 → <b>coma</b>｜醒著但急性、時好時壞、<b>注意力差</b>（月份倒唸）→ <b>delirium</b></div><div class="yes" data-l="✋ 做：">兩者都當內科急症，往下查原因</div></div>
+<div class="oc-tr"><div class="oc-sit">③ 問家屬</div><div class="ac-now" data-l="👀 評估：">平常什麼樣（baseline）｜多快變的｜<b>藥袋</b>（新藥、anticholinergic、BZD、opioid、降血糖藥）｜酒｜跌倒外傷｜發燒｜吃喝、大小便</div><div class="yes" data-l="✋ 做：">懷疑藥物 → 先停</div></div>
+<div class="oc-tr"><div class="oc-sit">④ 查</div><div class="ac-now" data-l="👀 評估："><b>對稱嗎、瞳孔對光有反應嗎</b>｜頸部僵硬｜asterixis、myoclonus｜頭部外傷｜皮膚（針孔、黃疸、紫斑）｜<b>膀胱脹不脹</b></div><div class="yes" data-l="✋ 做："><b>不對稱或瞳孔異常 → 立刻 CT</b>、床頭 30°、call 神經外科</div></div>
+<div class="oc-tr"><div class="oc-sit">⑤ 開</div><div class="ac-now" data-l="👀 評估：">CBC、Na、K、Ca、Mg、BUN/Cr、glucose、LFT、<b>ammonia</b>、VBG、lactate、U/A、CXR、ECG｜視情況 tox、ethanol、TSH、troponin</div><div class="yes" data-l="✋ 做："><b>CT</b>：focal sign、外傷、抗凝劑、原因不明｜<b>LP</b>：發燒找不到 source（先給 ceftriaxone＋vancomycin＋acyclovir）｜<b>EEG</b>：抽完 30 分鐘沒醒</div></div>
+<div class="oc-tr"><div class="oc-sit">⑥ 治療</div><div class="ac-now" data-l="👀 評估：">原因是什麼？躁動到危險嗎？</div><div class="yes" data-l="✋ 做：">治療原因｜躁動：haloperidol（老人 1–2 mg）；<b>老人避免 BZD</b></div></div>
+<div class="oc-tr"><div class="oc-sit">⑦ 去向</div><div class="ac-now" data-l="👀 評估：">原因明確、已矯正、有人照顧？</div><div class="yes" data-l="✋ 做：">是（例：insulin 低血糖）→ 可出院｜其餘住院</div></div>
+</div>
 
 <div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">先分：delirium、dementia、psychiatric，還是 coma？</span><small><b>急性＋波動＋注意力差 ＝ delirium ＝ 有內科急症，直到證明不是</b></small></div></div>
 <div class="oc-split three">
@@ -188,6 +240,16 @@ cssclasses:
 
 <div class="oncall">
 <div class="oc-start">主訴「暈」。<b>不要用病人形容的感覺分類</b>，用 timing（多久）和 trigger（什麼引起）</div>
+<div class="oc-time">
+<div class="oc-tt">🧭 一步步：頭暈</div>
+<div class="oc-tr oc-th"><div>步驟</div><div>👀 評估什麼</div><div>✋ 做什麼</div></div>
+<div class="oc-tr"><div class="oc-sit">① 排除不是前庭的暈</div><div class="ac-now" data-l="👀 評估：">Vital signs（含<b>姿勢性血壓</b>）、<b>F/S、ECG</b>、Hb</div><div class="yes" data-l="✋ 做：">胸痛、心悸、黑便、syncope → 走心臟或出血的流程</div></div>
+<div class="oc-tr"><div class="oc-sit">② 三個 red flag</div><div class="ac-now" data-l="👀 評估："><b>Focal sign</b>（複視、dysarthria、臉麻、dysmetria）｜<b>劇烈頭痛或頸痛</b>｜<b>自己站不住</b></div><div class="yes" data-l="✋ 做：">有任何一項 → 當 stroke：CTA 或 MRI、會診 Neuro；<b>不必再做 HINTS</b></div></div>
+<div class="oc-tr"><div class="oc-sit">③ 問 timing 與 trigger</div><div class="ac-now" data-l="👀 評估："><b>不動的時候還暈嗎？一次多久？什麼引起？</b></div><div class="yes" data-l="✋ 做：">短暫、姿勢誘發 ／ 持續幾小時到幾天 ／ 自己發作、來時已好</div></div>
+<div class="oc-tr"><div class="oc-sit">④ 看眼睛</div><div class="ac-now" data-l="👀 評估：">看正前方、看左、看右：<b>靜止時有沒有 nystagmus</b></div><div class="yes" data-l="✋ 做：">沒有＋短暫姿勢性 → <b>Dix-Hallpike</b>｜有＋持續 → <b>HINTS plus</b>（兩個檢查不會用在同一個人）</div></div>
+<div class="oc-tr"><div class="oc-sit">⑤ 判讀與治療</div><div class="ac-now" data-l="👀 評估：">Dix-Hallpike 陽性？｜HINTS plus 四項全部 peripheral？</div><div class="yes" data-l="✋ 做：">陽性 → <b>Epley</b>｜全 peripheral → 止暈止吐 ≤ 3 天｜<b>任何一項 central → 住院</b>、MRI＋血管影像</div></div>
+<div class="oc-tr"><div class="oc-sit">⑥ 出院前</div><div class="ac-now" data-l="👀 評估："><b>請病人下床走給你看</b></div><div class="yes" data-l="✋ 做：">走不了 → 不回家</div></div>
+</div>
 
 <div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">先排除不是前庭問題的「暈」</span></div></div>
 <div class="oc-box a">Vital signs（含姿勢性血壓）、<b>F/S</b>、<b>ECG</b>、Hb、電解質｜胸痛、心悸、黑便、syncope → 走心臟或出血那條路｜新加的降壓藥、鎮靜藥｜冬天、熱水器 → CO</div>
@@ -224,6 +286,16 @@ cssclasses:
 
 <div class="oncall">
 <div class="oc-start">「走路歪一邊」「站不穩」「腳沒力走不動」。先確定不是 weakness、不是 vertigo</div>
+<div class="oc-time">
+<div class="oc-tt">🧭 一步步：走路不穩</div>
+<div class="oc-tr oc-th"><div>步驟</div><div>👀 評估什麼</div><div>✋ 做什麼</div></div>
+<div class="oc-tr"><div class="oc-sit">① 先看</div><div class="ac-now" data-l="👀 評估：">Vital signs、<b>姿勢性血壓</b>、<b>F/S</b></div><div class="yes" data-l="✋ 做：">脫水、低血糖先矯正再評估</div></div>
+<div class="oc-tr"><div class="oc-sit">② 確認是 ataxia</div><div class="ac-now" data-l="👀 評估：">肌力正常嗎（不是 weakness）？有 vertigo 嗎？</div><div class="yes" data-l="✋ 做：">無力 → <b>G</b>｜天旋地轉 → <b>D</b></div></div>
+<div class="oc-tr"><div class="oc-sit">③ 問</div><div class="ac-now" data-l="👀 評估：">多快發生｜<b>頭痛、嘔吐、嗜睡</b>｜酒｜藥（phenytoin、carbamazepine、lithium、BZD）｜<b>大小便</b>｜暗處更差嗎</div><div class="yes" data-l="✋ 做：">急性＋頭痛嘔吐嗜睡 → <b>立刻 CT</b>（cerebellar hemorrhage）</div></div>
+<div class="oc-tr"><div class="oc-sit">④ 查</div><div class="ac-now" data-l="👀 評估：">坐得住嗎｜<b>Romberg</b>｜finger-nose、heel-shin｜nystagmus、dysarthria｜<b>反射</b>｜位置覺與震動覺、sensory level｜tandem gait</div><div class="yes" data-l="✋ 做：">睜眼就不穩＋dysmetria → cerebellar｜閉眼才倒＋位置覺差 → sensory</div></div>
+<div class="oc-tr"><div class="oc-sit">⑤ 開</div><div class="ac-now" data-l="👀 評估：">Na、glucose、ethanol、藥物濃度</div><div class="yes" data-l="✋ 做：">急性 cerebellar → CT → <b>MRI DWI＋CTA</b>｜areflexia → 想 GBS、Miller Fisher｜hyperreflexia 或 sensory level → <b>MRI spine</b>｜酗酒、營養差 → <b>thiamine</b></div></div>
+<div class="oc-tr"><div class="oc-sit">⑥ 去向</div><div class="ac-now" data-l="👀 評估：">能自己安全走嗎？原因找到了嗎？</div><div class="yes" data-l="✋ 做：">急性原因不明、小腦病灶、走不了 → 住院</div></div>
+</div>
 
 <div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">Cerebellar（motor）還是 sensory ataxia？</span><small><b>Romberg</b>：睜眼站得住、閉眼就倒 → sensory（proprioception）；睜眼就站不穩 → cerebellar</small></div></div>
 <div class="oc-split">
@@ -244,6 +316,17 @@ cssclasses:
 
 <div class="oncall">
 <div class="oc-start">「在抽」或「剛剛抽過」</div>
+<div class="oc-time">
+<div class="oc-tt">🧭 一步步：抽搐</div>
+<div class="oc-tr oc-th"><div>步驟</div><div>👀 評估什麼</div><div>✋ 做什麼</div></div>
+<div class="oc-tr"><div class="oc-sit">① 正在抽</div><div class="ac-now" data-l="👀 評估："><b>計時</b>、airway、SpO2、<b>F/S</b></div><div class="yes" data-l="✋ 做：">側躺、給氧、抽吸備著、IV｜<b>未滿 5 分鐘不給藥</b></div></div>
+<div class="oc-tr"><div class="oc-sit">② 滿 5 分鐘</div><div class="ac-now" data-l="👀 評估：">—</div><div class="yes" data-l="✋ 做："><b>Lorazepam 0.1 mg/kg IV（一次最多 4 mg）</b>，5–10 分鐘後可再一次｜沒有 IV → midazolam 10 mg IM</div></div>
+<div class="oc-tr"><div class="oc-sit">③ 還在抽（20 分鐘內）</div><div class="ac-now" data-l="👀 評估：">同時找原因：F/S、Na、<b>懷孕</b>、INH、酒精戒斷、發燒</div><div class="yes" data-l="✋ 做："><b>第二線三選一</b>：levetiracetam 60 mg/kg、valproate 40 mg/kg、phenytoin 20 mg/kg｜≥ 20 週到產後 → <b>MgSO4</b></div></div>
+<div class="oc-tr"><div class="oc-sit">④ 兩種藥都無效</div><div class="ac-now" data-l="👀 評估：">—</div><div class="yes" data-l="✋ 做："><b>插管</b>＋propofol 或 midazolam 輸注、ICU、EEG</div></div>
+<div class="oc-tr"><div class="oc-sit">⑤ 抽完了</div><div class="ac-now" data-l="👀 評估：">真的是 seizure 嗎（postictal、舌頭側邊咬傷、想不起來）｜第一次嗎｜<b>受傷</b>（頭、舌、肩）</div><div class="yes" data-l="✋ 做：">已知 epilepsy：F/S＋ASM 濃度｜第一次：Na、Ca、Mg、BUN/Cr、lactate、<b>驗孕</b>、ECG、tox＋<b>CT</b>；發燒或免疫低下加 LP</div></div>
+<div class="oc-tr"><div class="oc-sit">⑥ 每 15–30 分鐘再看</div><div class="ac-now" data-l="👀 評估：">醒了嗎？回到 baseline 了嗎？</div><div class="yes" data-l="✋ 做："><b>30 分鐘沒醒</b> → 重驗 F/S、CT、<b>EEG</b>（nonconvulsive status）</div></div>
+<div class="oc-tr"><div class="oc-sit">⑦ 去向</div><div class="ac-now" data-l="👀 評估：">回到 baseline、檢查正常、有人陪？</div><div class="yes" data-l="✋ 做：">是 → 回家，交代不開車、不游泳、不爬高｜否 → 住院</div></div>
+</div>
 
 <div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">還在抽嗎？</span><small>多數 seizure 1–2 分鐘自己停，<b>不需要給藥</b>：側躺、防跌、抽吸備著、給氧、驗 F/S、計時</small></div></div>
 <div class="oc-rx">
@@ -268,6 +351,17 @@ cssclasses:
 
 <div class="oncall">
 <div class="oc-start">「兩隻腳沒力」「越來越走不動」「臉歪但手腳正常」「手麻」</div>
+<div class="oc-time">
+<div class="oc-tt">🧭 一步步：急性無力、臉癱</div>
+<div class="oc-tr oc-th"><div>步驟</div><div>👀 評估什麼</div><div>✋ 做什麼</div></div>
+<div class="oc-tr"><div class="oc-sit">① 呼吸先</div><div class="ac-now" data-l="👀 評估：">講話能不能<b>一口氣數到 20</b>｜吞口水會嗆嗎｜咳嗽有力嗎｜能抬頭嗎｜SpO2（最後才掉）</div><div class="yes" data-l="✋ 做：">數不到 15–20、bulbar 症狀 → monitor、量 vital capacity、<b>ICU、準備插管</b>（不用 succinylcholine）</div></div>
+<div class="oc-tr"><div class="oc-sit">② 定位 4 問</div><div class="ac-now" data-l="👀 評估："><b>半側還是兩側</b>｜<b>反射</b>（亢進、消失、正常）｜<b>感覺</b>（有 sensory level 嗎）｜<b>大小便</b></div><div class="yes" data-l="✋ 做：">半側 → <b>B</b>｜sensory level、尿滯留、hyperreflexia → <b>急做 MRI spine</b>｜areflexia → GBS｜反射與感覺正常 → NMJ、muscle</div></div>
+<div class="oc-tr"><div class="oc-sit">③ 問</div><div class="ac-now" data-l="👀 評估：">幾天內進展｜<b>由下往上還是由上往下</b>｜前幾週感染或腹瀉｜複視、吞嚥｜越用越沒力｜食物（自製罐頭）｜新的藥</div><div class="yes" data-l="✋ 做：">上升＋areflexia → GBS｜下降＋瞳孔大 → botulism｜fatigable＋瞳孔正常 → MG</div></div>
+<div class="oc-tr"><div class="oc-sit">④ 開</div><div class="ac-now" data-l="👀 評估："><b>K</b>、Ca、Mg、glucose、CK、ECG、VBG</div><div class="yes" data-l="✋ 做：">K 低 → 補 K（hypokalemic periodic paralysis）｜懷疑 GBS → LP｜懷疑 cord → MRI</div></div>
+<div class="oc-tr"><div class="oc-sit">⑤ 治療</div><div class="ac-now" data-l="👀 評估：">—</div><div class="yes" data-l="✋ 做：">GBS、MG crisis → <b>IVIG 或 plasma exchange</b>，會診 Neuro｜botulism → 通報、antitoxin</div></div>
+<div class="oc-tr"><div class="oc-sit">⑥ 只有臉癱</div><div class="ac-now" data-l="👀 評估："><b>額頭</b>皺得起來嗎｜<b>眼球能外展</b>嗎｜<b>耳朵</b>有水泡嗎｜手腳正常嗎</div><div class="yes" data-l="✋ 做：">額頭也癱、其他正常 → Bell's palsy：prednisolone＋<b>護眼</b>｜額頭正常或眼球不能外展 → 當 stroke 做影像</div></div>
+<div class="oc-tr"><div class="oc-sit">⑦ 去向</div><div class="ac-now" data-l="👀 評估：">進行性、兩側、bulbar、呼吸、尿滯留？</div><div class="yes" data-l="✋ 做：">有任何一項 → 住院｜單一神經壓迫、Bell's palsy → 回家、門診</div></div>
+</div>
 
 <div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">先定位：病灶在哪一層？</span></div></div>
 <div class="oc-check">
