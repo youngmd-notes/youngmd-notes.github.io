@@ -78,6 +78,7 @@ cssclasses:
 ## 相關筆記
 
 - [[emergency-medicine/obgyn-emergencies/index|婦產科急診]]
+- [[emergency-medicine/neuro-emergencies/index|神經科急診]]
 - [[emergency-medicine/poisoning-general-management|中毒病人的一般處置]]
 - [[cardiology/resuscitation-aha-2025/index|CPR／ACLS 2025]]
 - [[cardiology/acs-esc-2023/index|ACS（ESC 2023）]]

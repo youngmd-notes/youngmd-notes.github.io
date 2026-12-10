@@ -140,6 +140,7 @@ cssclasses:
 
 ## 相關筆記
 
+- [[emergency-medicine/neuro-emergencies/index|神經科急診]]（急診第一線的 stroke code、頭痛、頭暈流程）
 - [[critical-care/bleeding-disorders/bd-3-factors-anticoagulants|抗凝劑反轉]]（PCC、idarucizumab）
 - [[critical-care/icu-seizures|ICU 癲癇]]、[[neurology/seizure-management|癲癇處置]]
 - [[nephrology/siadh|SIADH]]（和 cerebral salt wasting 的鑑別）

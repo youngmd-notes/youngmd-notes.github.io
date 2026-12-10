@@ -634,6 +634,7 @@ tags:
 
 ## 相關筆記
 
+- [[emergency-medicine/neuro-emergencies/index|神經科急診]]（急診第一線：第一次 seizure 的檢查與出院、SE 時間軸）
 - [[critical-care/cerebrovascular/index|重症腦血管疾病]]（AIS 溶栓與取栓、ICH 血壓與反轉、SAH 的 nimodipine、低血鈉與血管痙攣）
 - [[emergency-medicine/poisoning-general-management|中毒病人的一般處置]]（toxin-induced seizure：benzodiazepine、INH 用 pyridoxine、不用 phenytoin）
 - [[cardiology/syncope/symptom-to-diagnosis/syncope-1-approach|暈厥：診斷三步驟（syncope vs seizure）]]
