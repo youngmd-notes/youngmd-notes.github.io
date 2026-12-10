@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **583 次考題**，分布在 **47 篇筆記、198 個考點**。
+目前共整理 **600 次考題**，分布在 **48 篇筆記、204 個考點**。
 
 ## 最常考的考點
 
@@ -77,6 +77,7 @@ title: 內專考點總覽
 | [[nephrology/high-anion-gap-metabolic-acidosis#酸鹼判讀：AG＋Winter's formula\|酸鹼判讀：AG＋Winter's formula]] | [[nephrology/high-anion-gap-metabolic-acidosis#🎯 內專考點\|高陰離子間隙代謝性酸中毒 High Anion Gap Metabolic Acidosis]] | 3 | 106、107、114 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#AV block 與 pacing\|AV block 與 pacing]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 3 | 105、109、114 |
 | [[infectious-disease/pneumonia/pna-exam#特殊病原\|特殊病原]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 113、114 |
+| [[emergency-medicine/neuro-emergencies/ne-exam#急性缺血性中風：血壓\|急性缺血性中風：血壓]] | [[emergency-medicine/neuro-emergencies/ne-exam#🎯 內專考點\|🎯神經科急診考點：急專與內專]] | 3 | 106、107、114 |
 | [[nephrology/calcium-phosphate-disorders#低血鎂\|低血鎂]] | [[nephrology/calcium-phosphate-disorders#🎯 內專考點\|鈣磷鎂異常 Calcium, Phosphate and Magnesium Disorders]] | 3 | 107、112、113 |
 | [[cardiology/heart-failure-esc-2026/hf26-exam#HF 合併 AF\|HF 合併 AF]] | [[cardiology/heart-failure-esc-2026/hf26-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 3 | 109、111、113 |
 | [[cardiology/pulmonary-embolism-esc/pe-esc-exam#診斷的下一步\|診斷的下一步]] | [[cardiology/pulmonary-embolism-esc/pe-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 3 | 105、106、113 |
@@ -84,6 +85,8 @@ title: 內專考點總覽
 | [[gastroenterology/acute-biliary-infection/tg18-exam#膽管擴張：CBD stone 還是其他？\|膽管擴張：CBD stone 還是其他？]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 109、110、113 |
 | [[endocrinology/dka-hhs#SGLT2 inhibitor\|SGLT2 inhibitor]] | [[endocrinology/dka-hhs#🎯 內專考點\|糖尿病酮酸中毒與高血糖高滲透壓狀態 DKA & HHS]] | 3 | 108、109、113 |
 | [[critical-care/cerebrovascular/cv-exam#溶栓與取栓\|溶栓與取栓]] | [[critical-care/cerebrovascular/cv-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 107、108、113 |
+| [[emergency-medicine/neuro-emergencies/ne-exam#急性缺血性中風：再灌流\|急性缺血性中風：再灌流]] | [[emergency-medicine/neuro-emergencies/ne-exam#🎯 內專考點\|🎯神經科急診考點：急專與內專]] | 3 | 107、108、113 |
+| [[emergency-medicine/neuro-emergencies/ne-exam#抗凝劑相關 ICH\|抗凝劑相關 ICH]] | [[emergency-medicine/neuro-emergencies/ne-exam#🎯 內專考點\|🎯神經科急診考點：急專與內專]] | 3 | 104、111、113 |
 | [[infectious-disease/c-difficile-idsa/cdi-exam#菌的特性、毒素與傳播\|菌的特性、毒素與傳播]] | [[infectious-disease/c-difficile-idsa/cdi-exam#🎯 內專考點\|④內專考點 Board Exam Review]] | 3 | 105、107、112 |
 | [[infectious-disease/pneumonia/pna-exam#流感後肺炎與 CA-MRSA\|流感後肺炎與 CA-MRSA]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 107、108、112 |
 | [[infectious-disease/pneumonia/pna-exam#重症 CAP 族群與治療\|重症 CAP 族群與治療]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 104、108、112 |
@@ -91,6 +94,7 @@ title: 內專考點總覽
 | [[endocrinology/dka-hhs#酸鹼與電解質\|酸鹼與電解質]] | [[endocrinology/dka-hhs#🎯 內專考點\|糖尿病酮酸中毒與高血糖高滲透壓狀態 DKA & HHS]] | 3 | 110、112 |
 | [[critical-care/icu-sedation#ARDS 的 early NMBA\|ARDS 的 early NMBA]] | [[critical-care/icu-sedation#🎯 內專考點\|ICU 止痛、鎮靜與肌肉鬆弛劑 Pain Control, Sedation, and Neuromuscular Blockade]] | 3 | 105、112 |
 | [[critical-care/severe-community-acquired-pneumonia#流感後肺炎與 CA-MRSA\|流感後肺炎與 CA-MRSA]] | [[critical-care/severe-community-acquired-pneumonia#🎯 內專考點\|重症社區型肺炎 Severe Community-Acquired Pneumonia]] | 3 | 107、108、112 |
+| [[emergency-medicine/neuro-emergencies/ne-exam#GBS\|GBS]] | [[emergency-medicine/neuro-emergencies/ne-exam#🎯 內專考點\|🎯神經科急診考點：急專與內專]] | 3 | 106、107、112 |
 | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#HF 與缺血性心臟病：只剩 amiodarone\|HF 與缺血性心臟病：只剩 amiodarone]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 3 | 108、109、111 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#Channelopathy 與心肌病變\|Channelopathy 與心肌病變]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 3 | 105、108、111 |
 | [[gastroenterology/abnormal-liver-tests/liver-exam#藥物性肝損傷（DILI）與 liver biopsy\|藥物性肝損傷（DILI）與 liver biopsy]] | [[gastroenterology/abnormal-liver-tests/liver-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 104、111 |
@@ -105,6 +109,7 @@ title: 內專考點總覽
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#HCM：猝死危險因子\|HCM：猝死危險因子]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 3 | 104、108、109 |
 | [[endocrinology/dka-hhs#鑑別診斷\|鑑別診斷]] | [[endocrinology/dka-hhs#🎯 內專考點\|糖尿病酮酸中毒與高血糖高滲透壓狀態 DKA & HHS]] | 3 | 106、107、109 |
 | [[critical-care/bleeding-disorders/bd-exam#抗凝劑的解藥\|抗凝劑的解藥]] | [[critical-care/bleeding-disorders/bd-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 104、107、109 |
+| [[emergency-medicine/neuro-emergencies/ne-exam#頭痛與 seizure\|頭痛與 seizure]] | [[emergency-medicine/neuro-emergencies/ne-exam#🎯 內專考點\|🎯神經科急診考點：急專與內專]] | 3 | 108、109 |
 | [[nephrology/nephrotic-syndrome#高凝血狀態與 renal vein thrombosis\|高凝血狀態與 renal vein thrombosis]] | [[nephrology/nephrotic-syndrome#🎯 內專考點\|腎病症候群 Nephrotic Syndrome]] | 3 | 104、105、108 |
 | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#ICD 的適應症與時機\|ICD 的適應症與時機]] | [[cardiology/ventricular-arrhythmia-esc-2022/va22-exam#🎯 內專考點\|⑥內專考點 Board Exam Review（心室心律不整與猝死）]] | 3 | 107、108 |
 | [[nephrology/renal-tubular-acidosis#鑑別：低血鉀但是鹼中毒\|鑑別：低血鉀但是鹼中毒]] | [[nephrology/renal-tubular-acidosis#🎯 內專考點\|腎小管酸中毒 Renal Tubular Acidosis]] | 2 | 104、114 |
@@ -129,6 +134,7 @@ title: 內專考點總覽
 | [[cardiology/resuscitation-aha-2025/cpr25-exam#心跳停止的第一步與心律判讀\|心跳停止的第一步與心律判讀]] | [[cardiology/resuscitation-aha-2025/cpr25-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 106、112 |
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Cholecystitis 的手術時機\|Cholecystitis 的手術時機]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 111、112 |
 | [[critical-care/cerebrovascular/cv-exam#SAH 後低血鈉\|SAH 後低血鈉]] | [[critical-care/cerebrovascular/cv-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 110、112 |
+| [[emergency-medicine/neuro-emergencies/ne-exam#SAH 後低血鈉\|SAH 後低血鈉]] | [[emergency-medicine/neuro-emergencies/ne-exam#🎯 內專考點\|🎯神經科急診考點：急專與內專]] | 2 | 110、112 |
 | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#Pre-excited AF：哪些藥不能給\|Pre-excited AF：哪些藥不能給]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 2 | 105、111 |
 | [[cardiology/resuscitation-aha-2025/cpr25-exam#AMI 後心室心律不整與猝死預防\|AMI 後心室心律不整與猝死預防]] | [[cardiology/resuscitation-aha-2025/cpr25-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 106、111 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#Brugada syndrome\|Brugada syndrome]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 2 | 105、111 |
@@ -1419,6 +1425,41 @@ title: 內專考點總覽
 
 ## 急診醫學 Emergency Medicine
 
+### 🎯神經科急診考點：急專與內專
+
+**[[emergency-medicine/neuro-emergencies/ne-exam#急性缺血性中風：再灌流|急性缺血性中風：再灌流]]**（3 次）
+
+- 107-181｜AF、NIHSS 18、發病 120 分鐘、CT 無出血
+- 113-145｜NIHSS 19、發病 5 小時
+- 108-181｜吃 dabigatran 的急性中風，社區醫院
+
+**[[emergency-medicine/neuro-emergencies/ne-exam#急性缺血性中風：血壓|急性缺血性中風：血壓]]**（3 次）
+
+- 107-183｜急性期血壓調控，何者不建議
+- 114-147｜發病 2 小時、BP 210/115
+- 106-179｜單眼短暫失明 10 分鐘
+
+**[[emergency-medicine/neuro-emergencies/ne-exam#抗凝劑相關 ICH|抗凝劑相關 ICH]]**（3 次）
+
+- 111-149、113-150｜各種口服抗凝劑相關 ICH 的反轉
+- 104-200｜Warfarin、INR 5.5 的腦出血（送分題）
+
+**[[emergency-medicine/neuro-emergencies/ne-exam#SAH 後低血鈉|SAH 後低血鈉]]**（2 次）
+
+- 110-147、112-146｜Aneurysmal SAH 後幾天血鈉 120–124
+
+**[[emergency-medicine/neuro-emergencies/ne-exam#GBS|GBS]]**（3 次）
+
+- 106-183｜感染後上升性無力，CSF 長什麼樣
+- 107-186｜腹瀉後四肢無力＋走動會喘
+- 112-145｜GBS 合併 bulbar 症狀，何者不該做
+
+**[[emergency-medicine/neuro-emergencies/ne-exam#頭痛與 seizure|頭痛與 seizure]]**（3 次）
+
+- 109-185｜Cluster headache 急性發作的治療
+- 108-185｜Cluster headache 的預防用藥，何者不選
+- 108-180｜上課發呆、EEG 3 Hz spike-and-wave
+
 ### 婦產科急診：考題重點卡
 
 **[[emergency-medicine/obgyn-emergencies/ob-exam#懷孕高血壓的用藥|懷孕高血壓的用藥]]**（8 次）
@@ -1503,6 +1544,15 @@ title: 內專考點總覽
 - [[emergency-medicine/ed-survival/ed-4-trauma-wounds|④ 急診外傷與傷口 ED Trauma and Wound Care]]（急診醫學 Emergency Medicine）
 - [[emergency-medicine/ed-survival/ed-5-icd10|⑤ 急診常用 ICD-10 ED Common ICD-10 Codes]]（急診醫學 Emergency Medicine）
 - [[emergency-medicine/ed-survival/index|急診生存 ED Survival Guide]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/neuro-emergencies/index|神經科急診 Neurologic Emergencies]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/neuro-emergencies/ne-1-headache|①頭痛 Headache]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/neuro-emergencies/ne-2-sah-ich|②自發性 SAH 與 ICH Spontaneous Subarachnoid and Intracerebral Hemorrhage]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/neuro-emergencies/ne-3-stroke-tia|③Stroke 與 TIA Stroke Syndromes]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/neuro-emergencies/ne-4-ams-coma|④意識改變與昏迷 Altered Mental Status and Coma]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/neuro-emergencies/ne-5-ataxia-gait|⑤Ataxia 與步態異常 Ataxia and Gait Disturbances]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/neuro-emergencies/ne-6-vertigo|⑥Vertigo]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/neuro-emergencies/ne-7-seizure-status|⑦Seizure 與 Status Epilepticus]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/neuro-emergencies/ne-8-peripheral-neuro|⑧急性周邊神經疾病 Acute Peripheral Neurologic Disorders]]（急診醫學 Emergency Medicine）
 - [[emergency-medicine/obgyn-emergencies/index|婦產科急診 OB/GYN Emergencies]]（急診醫學 Emergency Medicine）
 - [[emergency-medicine/obgyn-emergencies/ob-1-abnormal-uterine-bleeding|① 異常子宮出血 Abnormal Uterine Bleeding]]（急診醫學 Emergency Medicine）
 - [[emergency-medicine/obgyn-emergencies/ob-10-gyn-procedure-complications|⑩ 婦科處置的併發症 Complications of Gynecologic Procedures]]（急診醫學 Emergency Medicine）

@@ -320,9 +320,6 @@ cssclasses:
 
 ## 📚 分篇：逐章整理
 
-> [!note] 分篇整理中
-> 值班總綱先上線；下面 ①–⑧ 與考點分篇正在整理，稍後陸續可點。
-
 <div class="af-cards">
 <a class="af-card internal" href="/emergency-medicine/neuro-emergencies/ne-1-headache">
 <div class="af-num">①</div>
