@@ -762,6 +762,7 @@ tags:
 
 ## 相關筆記
 
+- [[approach/hemoptysis|咳血 Approach to Hemoptysis]]（從主訴出發：nonmassive 的病因鑑別與檢查順序，Harrison Ch 39）
 - [[critical-care/bleeding-disorders/index|ICU 出血疾病與凝血檢查]]（HIT、DIC、抗凝劑反轉、massive transfusion、TEG）
 - [[pulmonology/emergent-airway-management|緊急氣道處置]]（插管、困難氣道）
 - [[nephrology/therapeutic-plasma-exchange|血漿置換]]（anti-GBM、ANCA vasculitis 合併 DAH）

@@ -20,5 +20,6 @@ tags:
 | 系統 | 主訴 | 對應 Harrison 章節 |
 | --- | --- | --- |
 | ❤️ 心血管 | [[approach/palpitations\|心悸 Palpitations]] | Ch 43 |
+| 🫁 呼吸 | [[approach/hemoptysis\|咳血 Hemoptysis]] | Ch 39 |
 
 下方會自動列出這個分類裡的所有筆記。
