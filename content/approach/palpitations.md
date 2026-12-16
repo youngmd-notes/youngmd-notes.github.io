@@ -22,32 +22,60 @@ tags:
 > - 診斷關鍵是**抓到症狀當下的 ECG**；monitoring 工具依發作頻率選
 > - 大多數病人沒有嚴重的 arrhythmia 或 structural heart disease → 排除後要**明確 reassure**
 
-## 🌳 值班決策流程
+## 🌳 值班決策流程：先排除致命的 → 聽病人怎麼形容 → 抓到當下的 ECG
 
-```mermaid
-flowchart TD
-    A["Palpitations"] --> Q1{"有 life-threatening arrhythmia 的線索嗎？"}
-    Q1 -->|"syncope・lightheadedness<br/>CAD 或 CAD risk factors<br/>angina・dyspnea<br/>LV dysfunction・AS・HCM・MS"| H["<b>高危</b><br/>當 ventricular arrhythmia 或<br/>sustained tachyarrhythmia 處理<br/>monitor＋立刻 ECG"]
-    Q1 -->|"都沒有"| B["Vital signs・JVP・pulse<br/>聽 chest 與 precordium<br/>resting ECG"]
-    H --> B
-    B --> Q2{"ECG 有抓到 arrhythmia？"}
-    Q2 -->|"有"| T["依 arrhythmia 治療"]
-    Q2 -->|"沒有"| Q3{"發作型態？"}
-    Q3 -->|"exertion 誘發"| E["Exercise ECG"]
-    Q3 -->|"常發作"| HO["Holter monitoring"]
-    Q3 -->|"不常發作・反覆・原因不明"| L["Loop recorder（external 或 implantable）<br/>或 mobile cardiac outpatient telemetry"]
-    E --> D["症狀日記或 event marker<br/>對照症狀與 rhythm"]
-    HO --> D
-    L --> D
-    D -->|"症狀時 rhythm 正常<br/>且無 structural heart disease"| R["找 non-cardiac 病因<br/>psychiatric・thyrotoxicosis・drugs<br/>→ reassure"]
-    D -->|"症狀時有 arrhythmia"| T
-    classDef bad fill:#d64b4b26,stroke:#d64b4b,stroke-width:2px
-    classDef good fill:#2e9e6b26,stroke:#2e9e6b,stroke-width:2px
-    class H bad
-    class R good
-```
+<div class="oncall">
+<div class="oc-start">主訴 <b>palpitations</b>｜第一個問題永遠是：<b>是不是 life-threatening arrhythmia？</b>｜① 有高危線索 → 接 <b>monitor</b>＋立刻 <b>12-lead ECG</b>，當 ventricular arrhythmia 追｜② 沒有 → 照下面的順序走</div>
 
-<small>依 Harrison Ch 43 的 approach 內容重新整理繪製（原章沒有流程圖）。</small>
+<div class="oc-check">
+<div><b>🚩 高危線索（有一項就積極追）</b><br/>既有 <b>CAD 或 CAD risk factors</b>（ventricular arrhythmia 風險最高）｜<b>syncope、lightheadedness</b>（hemodynamic compromise）｜合併 <b>angina、dyspnea</b></div>
+<div><b>🫀 心臟底子</b><br/><b>Ventricular dysfunction</b>（systolic 或 diastolic）、<b>AS、HCM、MS</b>｜這些病人心跳一快，LA 與 pulmonary venous pressure 上升 → 用<b>喘</b>表現</div>
+<div><b>🩺 床邊先做</b><br/><b>Vital signs</b>｜JVP 與 <b>pulse</b>｜聽 chest 與 precordium｜<b>Resting ECG</b>｜請病人用手指 <b>tap out</b> 心悸的節律</div>
+</div>
+
+<div class="oc-time">
+<div class="oc-tt">🖐 病人怎麼形容 → 先想到什麼 → 下一步</div>
+<div class="oc-tr oc-th"><div>病人的描述</div><div>🧠 先想到</div><div>➡️ 下一步</div></div>
+<div class="oc-tr"><div class="oc-sit"><b>Intermittent</b>：跳一下、停一下、「skipped」</div><div class="ac-now" data-l="🧠"><b>PAC、PVC</b>｜病人感覺到的是 pause 之後那一跳（<b>post-extrasystolic potentiation</b>）</div><div class="yes" data-l="➡️">Resting ECG｜偶發、benign 但很困擾 → <b>β-blocker</b></div></div>
+<div class="oc-tr"><div class="oc-sit"><b>Regular＋sustained</b></div><div class="ac-now" data-l="🧠"><b>Regular SVT</b>、<b>VT</b></div><div class="wait" data-l="➡️">有 CAD、syncope → <b>先當 VT</b>｜抓到 tachyarrhythmia → 走 <a class="internal" href="/cardiology/antiarrhythmic-drugs-ehra-2025/">AAD 值班流程</a></div></div>
+<div class="oc-tr"><div class="oc-sit"><b>Irregular＋sustained</b></div><div class="ac-now" data-l="🧠"><b>AF</b></div><div class="yes" data-l="➡️">ECG 確認 → 走 <a class="internal" href="/cardiology/atrial-fibrillation/">AF 筆記</a></div></div>
+<div class="oc-tr"><div class="oc-sit"><b>節律正常，但每一跳都很用力</b>（pounding）</div><div class="ac-now" data-l="🧠"><b>Hyperdynamic state</b>：exercise、stress、<b>pheochromocytoma</b>、<b>thyrotoxicosis</b>｜<b>AR</b>｜年紀較大的 endurance athlete</div><div class="yes" data-l="➡️">問物質與藥物：<b>tobacco、caffeine、ethanol、cocaine、amphetamines</b>、aminophylline、atropine、thyroxine</div></div>
+<div class="oc-tr"><div class="oc-sit"><b>Positional</b>：換姿勢就出現</div><div class="ac-now" data-l="🧠">心臟內或旁邊的 <b>structural 病灶</b>：<b>atrial myxoma</b>、<b>mediastinal mass</b></div><div class="wait" data-l="➡️">往 structural 病因找，不要只追 rhythm</div></div>
+<div class="oc-tr"><div class="oc-sit">一次<b>持續 &gt; 15 min</b>＋伴隨症狀很多</div><div class="ac-now" data-l="🧠"><b>Psychiatric</b>：panic attack 或 disorder、anxiety、somatization</div><div class="yes" data-l="➡️">Cognitive therapy 或 pharmacotherapy</div></div>
+<div class="oc-tf">陷阱：<b>大多數 arrhythmia 不會造成 palpitations</b>，所以「沒有心悸」不能拿來排除 arrhythmia｜病人常在<b>安靜休息時</b>才注意到心悸，因為其他刺激最少</div>
+</div>
+
+<div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">Resting ECG 沒抓到：依「多久發作一次」選工具</span><small>診斷的關鍵是<b>症狀當下的 rhythm</b>；不管用哪一種，都要配<b>症狀日記或 event marker</b></small></div></div>
+<div class="oc-rx">
+<div class="oc-rxh">📟 Monitoring 工具：由上往下，第一個符合就用</div>
+<div class="oc-rr"><div class="oc-k k-r">1</div><div class="oc-if"><b>Exertion</b> 會誘發</div><div class="oc-drug"><b>Exercise ECG</b></div></div>
+<div class="oc-rr"><div class="oc-k k-o">2</div><div class="oc-if"><b>常發作</b></div><div class="oc-drug"><b>Holter</b>｜發作不頻繁時臨床價值有限</div></div>
+<div class="oc-rr"><div class="oc-k k-a">3</div><div class="oc-if">偶爾發作，發作時病人能操作</div><div class="oc-drug"><b>Telephonic monitoring</b>：感覺到症狀時傳送 ECG</div></div>
+<div class="oc-rr"><div class="oc-k k-g">4</div><div class="oc-if"><b>不常發作、反覆、原因不明</b></div><div class="oc-drug"><b>Loop recorder</b>（external 或 implantable）｜<b>Mobile cardiac outpatient telemetry</b>｜安全，而且可能比 Holter 更符合成本效益</div></div>
+<div class="oc-rf">判讀：症狀出現時 rhythm 正常 → 往 non-cardiac 病因找｜症狀出現時有 arrhythmia → 依 arrhythmia 治療</div>
+</div>
+
+<div class="oc-q"><span class="oc-n">2</span><div><span class="oc-qt">病因清單：cardiac 不到一半</span><small>Cardiac <b>43%</b>｜psychiatric <b>31%</b>｜miscellaneous <b>10%</b>｜unknown <b>16%</b></small></div></div>
+<div class="oc-split three">
+<div class="oc-box r"><span class="oc-ans">Cardiac 43%</span><br/><b>PAC、PVC</b><br/>Supraventricular 與 ventricular arrhythmias<br/><b>MVP</b>（不論有無 arrhythmia）<br/><b>AR</b>、atrial myxoma<br/>Myocarditis、<b>pulmonary embolism</b></div>
+<div class="oc-box b"><span class="oc-ans">Psychiatric 31%</span><br/>Panic attack 或 panic disorder<br/>Anxiety states<br/>Somatization<br/>可單獨或合併出現<br/>線索：<b>持續 &gt; 15 min</b>、伴隨症狀多</div>
+<div class="oc-box a"><span class="oc-ans">Miscellaneous 10%</span><br/><b>Thyrotoxicosis</b><br/>Drugs、<b>ethanol</b><br/>Chest wall 骨骼肌自發性收縮<br/><b>Pheochromocytoma</b><br/>Systemic mastocytosis</div>
+</div>
+
+<div class="oc-q"><span class="oc-n">3</span><div><span class="oc-qt">處置：依病因，最後一定要 reassure</span><small>多數病人<b>沒有</b>嚴重的 arrhythmia，也沒有 structural heart disease</small></div></div>
+<div class="oc-rx">
+<div class="oc-rxh">💊 找到什麼 → 怎麼處理</div>
+<div class="oc-rr"><div class="oc-k k-r">1</div><div class="oc-if">症狀當下有 <b>arrhythmia</b></div><div class="oc-drug">依 arrhythmia 治療</div></div>
+<div class="oc-rr"><div class="oc-k k-o">2</div><div class="oc-if">偶發 <b>benign PAC、PVC</b>，症狀困擾</div><div class="oc-drug"><b>β-blocker</b></div></div>
+<div class="oc-rr"><div class="oc-k k-a">3</div><div class="oc-if"><b>Alcohol、tobacco、illicit drugs</b></div><div class="oc-drug"><b>戒除</b></div></div>
+<div class="oc-rr"><div class="oc-k k-g">4</div><div class="oc-if"><b>藥物</b>引起</div><div class="oc-drug">適當時換成替代藥物</div></div>
+<div class="oc-rr"><div class="oc-k k-b">5</div><div class="oc-if"><b>Psychiatric</b></div><div class="oc-drug">Cognitive therapy 或 pharmacotherapy</div></div>
+<div class="oc-rf">嚴重病因都排除後 → 明確告訴病人：<b>palpitations 不會影響 prognosis</b>｜不要輕描淡寫，這個症狀對病人至少很困擾，有時是很害怕的經驗</div>
+</div>
+
+<div class="oc-foot">一句話帶走：<b>高危線索</b>（CAD、syncope、lightheadedness、angina、dyspnea、LV dysfunction、AS、HCM、MS）→ 當 ventricular arrhythmia 追｜其餘靠<b>病人的描述</b>分型、<b>症狀當下的 ECG</b> 定案｜排除後 <b>reassure</b></div>
+<div class="oc-note">依 Harrison Ch 43 Palpitations 的內文自製；原章沒有流程圖。「病人怎麼形容」的分型、monitoring 工具的排序與「一句話帶走」是為值班整理的版面。Regular＋sustained 與 irregular＋sustained 的後續處置連到本站的 AAD 與 AF 筆記，原章本身沒有寫 arrhythmia 的治療細節。「Holter 適合常發作」是依原文「發作不夠頻繁時改用其他工具、Holter 臨床價值有限」的意思整理</div>
+</div>
 
 ## 定義
 
@@ -61,12 +89,7 @@ flowchart TD
 
 ## 病因
 
-| 類別 | 比例 | 內容 |
-| --- | --- | --- |
-| Cardiac | 43% | PAC、PVC、supraventricular 與 ventricular arrhythmias、MVP（不論有無 arrhythmia）、AR、atrial myxoma、myocarditis、pulmonary embolism |
-| Psychiatric | 31% | panic attack 或 panic disorder、anxiety states、somatization（可單獨或合併） |
-| Miscellaneous | 10% | thyrotoxicosis、drugs、ethanol、chest wall 骨骼肌自發性收縮、pheochromocytoma、systemic mastocytosis |
-| Unknown | 16% | |
+病因清單與比例見上方流程 **2**。下面補的是「為什麼會這樣感覺」。
 
 ### 用「節律型態」推病因
 
@@ -119,34 +142,19 @@ flowchart TD
 
 ### Step 3｜抓到當下的 ECG
 
-| 情境 | 工具 |
-| --- | --- |
-| 當下 | **Resting ECG**：記錄 arrhythmia |
-| Exertion 會誘發 | **Exercise ECG** |
-| 發作不夠頻繁 | Continuous ECG（**Holter**） |
-| | **Telephonic monitoring**：病人感覺到症狀時傳送 ECG |
-| | **Loop recorder**（external 或 implantable）：把事件存下來事後判讀 |
-| | **Mobile cardiac outpatient telemetry** |
+工具怎麼選見上方流程 **1**。重點只有一個：要的是**症狀當下**的 rhythm，所以發作越少，越需要能長時間待命、由症狀觸發的工具。
 
 > [!tip] Pearl
 > - **Holter 的臨床價值有限**（發作不頻繁時常抓不到）
 > - 對於**不常發作、反覆、原因不明**的 palpitations，==implantable loop recorder 與 mobile cardiac outpatient telemetry== 安全，而且可能更符合成本效益
-> - 不管用哪一種，都要請病人**寫症狀日記或按 event marker**，標出心悸的時間點，才能對照當時的 rhythm
+> - 一定要請病人**寫症狀日記或按 event marker**，才能把心悸的時間點對回 rhythm
 
 ## 處置
 
-多數病人沒有嚴重的 arrhythmia，也沒有 structural heart disease。處置依病因：
-
-| 病因 | 處置 |
-| --- | --- |
-| 偶發的 benign PAC、PVC，症狀困擾 | **β-blocker** |
-| Alcohol、tobacco、illicit drugs | **戒除** |
-| 藥物引起 | 適當時換成替代藥物 |
-| Psychiatric | cognitive therapy 或 pharmacotherapy |
-| 嚴重病因都排除後 | **Reassure**：palpitations 不會影響 prognosis |
+依病因處理（對照表見上方流程 **3**）：偶發的 benign PAC、PVC 若症狀困擾，可用 **β-blocker**；alcohol、tobacco、illicit drugs 引起的要戒除；藥物引起的在適當時換藥；psychiatric 病因用 cognitive therapy 或 pharmacotherapy。
 
 > [!warning] Pitfall
-> 不要輕描淡寫帶過。Palpitations 對病人來說至少很困擾，有時是很害怕的經驗。排除嚴重病因之後，要明確告訴病人這不會影響預後。
+> 不要輕描淡寫帶過。Palpitations 對病人來說至少很困擾，有時是很害怕的經驗。==排除嚴重病因之後，要明確告訴病人這不會影響預後==。
 
 ## 🎯 內專考點
 
