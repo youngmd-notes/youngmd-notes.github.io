@@ -1073,6 +1073,7 @@ $cat-icons: (
   "trinetx": "📊",
   "nejm-cases": "📰",
   "pocket-medicine": "📕",
+  "approach": "🧭",
 );
 @each $slug, $icon in $cat-icons {
   .explorer-content > ul.explorer-ul > li > .folder-container[data-folderpath="#{$slug}/index"] .folder-title::before {

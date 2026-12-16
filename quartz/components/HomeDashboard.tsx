@@ -25,6 +25,7 @@ const CATEGORIES: [string, string, string][] = [
   ["trinetx", "📊", "TriNetX 研究"],
   ["nejm-cases", "📰", "NEJM 個案分享"],
   ["pocket-medicine", "📕", "小麻 Pocket Medicine"],
+  ["approach", "🧭", "Approach 大全"],
 ]
 const ICON: Record<string, string> = Object.fromEntries(CATEGORIES.map(([c, i]) => [c, i]))
 

@@ -33,6 +33,7 @@ Young 會用自然語言下指令（例如「新增一篇 SIADH 筆記」），�
 | `trinetx` | TriNetX 研究（競賽準備、研究設計） |
 | `nejm-cases` | NEJM 個案分享（獨立專區，見下方） |
 | `pocket-medicine` | 小麻 Pocket Medicine（獨立專區，依原書逐章整理） |
+| `approach` | Approach 大全（獨立專區，依主訴整理 Harrison Cardinal Manifestations 系列的 approach 小筆記，一個主訴一篇） |
 
 - 每個分類資料夾有一個 `index.md`，設定分類的顯示名稱
 - 新增分類時：建立資料夾和 `index.md`（frontmatter 寫 `description`，首頁分類卡片會顯示），並把資料夾名稱加進：

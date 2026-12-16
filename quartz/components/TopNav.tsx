@@ -20,6 +20,7 @@ const CATEGORIES: [string, string, string][] = [
   ["trinetx", "📊", "TriNetX"],
   ["nejm-cases", "📰", "NEJM"],
   ["pocket-medicine", "📕", "小麻"],
+  ["approach", "🧭", "Approach"],
 ]
 
 const TopNav: QuartzComponent = ({ displayClass, fileData }: QuartzComponentProps) => {
