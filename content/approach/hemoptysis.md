@@ -23,33 +23,51 @@ tags:
 >   - **age > 40 或有 smoking history** → **CT with contrast → flexible bronchoscopy**
 > - Massive hemoptysis 只佔 5–15%；這篇以 non–life-threatening hemoptysis 為主，massive 的完整處置見 [[critical-care/massive-hemoptysis|大量咳血 Massive Hemoptysis]]
 
-## 🌳 值班決策流程
+## 🌳 值班決策流程：真的是咳血？→ 量多大？→ 從哪裡來、為什麼？
 
-```mermaid
-flowchart TD
-    A["病人說咳血"] --> Q0{"真的是 hemoptysis？"}
-    Q0 -->|"檢查 nasal cavity・oropharynx<br/>問 GI 症狀"| X["Epistaxis 或 hematemesis<br/>→ 走各自的 workup"]
-    Q0 -->|"是，來自 respiratory tract"| Q1{"量多大？<br/>問 flecks・pink-tinged・frank blood・clot<br/>用杯子估（1 US cup 約 236 mL）"}
-    Q1 -->|"> 400 mL／24 h<br/>或一次 100–150 mL<br/>或 hypoxemia・hemodynamic instability"| M["<b>Massive</b><br/>① 保護 airway 與 nonbleeding lung<br/>bleeding side down<br/>② 定位 ③ 止血"]
-    Q1 -->|"量少"| N["<b>Nonmassive</b>"]
-    M --> Q2{"出血停了嗎？"}
-    Q2 -->|"持續"| E["CT angiography 或直接 angiography<br/>→ <b>bronchial artery embolization</b><br/>失敗且持續出血才考慮 surgical resection"]
-    Q2 -->|"停了"| W
-    N --> Q3{"有 risk factors？<br/>age > 40・smoking history<br/>或初步評估有其他異常"}
-    Q3 -->|"沒有＋CXR 正常"| B["當 bronchitis 治療<br/>（多半是 infection）<br/>＋密切追蹤"]
-    Q3 -->|"有"| W["CXR・CBC・UA<br/>creatinine・coagulation studies"]
-    B -->|"persistent bleeding"| W
-    W --> CT["CT with contrast<br/>懷疑 PE → 做 CT for PE"]
-    CT --> BR["Flexible bronchoscopy<br/>（影像已有可直接取樣的病灶則可省略）"]
-    BR --> T["治療 underlying disease"]
-    T -->|"persistent bleeding"| E
-    classDef bad fill:#d64b4b26,stroke:#d64b4b,stroke-width:2px
-    classDef good fill:#2e9e6b26,stroke:#2e9e6b,stroke-width:2px
-    class M,E bad
-    class B good
-```
+<div class="oncall">
+<div class="oc-start">主訴 <b>hemoptysis</b>｜第一個問題永遠是：<b>會不會 asphyxiation？</b>｜① <b>&gt; 400 mL／24 h</b> 或<b>一次 100–150 mL</b> → massive，先保護 airway 與 nonbleeding lung｜② 量少 → 照下面的順序找病因</div>
 
-<small>依 Harrison Ch 39 Figure 39-1 與內文重新整理繪製（版面與分支文字為自行編排）。</small>
+<div class="oc-check">
+<div><b>🔍 真的是 hemoptysis？</b><br/>看 <b>nasal 與 oral cavities</b> → 排除 <b>epistaxis</b>｜問 GI 症狀 → 排除 <b>hematemesis</b>｜確認來自 respiratory tract 才往下走</div>
+<div><b>🧪 量多大？</b><br/>請病人描述：flecks、pink-tinged、<b>frank blood 或 clot</b>｜講不出 mL → 問幾杯（<b>1 US cup 約 236 mL</b>）｜Tracheobronchial tree 只有 <b>100–200 mL</b></div>
+<div><b>🩺 床邊先做</b><br/><b>Vital signs</b>：hypoxemia、tachycardia、hemodynamic instability｜聽 lungs（<b>focal wheezing</b>）｜clubbing｜ecchymoses、petechiae、telangiectasias</div>
+</div>
+
+<div class="oc-time">
+<div class="oc-tt">🖐 病史與 PE 的線索 → 先想到什麼 → 下一步</div>
+<div class="oc-tr oc-th"><div>線索</div><div>🧠 先想到</div><div>➡️ 下一步</div></div>
+<div class="oc-tr"><div class="oc-sit"><b>Fever、chills</b>、前幾天先 cough</div><div class="ac-now" data-l="🧠"><b>Infection</b>：viral bronchitis 最多｜chronic bronchitis 合併 bacterial superinfection｜pneumonia、abscess</div><div class="yes" data-l="➡️">沒有 risk factors＋CXR 正常 → 當 <b>bronchitis</b> 治療＋密切追蹤</div></div>
+<div class="oc-tr"><div class="oc-sit"><b>Smoking history</b>、unintentional weight loss、<b>age &gt; 40</b></div><div class="ac-now" data-l="🧠"><b>Malignancy</b>：bronchogenic carcinoma｜central 的 small cell、squamous cell 容易 massive</div><div class="wait" data-l="➡️"><b>CT with contrast → flexible bronchoscopy</b>｜CXR 正常也要做</div></div>
+<div class="oc-tr"><div class="oc-sit">Chronic lung disease、<b>cystic fibrosis</b>、sarcoidosis、反覆感染</div><div class="ac-now" data-l="🧠"><b>Bronchiectasis</b>（massive hemoptysis 的首要病因）</div><div class="wait" data-l="➡️">CT with contrast｜量大 → 準備 <b>bronchial artery embolization</b></div></div>
+<div class="oc-tr"><div class="oc-sit"><b>Cavitary lesion</b>、流行區來的病人</div><div class="ac-now" data-l="🧠"><b>Tuberculosis</b>（Rasmussen's aneurysm）｜<b>Aspergillus mycetoma</b>｜NTM、Nocardia、endemic fungi｜<b>paragonimiasis</b></div><div class="wait" data-l="➡️">CT｜微生物檢查｜病灶不處理會反覆出血</div></div>
+<div class="oc-tr"><div class="oc-sit"><b>Diffuse ground glass opacities</b>、<b>hematuria</b>、Hb 下降</div><div class="ac-now" data-l="🧠"><b>DAH</b>、pulmonary-renal syndrome（GPA、anti-GBM disease）｜SLE capillaritis｜cocaine、<b>vaping</b>｜stem cell transplantation</div><div class="wait" data-l="➡️"><b>Urinalysis</b>、creatinine｜沒有咳血也不能排除 DAH</div></div>
+<div class="oc-tr"><div class="oc-sit">Pink, frothy sputum、心臟病史｜或突發 dyspnea、pleuritic pain</div><div class="ac-now" data-l="🧠"><b>Pulmonary edema</b>（用抗凝或抗血小板藥時可到 frank blood）｜<b>PE</b> 合併 infarction（不常見）</div><div class="yes" data-l="➡️">治療心臟問題｜病史與 PE 符合 → <b>CT for PE</b></div></div>
+<div class="oc-tr"><div class="oc-sit"><b>Aortic aneurysm</b> 或 pseudoaneurysm＋小量反覆咳血</div><div class="ac-now" data-l="🧠"><b>Aortobronchial fistula</b> 的 sentinel bleed</div><div class="wait" data-l="➡️">當成 massive hemoptysis 的前兆處理</div></div>
+<div class="oc-tr"><div class="oc-sit">Anticoagulants、antiplatelet、thrombocytopenia｜剛做過 PV isolation、放過 <b>PA catheter</b>｜跟月經同步</div><div class="ac-now" data-l="🧠">Coagulopathy（小 insult 就出血）｜pulmonary vein stenosis、<b>PA rupture</b>｜catamenial hemoptysis</div><div class="yes" data-l="➡️">CBC、coagulation studies｜依病因處理</div></div>
+<div class="oc-tf">陷阱：<b>CXR 可以完全正常</b>，也常常無法定位｜<b>DAH 常常沒有咳血</b>｜pulmonary-renal syndrome 的 hemoptysis 與 hematuria 不一定同時出現</div>
+</div>
+
+<div class="oc-q"><span class="oc-n">1</span><div><span class="oc-qt">Nonmassive：每個人都要的基本檢查，再依 risk factors 分流</span><small>Risk factors＝<b>age &gt; 40</b> 或 <b>smoking history</b>，或初步評估有其他異常</small></div></div>
+<div class="oc-rx">
+<div class="oc-rxh">🧾 檢查順序：由上往下</div>
+<div class="oc-rr"><div class="oc-k k-b">1</div><div class="oc-if"><b>每個病人</b></div><div class="oc-drug"><b>CXR</b>｜<b>CBC</b>｜coagulation studies｜electrolytes、creatinine｜<b>urinalysis</b></div></div>
+<div class="oc-rr"><div class="oc-k k-g">2</div><div class="oc-if"><b>沒有</b> risk factors＋CXR 正常</div><div class="oc-drug">當 <b>bronchitis</b> 治療＋<b>密切追蹤</b>｜persistent bleeding → 往下做</div></div>
+<div class="oc-rr"><div class="oc-k k-o">3</div><div class="oc-if"><b>有</b> risk factors，或持續出血</div><div class="oc-drug"><b>CT with contrast</b>：masses、bronchiectasis、parenchymal lesions｜懷疑 PE → CT for PE</div></div>
+<div class="oc-rr"><div class="oc-k k-r">4</div><div class="oc-if">CT 之後</div><div class="oc-drug"><b>Flexible bronchoscopy</b> 排除 bronchogenic carcinoma｜影像已有可直接取樣的病灶 → 可省略</div></div>
+<div class="oc-rf">Bronchoscopy 也沒有發現 → 小型 case series 顯示 <b>outcome 良好</b>｜治療 underlying disease 後仍 persistent bleeding → embolization 或 resection</div>
+</div>
+
+<div class="oc-q"><span class="oc-n">2</span><div><span class="oc-qt">Massive：三件事同時做</span><small>病人死於 <b>asphyxiation</b>，不是 exsanguination｜massive 只佔 <b>5–15%</b></small></div></div>
+<div class="oc-split three">
+<div class="oc-box r"><span class="oc-ans">① 保護 nonbleeding lung</span><br/><b>Bleeding side down</b><br/>讓病人自己咳：cough 清血比 ETT 抽吸有效<br/><b>盡量不要 intubation</b><br/>真的要插：selective intubation 到 nonbleeding lung，或 double-lumen ETT</div>
+<div class="oc-box b"><span class="oc-ans">② 定位</span><br/>CXR：有新 opacity 才有幫助<br/><b>CT angiography</b>：看 active extravasation<br/>Flexible bronchoscopy：分得出哪一側，找到出血點只有約 <b>50%</b><br/>直接 <b>angiography</b> 也合理<br/>Cystic fibrosis：不先做 bronchoscopy</div>
+<div class="oc-box a"><span class="oc-ans">③ 止血</span><br/><b>Bronchial artery embolization</b>：首選，立即成功 <b>&gt; 80%</b><br/>Bronchoscopy：抽 clot、balloon catheter、bronchial blocker（暫時）<br/>Rigid bronchoscopy：photocoagulation、cautery<br/><b>Surgical resection</b>：最後一線，mortality <b>15–40%</b></div>
+</div>
+
+<div class="oc-foot">一句話帶走：先排除 <b>epistaxis、hematemesis</b> → <b>量化</b>（&gt; 400 mL／24 h 或一次 100–150 mL 就是 massive）→ massive：<b>bleeding side down</b>、定位、<b>embolization</b>｜nonmassive：<b>age &gt; 40 或 smoker</b> → <b>CT → bronchoscopy</b>，其餘當 bronchitis 治療並追蹤</div>
+<div class="oc-note">依 Harrison Ch 39 Hemoptysis 的 Figure 39-1 與內文自製。「線索 → 先想到 → 下一步」的對照表、檢查順序的編號與「一句話帶走」是為值班整理的版面；線索欄是把原章 etiology 與 history、physical examination 的內容對在一起，其中「突發 dyspnea、pleuritic pain」「Hb 下降」「微生物檢查」是為了好用而補上的常識性描述，原章沒有逐字寫。Massive 的完整 ICU 處置（ETT 大小、bronchial blocker、TXA、凝血矯正）見 <a class="internal" href="/critical-care/massive-hemoptysis">大量咳血</a></div>
+</div>
 
 <div class="orig-fig" data-src="胸腔科/hemoptysis-approach-originals/figure-39-1.png" data-label="Figure 39-1"></div>
 
