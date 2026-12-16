@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **600 次考題**，分布在 **48 篇筆記、204 個考點**。
+目前共整理 **617 次考題**，分布在 **49 篇筆記、209 個考點**。
 
 ## 最常考的考點
 
@@ -42,11 +42,13 @@ title: 內專考點總覽
 | [[infectious-disease/influenza-idsa/flu-exam#流感疫苗\|流感疫苗]] | [[infectious-disease/influenza-idsa/flu-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 5 | 107、108、109、113 |
 | [[gastroenterology/abnormal-liver-tests/liver-exam#肝指數型態判讀\|肝指數型態判讀]] | [[gastroenterology/abnormal-liver-tests/liver-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 5 | 105、109、110、113 |
 | [[emergency-medicine/obgyn-emergencies/ob-exam#甲狀腺、抗生素、腰痛\|甲狀腺、抗生素、腰痛]] | [[emergency-medicine/obgyn-emergencies/ob-exam#🎯 內專考點\|婦產科急診：考題重點卡]] | 5 | 104、105、108、111、113 |
+| [[nephrology/hematuria#泌尿道腫瘤\|泌尿道腫瘤]] | [[nephrology/hematuria#🎯 內專考點\|血尿 Hematuria]] | 5 | 104、107、110、112 |
 | [[critical-care/bleeding-disorders/bd-exam#PT／aPTT 的組合\|PT／aPTT 的組合]] | [[critical-care/bleeding-disorders/bd-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 5 | 104、106、108、110、112 |
 | [[critical-care/severe-community-acquired-pneumonia#Legionella\|Legionella]] | [[critical-care/severe-community-acquired-pneumonia#🎯 內專考點\|重症社區型肺炎 Severe Community-Acquired Pneumonia]] | 5 | 105、106、108、112 |
 | [[cardiology/pulmonary-embolism-esc/pe-esc-exam#從情境認出 PE\|從情境認出 PE]] | [[cardiology/pulmonary-embolism-esc/pe-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 5 | 107、108、110 |
 | [[infectious-disease/pneumonia/pna-exam#HAP／VAP\|HAP／VAP]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 5 | 104、106、107、110 |
 | [[endocrinology/dka-hhs#初始輸液\|初始輸液]] | [[endocrinology/dka-hhs#🎯 內專考點\|糖尿病酮酸中毒與高血糖高滲透壓狀態 DKA & HHS]] | 5 | 104、105、106、107、108 |
+| [[nephrology/hematuria#IgAN 和 postinfectious GN\|IgAN 和 postinfectious GN]] | [[nephrology/hematuria#🎯 內專考點\|血尿 Hematuria]] | 4 | 104、112、113、114 |
 | [[nephrology/therapeutic-plasma-exchange#TMA：哪些 TMA 對 TPE 沒反應\|TMA：哪些 TMA 對 TPE 沒反應]] | [[nephrology/therapeutic-plasma-exchange#🎯 內專考點\|治療性血漿置換 Therapeutic Plasma Exchange]] | 4 | 104、106、113、114 |
 | [[cardiology/atrial-fibrillation/af-exam#中風風險評估：CHA₂DS₂-VASc\|中風風險評估：CHA₂DS₂-VASc]] | [[cardiology/atrial-fibrillation/af-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 4 | 104、105、114 |
 | [[cardiology/atrial-fibrillation/af-exam#抗凝中出血、中風或要做處置\|抗凝中出血、中風或要做處置]] | [[cardiology/atrial-fibrillation/af-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 4 | 104、108、112、114 |
@@ -59,6 +61,7 @@ title: 內專考點總覽
 | [[infectious-disease/pneumonia/pna-exam#CURB-65 與門診處置\|CURB-65 與門診處置]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 4 | 104、109、111、113 |
 | [[critical-care/cerebrovascular/cv-exam#腦內出血與抗凝劑反轉\|腦內出血與抗凝劑反轉]] | [[critical-care/cerebrovascular/cv-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 4 | 104、111、113 |
 | [[critical-care/oncologic-emergencies#惡性腫瘤的高血鈣\|惡性腫瘤的高血鈣]] | [[critical-care/oncologic-emergencies#🎯 內專考點\|腫瘤急症 Oncologic Emergencies]] | 4 | 105、108、109、113 |
+| [[nephrology/hematuria#健檢發現血尿：下一步\|健檢發現血尿：下一步]] | [[nephrology/hematuria#🎯 內專考點\|血尿 Hematuria]] | 4 | 108、110、111、112 |
 | [[infectious-disease/covid-19-idsa/covid-exam#治療藥物：機轉、適應症與劑量\|治療藥物：機轉、適應症與劑量]] | [[infectious-disease/covid-19-idsa/covid-exam#🎯 內專考點\|⑦內專考點 Board Exam Review]] | 4 | 110、111、112 |
 | [[gastroenterology/ulcerative-colitis-acg/uc-exam#UC vs Crohn's disease\|UC vs Crohn's disease]] | [[gastroenterology/ulcerative-colitis-acg/uc-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 4 | 105、108、109、112 |
 | [[critical-care/oncologic-emergencies#TLS 的檢驗變化\|TLS 的檢驗變化]] | [[critical-care/oncologic-emergencies#🎯 內專考點\|腫瘤急症 Oncologic Emergencies]] | 4 | 104、105、110、112 |
@@ -74,6 +77,7 @@ title: 內專考點總覽
 | [[cardiology/acs-esc-2023/acs23-exam#病理與 troponin\|病理與 troponin]] | [[cardiology/acs-esc-2023/acs23-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 4 | 105、106、107 |
 | [[critical-care/thrombotic-microangiopathy#續發性 TMA：藥物、移植、膠原血管疾病\|續發性 TMA：藥物、移植、膠原血管疾病]] | [[critical-care/thrombotic-microangiopathy#🎯 內專考點\|血栓性微血管病變 TTP、HUS and Thrombotic Microangiopathies]] | 4 | 104、105、106 |
 | [[nephrology/calcium-phosphate-disorders#CKD-MBD 的病生理\|CKD-MBD 的病生理]] | [[nephrology/calcium-phosphate-disorders#🎯 內專考點\|鈣磷鎂異常 Calcium, Phosphate and Magnesium Disorders]] | 3 | 105、107、114 |
+| [[nephrology/hematuria#用 urine sediment 定位\|用 urine sediment 定位]] | [[nephrology/hematuria#🎯 內專考點\|血尿 Hematuria]] | 3 | 106、108、114 |
 | [[nephrology/high-anion-gap-metabolic-acidosis#酸鹼判讀：AG＋Winter's formula\|酸鹼判讀：AG＋Winter's formula]] | [[nephrology/high-anion-gap-metabolic-acidosis#🎯 內專考點\|高陰離子間隙代謝性酸中毒 High Anion Gap Metabolic Acidosis]] | 3 | 106、107、114 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#AV block 與 pacing\|AV block 與 pacing]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 3 | 105、109、114 |
 | [[infectious-disease/pneumonia/pna-exam#特殊病原\|特殊病原]] | [[infectious-disease/pneumonia/pna-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 3 | 113、114 |
@@ -172,6 +176,7 @@ title: 內專考點總覽
 | [[nephrology/calcium-phosphate-disorders#低血鈣\|低血鈣]] | [[nephrology/calcium-phosphate-disorders#🎯 內專考點\|鈣磷鎂異常 Calcium, Phosphate and Magnesium Disorders]] | 1 | 113 |
 | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#嚴重下消化道出血\|嚴重下消化道出血]] | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#🎯 內專考點\|③內專考點 Board Exam Review]] | 1 | 113 |
 | [[critical-care/targeted-temperature-management#Sudden cardiac death 的綜合敘述（含 TTM）\|Sudden cardiac death 的綜合敘述（含 TTM）]] | [[critical-care/targeted-temperature-management#🎯 內專考點\|目標溫度管理 Targeted Temperature Management]] | 1 | 113 |
+| [[nephrology/hematuria#IgAN 的治療\|IgAN 的治療]] | [[nephrology/hematuria#🎯 內專考點\|血尿 Hematuria]] | 1 | 111 |
 | [[nephrology/hemodialysis-emergencies#透析中低血壓\|透析中低血壓]] | [[nephrology/hemodialysis-emergencies#🎯 內專考點\|血液透析急症 Hemodialysis Emergencies]] | 1 | 111 |
 | [[nephrology/hemodialysis-emergencies#Vascular access 理學檢查\|Vascular access 理學檢查]] | [[nephrology/hemodialysis-emergencies#🎯 內專考點\|血液透析急症 Hemodialysis Emergencies]] | 1 | 111 |
 | [[cardiology/atrial-fibrillation/af-exam#瓣膜性 AF 與機械瓣\|瓣膜性 AF 與機械瓣]] | [[cardiology/atrial-fibrillation/af-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 1 | 111 |
@@ -251,6 +256,37 @@ title: 內專考點總覽
 - 107-83｜DM 病人用 thiazide 與 PPI 後手足抽搐
 - 113-64｜補充鎂有幫助的情境，何者除外
 - 112-62｜小細胞肺癌合併 Cushing、cisplatin，K 1.9
+
+### 血尿 Hematuria
+
+**[[nephrology/hematuria#用 urine sediment 定位|用 urine sediment 定位]]**（3 次）
+
+- 106-074｜疾病與 urine cast 的配對：何者不正確？
+- 108-071｜不明原因 AKI，尿中有 RBC cast
+- 114-058｜哪一種 cast 最符合 ATN
+
+**[[nephrology/hematuria#健檢發現血尿：下一步|健檢發現血尿：下一步]]**（4 次）
+
+- 108-072｜36 歲女性血尿合併 proteinuria、RBC cast：最不合適的檢查
+- 111-058｜AUA 2020：哪一種病人要做 CT 或 cystoscopy
+- 112-060｜32 歲女性 dipstick 潛血陽性，鏡檢 RBC 0–2/HPF
+- 110-068｜23 歲男性一次 gross hematuria，檢查幾乎正常
+
+**[[nephrology/hematuria#IgAN 和 postinfectious GN|IgAN 和 postinfectious GN]]**（4 次）
+
+- 113-065｜29 歲女性感冒期間出現深色尿
+- 114-056｜28 歲女性 URI 兩週後血尿、水腫、C3 低
+- 104-079、112-076｜24 歲女性蛋白尿、潛血、C3 與 C4 偏低
+
+**[[nephrology/hematuria#IgAN 的治療|IgAN 的治療]]**（1 次）
+
+- 111-062｜IgAN 用 RAAS blocker 6 個月後蛋白尿上升
+
+**[[nephrology/hematuria#泌尿道腫瘤|泌尿道腫瘤]]**（5 次）
+
+- 107-171、112-142｜抽菸男性 painless gross hematuria，診斷 MIBC
+- 104-178｜70 歲男性腰痛、血尿、腰部腫塊：RCC 的敘述
+- 107-173、110-140｜轉移性 clear cell RCC 的下一步
 
 ### 血液透析急症 Hemodialysis Emergencies
 

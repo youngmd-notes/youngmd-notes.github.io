@@ -518,6 +518,7 @@ flowchart TD
 
 - [[cardiology/dyslipidemia-esc/index|血脂異常 ESC/EAS 指引]]（降血脂藥物、LDL-C 目標）
 - [[therapeutic-plasma-exchange|治療性血漿置換 TPE]]（腎移植後 FSGS 復發的 TPE）
+- [[hematuria|血尿 Hematuria]]（UA 有 hematuria、RBC cast 時的鑑別：glomerular vs nonglomerular、IgAN、IRGN）
 - [[critical-care/thrombotic-microangiopathy|血栓性微血管病變 TMA]]（TTP、aHUS 的分辨與治療）
 
 - [[nejm-cases/nephrology/minimal-change-disease-chylothorax|NEJM 個案：微小變化腎病合併乳糜胸]]（edema 的鑑別推理、MCD）
