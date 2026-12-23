@@ -18,7 +18,11 @@ tags:
 > - **==不要先問「你是哪一種暈」==**：vertigo、presyncope、disequilibrium、lightheadedness 四分類靠的是病人的形容詞，同一個人會講出好幾種，跟著走很容易錯
 > - 改用 **timing＋trigger** 雙軸（TiTrATE、ATTEST），順序固定：
 >   1. **先掃 general medical cause**（ATTEST 的第一個 A：associated symptoms）
->   2. **問 timing 與 trigger** → 分成 **AVS**、**triggered EVS**、**spontaneous EVS**、**chronic**
+>   2. **問 timing 與 trigger** → 分成四個 syndrome（名詞見下方「先認識這幾個名詞」）：
+>      - **AVS**（acute vestibular syndrome）：急性、連續暈好幾天
+>      - **triggered EVS**（triggered episodic vestibular syndrome）：有誘發才暈，每次很短
+>      - **spontaneous EVS**（spontaneous episodic vestibular syndrome）：沒誘發、自己反覆發作
+>      - **chronic**（chronic vestibular syndrome）：持續數月
 >   3. **依 syndrome 選床邊檢查**：AVS → **HINTS plus**；triggered EVS → **Dix-Hallpike**＋orthostatic vital signs；spontaneous EVS → 靠病史與 vascular、cardiac risk
 >   4. **中樞紅旗、心源性紅旗**決定誰要立刻影像、誰要心臟評估
 > - 三個最常錯的直覺：
@@ -27,6 +31,34 @@ tags:
 >   - 「年輕 = vestibular migraine」→ 錯，vertebral artery dissection 與 cardiac syncope 年輕人也有
 > - **==CT 不能排除 posterior fossa stroke==**；發病 48 小時內的 **MRI DWI 也會 false negative**
 > - AVS 病人 **==head impulse test 正常反而危險==**
+
+## 📖 先認識這幾個名詞
+
+這篇從頭到尾都用下面的縮寫，先在這裡一次講清楚。
+
+| 縮寫 | 全名 | 白話 |
+| --- | --- | --- |
+| **AVS** | Acute vestibular syndrome | **急性**發作、**連續不間斷**暈好幾天，不動也暈，常合併 nausea、vomiting、nystagmus、走不穩 |
+| **EVS** | Episodic vestibular syndrome | **一陣一陣**發作，兩次發作之間完全正常；再依有沒有誘發因子分成下面兩種 |
+| **t-EVS**（triggered EVS） | Triggered episodic vestibular syndrome | **有明確誘發**（翻身、站起來、咳嗽）才暈，每次數秒到 1 分鐘內，不動完全不暈 |
+| **s-EVS**（spontaneous EVS） | Spontaneous episodic vestibular syndrome | **沒有誘發**、自己發作，每次數分鐘到數小時 |
+| **CVS**（chronic） | Chronic vestibular syndrome | 持續**數月**，幾乎天天有 |
+| **TiTrATE** | **Ti**ming、**Tr**iggers、**A**nd **T**argeted **E**xam | 問診骨架：先問時序、再問誘發、最後做對應的檢查 |
+| **ATTEST** | **A**ssociated symptoms、**T**iming、**T**riggers、**E**xam **S**igns、**T**esting | 同一套想法，多了第一步「伴隨症狀」，用來先篩內科病因 |
+| **HINTS** | **H**ead **I**mpulse、**N**ystagmus、**T**est of **S**kew | 給 AVS 病人用的三項床邊眼動檢查，分 peripheral 和 central |
+| **HINTS plus** | HINTS＋聽力 | 再加一項：有沒有**新的單側聽力下降** |
+| **Dix-Hallpike** | | 給 t-EVS 病人用的誘發檢查，診斷 posterior canal BPPV |
+| **BPPV** | Benign paroxysmal positional vertigo | 耳石掉進半規管，頭位一變就短暫眩暈 |
+| **VOR** | Vestibulo-ocular reflex | 頭轉動時眼睛自動反向補償的反射；head impulse test 測的就是它 |
+| **AICA** | Anterior inferior cerebellar artery | 同時供應內耳與 brainstem、cerebellum 的血管，梗塞時會「暈＋聽力下降」 |
+| **SCDS** | Superior canal dehiscence syndrome | 上半規管的骨頭有缺口，大聲或用力時會暈 |
+| **PPPD** | Persistent postural-perceptual dizziness | 超過 3 個月的功能性頭暈，站立、移動、視覺擁擠時加重 |
+
+> [!tip] 三個 syndrome 怎麼記
+> 只看兩件事：**連續還是一陣一陣**、**有沒有誘發**。
+> - 連續好幾天 → **AVS**
+> - 一陣一陣＋有誘發 → **t-EVS**
+> - 一陣一陣＋沒誘發 → **s-EVS**
 
 ## 🌳 值班決策流程：先掃內科病因 → timing＋trigger 分型 → 依分型選檢查
 
@@ -50,10 +82,10 @@ tags:
 <div class="oc-time">
 <div class="oc-tt">⏱ 病人的時序 → 先想到什麼 → 床邊做什麼</div>
 <div class="oc-tr oc-th"><div>時序與誘發</div><div>🧠 先想到</div><div>➡️ 下一步</div></div>
-<div class="oc-tr"><div class="oc-sit"><b>AVS</b>：急性發作、<b>連續不間斷</b>數天，到院時還在暈，不動也暈</div><div class="ac-now" data-l="🧠"><b>Vestibular neuritis</b> 對 <b>posterior circulation stroke</b>｜也要想 Wernicke、drug toxicity、labyrinthitis、MS</div><div class="wait" data-l="➡️">有 nystagmus → <b>HINTS plus</b>｜任何一項 central 或有紅旗 → <b>MRI</b></div></div>
-<div class="oc-tr"><div class="oc-sit"><b>Triggered EVS</b>：每次<b>數秒到 1 分鐘內</b>，有明確誘發，<b>不動完全不暈</b></div><div class="ac-now" data-l="🧠">翻身、躺下、抬頭 → <b>BPPV</b>｜站起來 → <b>orthostatic hypotension</b>｜咳嗽、用力、大聲 → <b>SCDS</b>、perilymph fistula</div><div class="yes" data-l="➡️"><b>Dix-Hallpike</b>、supine roll test｜<b>Orthostatic vital signs</b>｜不做 HINTS</div></div>
-<div class="oc-tr"><div class="oc-sit"><b>Spontaneous EVS</b>：反覆發作、<b>沒有誘發</b>，數分鐘到數小時，常常到院時已經好了</div><div class="ac-now" data-l="🧠"><b>Vestibular migraine</b>｜<b>Ménière disease</b>｜<b>Posterior circulation TIA</b>｜<b>Arrhythmia</b>｜panic attack</div><div class="wait" data-l="➡️">床邊檢查多半正常 → 靠<b>病史＋vascular risk＋ECG</b>｜懷疑 TIA 就照 TIA 處理</div></div>
-<div class="oc-tr"><div class="oc-sit"><b>Chronic</b>：持續數月，幾乎天天有</div><div class="ac-now" data-l="🧠"><b>PPPD</b>｜<b>bilateral vestibulopathy</b>｜cerebellar degeneration｜polyneuropathy｜多感覺系統退化｜<b>藥物</b></div><div class="yes" data-l="➡️">問最早怎麼開始｜看 gait、sensory、用藥｜oscillopsia → 想 bilateral vestibulopathy</div></div>
+<div class="oc-tr"><div class="oc-sit"><b>AVS</b>（acute vestibular syndrome）：急性發作、<b>連續不間斷</b>數天，到院時還在暈，不動也暈</div><div class="ac-now" data-l="🧠"><b>Vestibular neuritis</b> 對 <b>posterior circulation stroke</b>｜也要想 Wernicke、drug toxicity、labyrinthitis、MS</div><div class="wait" data-l="➡️">有 nystagmus → <b>HINTS plus</b>｜任何一項 central 或有紅旗 → <b>MRI</b></div></div>
+<div class="oc-tr"><div class="oc-sit"><b>Triggered EVS</b>（有誘發的 episodic vestibular syndrome）：每次<b>數秒到 1 分鐘內</b>，有明確誘發，<b>不動完全不暈</b></div><div class="ac-now" data-l="🧠">翻身、躺下、抬頭 → <b>BPPV</b>｜站起來 → <b>orthostatic hypotension</b>｜咳嗽、用力、大聲 → <b>SCDS</b>（superior canal dehiscence syndrome）、perilymph fistula</div><div class="yes" data-l="➡️"><b>Dix-Hallpike</b>、supine roll test｜<b>Orthostatic vital signs</b>｜不做 HINTS</div></div>
+<div class="oc-tr"><div class="oc-sit"><b>Spontaneous EVS</b>（沒誘發的 episodic vestibular syndrome）：反覆發作、<b>沒有誘發</b>，數分鐘到數小時，常常到院時已經好了</div><div class="ac-now" data-l="🧠"><b>Vestibular migraine</b>｜<b>Ménière disease</b>｜<b>Posterior circulation TIA</b>｜<b>Arrhythmia</b>｜panic attack</div><div class="wait" data-l="➡️">床邊檢查多半正常 → 靠<b>病史＋vascular risk＋ECG</b>｜懷疑 TIA 就照 TIA 處理</div></div>
+<div class="oc-tr"><div class="oc-sit"><b>Chronic</b>：持續數月，幾乎天天有</div><div class="ac-now" data-l="🧠"><b>PPPD</b>（persistent postural-perceptual dizziness）｜<b>bilateral vestibulopathy</b>｜cerebellar degeneration｜polyneuropathy｜多感覺系統退化｜<b>藥物</b></div><div class="yes" data-l="➡️">問最早怎麼開始｜看 gait、sensory、用藥｜oscillopsia → 想 bilateral vestibulopathy</div></div>
 <div class="oc-tf">陷阱：<b>「頭一動更暈」沒有鑑別力</b>，peripheral 與 central 都會（exacerbated）｜只有「<b>不動完全沒症狀、一動才出現</b>」才算 triggered</div>
 </div>
 
@@ -144,7 +176,7 @@ tags:
 | Drug toxicity | Phenytoin、carbamazepine、lithium、alcohol |
 | Multiple sclerosis | 年輕、過去有其他神經學發作 |
 
-### Triggered EVS
+### Triggered EVS（t-EVS，triggered episodic vestibular syndrome）
 
 每次發作**數秒到 1 分鐘內**，有明確的外部誘發因子，兩次發作之間完全正常。
 
@@ -160,7 +192,7 @@ tags:
 > [!warning] Pitfall：central positional vertigo
 > Dix-Hallpike 誘發的 nystagmus 如果是 **downbeat**、**沒有 latency**、**不會 fatigue**，或 repositioning 做了無效，要想到 posterior fossa lesion，不要一直當 BPPV 轉頭。
 
-### Spontaneous EVS
+### Spontaneous EVS（s-EVS，spontaneous episodic vestibular syndrome）
 
 反覆發作，但找不到外部誘發因子。
 
@@ -179,7 +211,7 @@ tags:
 - **TIA**：只有數秒的發作比較不像 TIA，典型是數分鐘；isolated vertigo 也可以是 posterior circulation TIA 唯一的表現
 - **心源性**：這一格最容易被漏掉。有心源性紅旗的病人==不要只往 ENT 方向想==，ECG 與必要時的長時間 monitoring 才是重點，細節見 [[cardiology/syncope/symptom-to-diagnosis/syncope-4-arrhythmia|Cardiac syncope 的線索]]
 
-### Chronic vestibular syndrome
+### Chronic vestibular syndrome（CVS）
 
 症狀持續數月，或幾乎天天存在。
 
