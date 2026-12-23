@@ -1616,6 +1616,7 @@ title: 內專考點總覽
 - [[emergency-medicine/obgyn-emergencies/ob-8-pelvic-inflammatory-disease|⑧ 骨盆腔發炎 Pelvic Inflammatory Disease]]（急診醫學 Emergency Medicine）
 - [[emergency-medicine/obgyn-emergencies/ob-9-breast-disorders|⑨ 乳房疾病 Breast Disorders]]（急診醫學 Emergency Medicine）
 - [[approach/hemoptysis|咳血 Approach to Hemoptysis]]（Approach 大全 Approach to the Patient）
+- [[approach/hints-exam|HINTS plus 床邊實作 HINTS Plus Step by Step]]（Approach 大全 Approach to the Patient）
 - [[approach/palpitations|心悸 Approach to Palpitations]]（Approach 大全 Approach to the Patient）
 
 點開各考點即可跳到筆記裡的題目重點卡；原題與詳解請到 [內專刷題網站](http://imboard.dirty-wolf.com/) 依題號查詢。

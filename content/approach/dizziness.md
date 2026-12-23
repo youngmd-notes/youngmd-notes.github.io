@@ -231,6 +231,9 @@ tags:
 
 ### HINTS plus：只給 AVS 用
 
+> [!tip] 不知道 HINTS 怎麼做？
+> 逐步操作、示意圖、口袋版與病歷寫法見 [[approach/hints-exam|HINTS plus 床邊實作]]。
+
 對象是「**急性、持續、正在有 nystagmus**」的病人，不是所有頭暈都能套。
 
 | 項目 | Peripheral（neuritis） | Central（stroke） |
@@ -479,6 +482,7 @@ tags:
 
 ## 相關筆記
 
+- [[approach/hints-exam|HINTS plus 床邊實作（逐步操作與示意圖）]]
 - [[emergency-medicine/neuro-emergencies/ne-6-vertigo|急診 Vertigo（Dix-Hallpike、Epley、HINTS plus 的做法與治療）]]
 - [[emergency-medicine/ed-survival/ed-2-chief-complaints|急診生存② 五大主訴（頭暈的 NE 範本與檢查表）]]
 - [[emergency-medicine/neuro-emergencies/ne-3-stroke-tia|Stroke 與 TIA]]、[[emergency-medicine/neuro-emergencies/ne-5-ataxia-gait|Ataxia 與步態異常]]

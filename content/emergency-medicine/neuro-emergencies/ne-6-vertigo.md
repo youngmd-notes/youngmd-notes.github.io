@@ -240,6 +240,7 @@ Central 前庭症狀的藥物：TCA、neuroleptic、opioid、alcohol、phencycli
 
 ## 相關筆記
 
+- [[approach/hints-exam|HINTS plus 床邊實作（逐步操作與示意圖）]]
 - [[approach/dizziness|頭暈 Approach to Dizziness（timing＋trigger 分型、問診清單、內科病因）]]
 - [[emergency-medicine/neuro-emergencies/index|神經科急診總綱]]
 - [[emergency-medicine/ed-survival/ed-2-chief-complaints|急診生存② 常見主訴（頭暈、HINTS 示範截圖）]]

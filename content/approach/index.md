@@ -21,6 +21,7 @@ tags:
 | --- | --- | --- |
 | ❤️ 心血管 | [[approach/palpitations\|心悸 Palpitations]] | Ch 43 |
 | 🫁 呼吸 | [[approach/hemoptysis\|咳血 Hemoptysis]] | Ch 39 |
+| 🧠 神經 | [[approach/hints-exam\|HINTS plus 床邊實作]]（頭暈的配套技巧篇） | 依 HINTS 原始文獻與 GRACE-3 |
 | 🧠 神經 | [[approach/dizziness\|頭暈 Dizziness]] | Dizziness and Vertigo（依 Young 的整理稿，TiTrATE、ATTEST 架構） |
 
 下方會自動列出這個分類裡的所有筆記。
