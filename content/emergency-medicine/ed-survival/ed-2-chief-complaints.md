@@ -298,6 +298,7 @@ tags:
 
 ## 相關筆記
 
+- [[approach/dizziness|頭暈 Approach to Dizziness（timing＋trigger 分型與完整問診清單）]]
 - [[emergency-medicine/ed-survival/index|急診生存總覽]]
 - [[emergency-medicine/ed-survival/ed-3-medical-emergencies|③ 內科急症處置重點]]
 - [[cardiology/acs-esc-2023/index|ACS（ESC 2023）]]

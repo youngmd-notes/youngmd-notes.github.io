@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **617 次考題**，分布在 **49 篇筆記、209 個考點**。
+目前共整理 **620 次考題**，分布在 **50 篇筆記、211 個考點**。
 
 ## 最常考的考點
 
@@ -139,6 +139,7 @@ title: 內專考點總覽
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Cholecystitis 的手術時機\|Cholecystitis 的手術時機]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 111、112 |
 | [[critical-care/cerebrovascular/cv-exam#SAH 後低血鈉\|SAH 後低血鈉]] | [[critical-care/cerebrovascular/cv-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 110、112 |
 | [[emergency-medicine/neuro-emergencies/ne-exam#SAH 後低血鈉\|SAH 後低血鈉]] | [[emergency-medicine/neuro-emergencies/ne-exam#🎯 內專考點\|🎯神經科急診考點：急專與內專]] | 2 | 110、112 |
+| [[approach/dizziness#Orthostatic 頭暈：站起來才暈，找背後的原因\|Orthostatic 頭暈：站起來才暈，找背後的原因]] | [[approach/dizziness#🎯 內專考點\|頭暈 Approach to Dizziness]] | 2 | 107、112 |
 | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#Pre-excited AF：哪些藥不能給\|Pre-excited AF：哪些藥不能給]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 2 | 105、111 |
 | [[cardiology/resuscitation-aha-2025/cpr25-exam#AMI 後心室心律不整與猝死預防\|AMI 後心室心律不整與猝死預防]] | [[cardiology/resuscitation-aha-2025/cpr25-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 106、111 |
 | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#Brugada syndrome\|Brugada syndrome]] | [[cardiology/syncope/symptom-to-diagnosis/syncope-exam#🎯 內專考點\|⑧內專考點 Board Exam Review]] | 2 | 105、111 |
@@ -176,6 +177,7 @@ title: 內專考點總覽
 | [[nephrology/calcium-phosphate-disorders#低血鈣\|低血鈣]] | [[nephrology/calcium-phosphate-disorders#🎯 內專考點\|鈣磷鎂異常 Calcium, Phosphate and Magnesium Disorders]] | 1 | 113 |
 | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#嚴重下消化道出血\|嚴重下消化道出血]] | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#🎯 內專考點\|③內專考點 Board Exam Review]] | 1 | 113 |
 | [[critical-care/targeted-temperature-management#Sudden cardiac death 的綜合敘述（含 TTM）\|Sudden cardiac death 的綜合敘述（含 TTM）]] | [[critical-care/targeted-temperature-management#🎯 內專考點\|目標溫度管理 Targeted Temperature Management]] | 1 | 113 |
+| [[approach/dizziness#Hyperviscosity：頭暈＋頭痛＋Hb 很高\|Hyperviscosity：頭暈＋頭痛＋Hb 很高]] | [[approach/dizziness#🎯 內專考點\|頭暈 Approach to Dizziness]] | 1 | 112 |
 | [[nephrology/hematuria#IgAN 的治療\|IgAN 的治療]] | [[nephrology/hematuria#🎯 內專考點\|血尿 Hematuria]] | 1 | 111 |
 | [[nephrology/hemodialysis-emergencies#透析中低血壓\|透析中低血壓]] | [[nephrology/hemodialysis-emergencies#🎯 內專考點\|血液透析急症 Hemodialysis Emergencies]] | 1 | 111 |
 | [[nephrology/hemodialysis-emergencies#Vascular access 理學檢查\|Vascular access 理學檢查]] | [[nephrology/hemodialysis-emergencies#🎯 內專考點\|血液透析急症 Hemodialysis Emergencies]] | 1 | 111 |
@@ -1534,6 +1536,19 @@ title: 內專考點總覽
 
 - 110-064、113-075｜CKD G4 糖尿病人，AG 26 的代謝性酸中毒、bicarbonate 矯正不了
 
+## Approach 大全 Approach to the Patient
+
+### 頭暈 Approach to Dizziness
+
+**[[approach/dizziness#Orthostatic 頭暈：站起來才暈，找背後的原因|Orthostatic 頭暈：站起來才暈，找背後的原因]]**（2 次）
+
+- 107-086｜68 歲男性，站立時頭暈＋nephrotic syndrome＋下肢感覺異常＋Bence Jones protein
+- 112-065｜75 歲男性，站起來頭暈＋polyuria＋Na 152
+
+**[[approach/dizziness#Hyperviscosity：頭暈＋頭痛＋Hb 很高|Hyperviscosity：頭暈＋頭痛＋Hb 很高]]**（1 次）
+
+- 112-130｜女性，頭暈、頭痛，Hb 18.1、Hct 54%：驗哪個基因？
+
 ## 還沒有內專考點的筆記
 
 - [[nephrology/hyponatremia|低血鈉 Hyponatremia]]（腎臟科 Nephrology）
@@ -1600,5 +1615,7 @@ title: 內專考點總覽
 - [[emergency-medicine/obgyn-emergencies/ob-7-vulvovaginitis|⑦ 外陰陰道炎 Vulvovaginitis]]（急診醫學 Emergency Medicine）
 - [[emergency-medicine/obgyn-emergencies/ob-8-pelvic-inflammatory-disease|⑧ 骨盆腔發炎 Pelvic Inflammatory Disease]]（急診醫學 Emergency Medicine）
 - [[emergency-medicine/obgyn-emergencies/ob-9-breast-disorders|⑨ 乳房疾病 Breast Disorders]]（急診醫學 Emergency Medicine）
+- [[approach/hemoptysis|咳血 Approach to Hemoptysis]]（Approach 大全 Approach to the Patient）
+- [[approach/palpitations|心悸 Approach to Palpitations]]（Approach 大全 Approach to the Patient）
 
 點開各考點即可跳到筆記裡的題目重點卡；原題與詳解請到 [內專刷題網站](http://imboard.dirty-wolf.com/) 依題號查詢。

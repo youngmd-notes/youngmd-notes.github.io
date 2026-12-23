@@ -18,6 +18,7 @@ const ORDER = [
   "emergency-medicine",
   "pharmacology",
   "teaching",
+  "approach",
 ]
 
 const titleOf = (text) => {

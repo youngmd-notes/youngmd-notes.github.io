@@ -162,6 +162,7 @@ tags:
 
 ## 相關筆記
 
+- [[approach/dizziness|頭暈 Approach to Dizziness]]（心源性紅旗、spontaneous EVS 要想 arrhythmia）
 - [[cardiology/syncope/index|暈厥 Syncope]]（palpitations 合併 syncope 是高危線索）
 - [[cardiology/atrial-fibrillation/index|心房顫動 AF]]（irregular＋sustained palpitations）
 - [[cardiology/ventricular-arrhythmia-esc-2022/index|心室心律不整與猝死預防 VA & SCD（ESC 2022）]]
