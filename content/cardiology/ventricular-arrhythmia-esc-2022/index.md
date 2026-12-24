@@ -266,6 +266,7 @@ LQTS 先用 Table 10 算分數，Figure 29–30 是 ECG，處理走 Figure 31；
 
 ## 相關筆記
 
+- [[emergency-medicine/cardiac-rhythm/index|心律不整急診（Tintinalli Ch 18）：值班流程、AV block、AF、寬 QRS、WPW]]
 - [[cardiology/resuscitation-aha-2025/index|心肺復甦與急救 CPR & ECC（2025 AHA）]]
 - [[cardiology/heart-failure-esc-2026/index|心衰竭 HF（ESC 2026）]]（FMT、ICD、CRT）
 - [[cardiology/acs-esc-2023/index|急性冠心症 ACS（ESC 2023）]]

@@ -162,6 +162,7 @@ tags:
 
 ## 相關筆記
 
+- [[emergency-medicine/cardiac-rhythm/index|心律不整急診（Tintinalli Ch 18）：值班流程、AV block、AF、寬 QRS、WPW]]
 - [[approach/dizziness|頭暈 Approach to Dizziness]]（心源性紅旗、spontaneous EVS 要想 arrhythmia）
 - [[cardiology/syncope/index|暈厥 Syncope]]（palpitations 合併 syncope 是高危線索）
 - [[cardiology/atrial-fibrillation/index|心房顫動 AF]]（irregular＋sustained palpitations）

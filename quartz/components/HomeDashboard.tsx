@@ -34,6 +34,7 @@ const ONCALL: [string, string][] = [
   ["emergency-medicine/ed-survival/index", "急診生存"],
   ["emergency-medicine/obgyn-emergencies/index", "婦產科急診"],
   ["emergency-medicine/neuro-emergencies/index", "神經科急診"],
+  ["emergency-medicine/cardiac-rhythm/index", "心律不整"],
   ["cardiology/resuscitation-aha-2025/index", "CPR／ACLS"],
   ["cardiology/acs-esc-2023/index", "ACS"],
   ["cardiology/atrial-fibrillation/index", "AF"],

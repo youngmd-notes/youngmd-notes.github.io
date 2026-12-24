@@ -1589,6 +1589,13 @@ title: 內專考點總覽
 - [[critical-care/cerebrovascular/cv-5-drug-dosing|⑤急性期用藥與劑量 Acute Stroke Drug Dosing]]（重症醫學 Critical Care）
 - [[critical-care/cerebrovascular/index|重症腦血管疾病 Cerebrovascular Disease in the ICU]]（重症醫學 Critical Care）
 - [[critical-care/icu-book/index|重症醫學教科書 The ICU Book]]（重症醫學 Critical Care）
+- [[emergency-medicine/cardiac-rhythm/cr-1-approach-drugs|心律不整①初步評估、藥物與電]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/cardiac-rhythm/cr-2-brady-av-block|心律不整②Bradydysrhythmia 與 AV block]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/cardiac-rhythm/cr-3-narrow-tachy|心律不整③Ectopic beats 與 narrow-complex tachycardia]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/cardiac-rhythm/cr-4-wide-tachy|心律不整④Wide-complex tachycardia、VT、VF]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/cardiac-rhythm/cr-5-wpw-channelopathy|心律不整⑤WPW 與會猝死的 ECG]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/cardiac-rhythm/cr-exam|🎯心律不整急診考點：急專與內專]]（急診醫學 Emergency Medicine）
+- [[emergency-medicine/cardiac-rhythm/index|心律不整急診 Cardiac Rhythm Disturbances]]（急診醫學 Emergency Medicine）
 - [[emergency-medicine/ed-survival/ed-1-workflow|① 急診上班流程、病歷與系統 ED Workflow]]（急診醫學 Emergency Medicine）
 - [[emergency-medicine/ed-survival/ed-2-chief-complaints|② 急診五大主訴 Chest Pain, Abdominal Pain, Fever, Dyspnea, Dizziness]]（急診醫學 Emergency Medicine）
 - [[emergency-medicine/ed-survival/ed-3-medical-emergencies|③ 急診內科急症處置重點 ED Medical Emergencies]]（急診醫學 Emergency Medicine）

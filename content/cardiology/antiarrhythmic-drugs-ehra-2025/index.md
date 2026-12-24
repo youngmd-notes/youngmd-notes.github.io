@@ -270,6 +270,7 @@ tags:
 
 ## 相關筆記
 
+- [[emergency-medicine/cardiac-rhythm/index|心律不整急診（Tintinalli Ch 18）：值班流程、AV block、AF、寬 QRS、WPW]]
 - [[cardiology/atrial-fibrillation/index|心房顫動 AF（ESC 2024）]]
 - [[cardiology/ventricular-arrhythmia-esc-2022/index|心室心律不整與猝死預防（ESC 2022）]]
 - [[cardiology/resuscitation-aha-2025/index|心肺復甦與急救 CPR & ECC（2025 AHA）]]

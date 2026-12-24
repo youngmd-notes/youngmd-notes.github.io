@@ -77,6 +77,7 @@ cssclasses:
 
 ## 相關筆記
 
+- [[emergency-medicine/cardiac-rhythm/index|心律不整急診（Tintinalli Ch 18）：值班流程、AV block、AF、寬 QRS、WPW]]
 - [[emergency-medicine/obgyn-emergencies/index|婦產科急診]]
 - [[emergency-medicine/neuro-emergencies/index|神經科急診]]
 - [[emergency-medicine/poisoning-general-management|中毒病人的一般處置]]
