@@ -1479,6 +1479,7 @@ tags:
 ## 相關筆記
 
 - [[critical-care/icu-sedation|ICU 止痛、鎮靜與肌肉鬆弛劑]]（RASS、propofol／dex、cisatracurium、TOF）
+- [[critical-care/patient-ventilator-synchrony|病人與呼吸器同步]]（PC mode 看波形：double trigger、ineffective trigger、先調呼吸器再談鎮靜）
 - [[critical-care/index|重症醫學]]
 - [[critical-care/icu-book/icu-11-fluid-management|ICU Book 11｜輸液管理]]（fluid responsiveness、de-resuscitation）
 - [[critical-care/icu-book/icu-10-iv-fluids|ICU Book 10｜靜脈輸液]]

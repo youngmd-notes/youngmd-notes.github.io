@@ -6,7 +6,7 @@ title: 內專考點總覽
 > 這頁會**自動彙整**所有筆記裡的「🎯 內專考點」，每次網站更新時重新產生，不需要手動編輯。
 > 「考過次數」把重複出現的同一題分開計算（例如 106-132／108-94 算 2 次），越多次代表越常考。
 
-目前共整理 **620 次考題**，分布在 **50 篇筆記、211 個考點**。
+目前共整理 **625 次考題**，分布在 **51 篇筆記、214 個考點**。
 
 ## 最常考的考點
 
@@ -122,6 +122,7 @@ title: 內專考點總覽
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Gallstone pancreatitis\|Gallstone pancreatitis]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 109、114 |
 | [[critical-care/cerebrovascular/cv-exam#缺血性中風的血壓\|缺血性中風的血壓]] | [[critical-care/cerebrovascular/cv-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 107、114 |
 | [[critical-care/icu-book/icu-11-fluid-management#Sepsis 初始輸液\|Sepsis 初始輸液]] | [[critical-care/icu-book/icu-11-fluid-management#🎯 內專考點\|ICU Book 11｜輸液管理 Fluid Management]] | 2 | 105、114 |
+| [[critical-care/patient-ventilator-synchrony#Auto-PEEP：吐氣流速回不到 0\|Auto-PEEP：吐氣流速回不到 0]] | [[critical-care/patient-ventilator-synchrony#🎯 內專考點\|病人與呼吸器同步 Patient-Ventilator Synchrony]] | 2 | 107、114 |
 | [[critical-care/thrombotic-microangiopathy#TTP 的辨識與處置\|TTP 的辨識與處置]] | [[critical-care/thrombotic-microangiopathy#🎯 內專考點\|血栓性微血管病變 TTP、HUS and Thrombotic Microangiopathies]] | 2 | 107、114 |
 | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#指引觀念與預防\|指引觀念與預防]] | [[cardiology/chronic-coronary-syndrome-esc-2024/ccs24-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 109、113 |
 | [[cardiology/dyslipidemia-esc/lipid-esc-exam#Statin 機轉、副作用與指引演變\|Statin 機轉、副作用與指引演變]] | [[cardiology/dyslipidemia-esc/lipid-esc-exam#🎯 內專考點\|⑧內專考點 Board Exam Points]] | 2 | 104、113 |
@@ -138,6 +139,7 @@ title: 內專考點總覽
 | [[cardiology/resuscitation-aha-2025/cpr25-exam#心跳停止的第一步與心律判讀\|心跳停止的第一步與心律判讀]] | [[cardiology/resuscitation-aha-2025/cpr25-exam#🎯 內專考點\|⑤內專考點 Board Exam Review]] | 2 | 106、112 |
 | [[gastroenterology/acute-biliary-infection/tg18-exam#Cholecystitis 的手術時機\|Cholecystitis 的手術時機]] | [[gastroenterology/acute-biliary-infection/tg18-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 111、112 |
 | [[critical-care/cerebrovascular/cv-exam#SAH 後低血鈉\|SAH 後低血鈉]] | [[critical-care/cerebrovascular/cv-exam#🎯 內專考點\|⑥內專考點 Board Exam Review]] | 2 | 110、112 |
+| [[critical-care/patient-ventilator-synchrony#呼吸器病人突然惡化：DOPE 與 tension pneumothorax\|呼吸器病人突然惡化：DOPE 與 tension pneumothorax]] | [[critical-care/patient-ventilator-synchrony#🎯 內專考點\|病人與呼吸器同步 Patient-Ventilator Synchrony]] | 2 | 111、112 |
 | [[emergency-medicine/neuro-emergencies/ne-exam#SAH 後低血鈉\|SAH 後低血鈉]] | [[emergency-medicine/neuro-emergencies/ne-exam#🎯 內專考點\|🎯神經科急診考點：急專與內專]] | 2 | 110、112 |
 | [[approach/dizziness#Orthostatic 頭暈：站起來才暈，找背後的原因\|Orthostatic 頭暈：站起來才暈，找背後的原因]] | [[approach/dizziness#🎯 內專考點\|頭暈 Approach to Dizziness]] | 2 | 107、112 |
 | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#Pre-excited AF：哪些藥不能給\|Pre-excited AF：哪些藥不能給]] | [[cardiology/antiarrhythmic-drugs-ehra-2025/aad25-exam#🎯 內專考點\|⑧內專考點 Board Exam Review（抗心律不整藥）]] | 2 | 105、111 |
@@ -177,6 +179,7 @@ title: 內專考點總覽
 | [[nephrology/calcium-phosphate-disorders#低血鈣\|低血鈣]] | [[nephrology/calcium-phosphate-disorders#🎯 內專考點\|鈣磷鎂異常 Calcium, Phosphate and Magnesium Disorders]] | 1 | 113 |
 | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#嚴重下消化道出血\|嚴重下消化道出血]] | [[gastroenterology/upper-gi-bleeding-acg/ugib-exam#🎯 內專考點\|③內專考點 Board Exam Review]] | 1 | 113 |
 | [[critical-care/targeted-temperature-management#Sudden cardiac death 的綜合敘述（含 TTM）\|Sudden cardiac death 的綜合敘述（含 TTM）]] | [[critical-care/targeted-temperature-management#🎯 內專考點\|目標溫度管理 Targeted Temperature Management]] | 1 | 113 |
+| [[critical-care/patient-ventilator-synchrony#從波形認模式：trigger 與 cycle\|從波形認模式：trigger 與 cycle]] | [[critical-care/patient-ventilator-synchrony#🎯 內專考點\|病人與呼吸器同步 Patient-Ventilator Synchrony]] | 1 | 112 |
 | [[approach/dizziness#Hyperviscosity：頭暈＋頭痛＋Hb 很高\|Hyperviscosity：頭暈＋頭痛＋Hb 很高]] | [[approach/dizziness#🎯 內專考點\|頭暈 Approach to Dizziness]] | 1 | 112 |
 | [[nephrology/hematuria#IgAN 的治療\|IgAN 的治療]] | [[nephrology/hematuria#🎯 內專考點\|血尿 Hematuria]] | 1 | 111 |
 | [[nephrology/hemodialysis-emergencies#透析中低血壓\|透析中低血壓]] | [[nephrology/hemodialysis-emergencies#🎯 內專考點\|血液透析急症 Hemodialysis Emergencies]] | 1 | 111 |
@@ -1405,6 +1408,21 @@ title: 內專考點總覽
 
 - 104-171｜以 SVC syndrome 為首發表現的 SCLC：分期還要做什麼？
 - 105-179｜乳癌 CAF 化療後第 8 天高燒、WBC 490：下一步？
+
+### 病人與呼吸器同步 Patient-Ventilator Synchrony
+
+**[[critical-care/patient-ventilator-synchrony#從波形認模式：trigger 與 cycle|從波形認模式：trigger 與 cycle]]**（1 次）
+
+- 112-030｜ARDS 病人的呼吸器波形：這是哪個模式？
+
+**[[critical-care/patient-ventilator-synchrony#Auto-PEEP：吐氣流速回不到 0|Auto-PEEP：吐氣流速回不到 0]]**（2 次）
+
+- 114-036｜Asthma 插管後突然低血壓，波形顯示吐氣流速沒有回到 0
+- 107-041｜COPD 插管，一小時內 PIP 與 Pplat 都上升、血壓下降
+
+**[[critical-care/patient-ventilator-synchrony#呼吸器病人突然惡化：DOPE 與 tension pneumothorax|呼吸器病人突然惡化：DOPE 與 tension pneumothorax]]**（2 次）
+
+- 111-034、112-034｜呼吸器使用中突然 SpO2 與血壓下降、右側呼吸音減低
 
 ### 重症社區型肺炎 Severe Community-Acquired Pneumonia
 
