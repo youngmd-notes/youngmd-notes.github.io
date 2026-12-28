@@ -45,6 +45,7 @@ const ONCALL: [string, string][] = [
   ["nephrology/hyponatremia", "低血鈉"],
   ["endocrinology/dka-hhs", "DKA／HHS"],
   ["neurology/seizure-management", "Seizure"],
+  ["critical-care/ventilator-troubleshooting", "呼吸器 alarm"],
   ["emergency-medicine/poisoning-general-management", "中毒"],
   ["critical-care/ards", "ARDS"],
   ["critical-care/icu-sedation", "ICU 鎮靜"],

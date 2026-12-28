@@ -1607,6 +1607,7 @@ title: 內專考點總覽
 - [[critical-care/cerebrovascular/cv-5-drug-dosing|⑤急性期用藥與劑量 Acute Stroke Drug Dosing]]（重症醫學 Critical Care）
 - [[critical-care/cerebrovascular/index|重症腦血管疾病 Cerebrovascular Disease in the ICU]]（重症醫學 Critical Care）
 - [[critical-care/icu-book/index|重症醫學教科書 The ICU Book]]（重症醫學 Critical Care）
+- [[critical-care/ventilator-troubleshooting|呼吸器 Troubleshooting 實戰（PC mode） Ventilator Troubleshooting]]（重症醫學 Critical Care）
 - [[emergency-medicine/cardiac-rhythm/cr-1-approach-drugs|心律不整①初步評估、藥物與電]]（急診醫學 Emergency Medicine）
 - [[emergency-medicine/cardiac-rhythm/cr-2-brady-av-block|心律不整②Bradydysrhythmia 與 AV block]]（急診醫學 Emergency Medicine）
 - [[emergency-medicine/cardiac-rhythm/cr-3-narrow-tachy|心律不整③Ectopic beats 與 narrow-complex tachycardia]]（急診醫學 Emergency Medicine）

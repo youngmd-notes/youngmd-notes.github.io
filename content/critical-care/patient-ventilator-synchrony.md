@@ -40,6 +40,7 @@ tags:
 > - 這一章沒有被更新版指引取代的內容；相關的鎮靜選藥（PADIS 2025）見 [[critical-care/icu-sedation|ICU 止痛、鎮靜與肌肉鬆弛劑]]
 > - 和 [[critical-care/ards|ARDS]] 分工：那篇講**肺保護通氣怎麼設、P-SILI、NMBA**；這篇講**病人和機器對不上時怎麼看波形、怎麼調**
 > - **怎麼讀**：🔰 重症小白先讀（照著做）→ 🗺️ 總綱（值班一張圖）→ 📚 原書深入（為什麼）
+> - **練習本**：讀完到 [[critical-care/ventilator-troubleshooting|呼吸器 Troubleshooting 實戰]] 做 14 個病例（面板判讀、alarm 對照、overdrive、low Vt 的鑑別）
 
 ## 🔰 重症小白先讀：呼吸器一直叫、病人在「fight」
 
@@ -216,7 +217,7 @@ PC 正常波形只要記三件事：
   - **給太多**：Pinsp／PS 太高 → Vt 大、吐氣時間不夠 → auto-PEEP 更嚴重
 - **🫁 PC 怎麼調**：
   1. **降 Pinsp 或 PS**（Vt 小一點，氣比較吐得完）
-  2. **延長吐氣時間**：縮短 Ti、降設定的 RR；PS 則**調高 cycle-off %**
+  2. **延長吐氣時間**：**降設定的 RR**（最有效）；Ti 明顯太長才縮短；PS 則**調高 cycle-off %**
   3. **PEEP 往 intrinsic PEEP 靠近**（縮小病人要克服的差距）
   4. 治療 bronchospasm、抽痰；檢查 trigger 靈敏度；**減少鎮靜**
 
@@ -454,7 +455,7 @@ PC 正常波形只要記三件事：
 
 | 波形看到 | 是什麼 | PC-AC 先動 | PS 先動 | 動完要檢查 |
 | --- | --- | --- | --- | --- |
-| 吐氣段小凹、沒送氣 | Ineffective trigger | **降 Pinsp**、縮 Ti 或降 RR（延長吐氣）、PEEP 往 intrinsic PEEP 靠近 | **降 PS**、**調高 cycle-off %** | 吐氣流速回到 0 了嗎；白費的那幾口有沒有變少 |
+| 吐氣段小凹、沒送氣 | Ineffective trigger | **降 Pinsp**、**降 RR**（延長吐氣；Ti 太長才縮）、PEEP 往 intrinsic PEEP 靠近 | **降 PS**、**調高 cycle-off %** | 吐氣流速回到 0 了嗎；白費的那幾口有沒有變少 |
 | 沒吸就送、RR 快 | Autotrigger | 倒積水、找漏氣、trigger 調鈍 | 同左 | PaCO2、病人自己的 RR |
 | 深鎮靜、機器啟動後才出力 | Reverse trigger | 減鎮靜、調設定 RR | 通常不會在 PS 出現 | 有沒有疊氣 |
 | 壓力吸凹、流速不遞減、Vt 大 | Flow asynchrony | **縮短 rise time**、**加 RR**（overdrive） | 縮短 rise time；PS 不足才加 | **Vt（mL/kg PBW）**、P0.1 |
@@ -719,7 +720,7 @@ PC 正常波形只要記三件事：
 <div class="oc-rxh">🫁 PC mode 怎麼調（依原書原則改寫成 PC 的旋鈕；一次動一個，看 10–20 口）</div>
 <div class="oc-rr"><div class="oc-k k-r">1</div><div class="oc-if"><b>Double trigger</b><br/>機器 Ti ＜ neural Ti</div><div class="oc-drug"><b>加長 Ti</b>（每次 0.1–0.2 秒）｜PS：調低 cycle-off %｜檢查吐氣流速仍回到 0、Vt 沒有變太大｜原書：比加鎮靜有效</div></div>
 <div class="oc-rr"><div class="oc-k k-o">2</div><div class="oc-if"><b>吸氣末尖角</b><br/>機器 Ti ＞ neural Ti</div><div class="oc-drug">PC-AC：<b>縮短 Ti</b>｜PS：<b>調高 cycle-off %</b> → Vt、auto-PEEP、吸氣負擔都下降｜obstructive、細管子容易發生</div></div>
-<div class="oc-rr"><div class="oc-k k-a">3</div><div class="oc-if"><b>Ineffective trigger</b><br/>多半是 auto-PEEP</div><div class="oc-drug"><b>降 Pinsp／PS</b>｜<b>延長吐氣</b>（縮 Ti、降 RR、PS 調高 cycle-off %）｜<b>PEEP 往 intrinsic PEEP 靠近</b>｜bronchodilator、抽痰｜<b>減鎮靜</b>、檢查 trigger 靈敏度</div></div>
+<div class="oc-rr"><div class="oc-k k-a">3</div><div class="oc-if"><b>Ineffective trigger</b><br/>多半是 auto-PEEP</div><div class="oc-drug"><b>降 Pinsp／PS</b>｜<b>延長吐氣</b>（<b>降 RR</b> 為主、Ti 太長才縮、PS 調高 cycle-off %）｜<b>PEEP 往 intrinsic PEEP 靠近</b>｜bronchodilator、抽痰｜<b>減鎮靜</b>、檢查 trigger 靈敏度</div></div>
 <div class="oc-rr"><div class="oc-k k-g">4</div><div class="oc-if"><b>Flow asynchrony</b><br/>drive 太高</div><div class="oc-drug"><b>縮短 rise time</b>｜<b>Overdrive：先加 RR</b>｜處理 drive 的原因｜不要一直降 PS／Pinsp（病人會更用力，Vt 不見得變小）</div></div>
 <div class="oc-rr"><div class="oc-k k-o">5</div><div class="oc-if"><b>Autotrigger／reverse trigger</b></div><div class="oc-drug">Autotrigger：<b>倒積水、找漏氣</b>、trigger 調鈍｜Reverse trigger：<b>減鎮靜</b>或調設定 RR；嚴重疊氣＋重度 ARDS 才考慮 NMBA（補充）</div></div>
 <div class="oc-rf"><b>每次調完都看</b>：exhaled Vt（mL/kg PBW）、吐氣流速有沒有回到 0、病人 RR 和螢幕 RR 是否一致</div>
@@ -1228,6 +1229,7 @@ PC 正常波形只要記三件事：
 
 ## 相關筆記
 
+- [[critical-care/ventilator-troubleshooting|呼吸器 Troubleshooting 實戰（PC mode）]]（練習本：面板判讀、alarm 對照、14 個病例、快問快答）
 - [[critical-care/ards|ARDS]]（PC mode 的肺保護通氣、P-SILI、P0.1 與 ΔPocc、NMBA 的時機）
 - [[critical-care/icu-sedation|ICU 止痛、鎮靜與肌肉鬆弛劑]]（analgosedation、RASS、CPOT、PADIS 2025、PICS）
 - [[critical-care/severe-community-acquired-pneumonia|嚴重社區型肺炎]]（pneumonia 的呼吸衰竭）
