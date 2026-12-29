@@ -1092,7 +1092,7 @@ flowchart TB
 
 - [[critical-care/ards|ARDS]]（NMBA 的 ACURASYS／ROSE、鎮靜與呼吸驅動）
 - [[critical-care/patient-ventilator-synchrony|病人與呼吸器同步]]（PC mode 看波形：double trigger、ineffective trigger、先調呼吸器再談鎮靜）
-- [[critical-care/ventilator-troubleshooting|呼吸器 Troubleshooting 實戰（PC mode）]]（14 個病例練習：alarm、auto-PEEP、overdrive、疊氣）
+- [[critical-care/ventilator-troubleshooting|呼吸器 Troubleshooting 實戰（PC mode）]]（16 個病例練習：alarm、auto-PEEP、overdrive、疊氣）
 - [[critical-care/icu-nutrition|重症營養]]（propofol 的熱量：1.1 kcal/mL）
 - [[critical-care/icu-book/index|The ICU Book 總覽]]
 - [[critical-care/ccu-orientation/ccu-1-workflow|CCU：每日流程]]
