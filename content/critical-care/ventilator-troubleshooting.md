@@ -1340,6 +1340,7 @@ Drive 太高的壞處：
 
 ## 相關筆記
 
+- [[pulmonology/liberation-from-mechanical-ventilation|呼吸器脫離（ATS/CHEST 2017）]]（早期復健、liberation protocol、cuff leak test 與拔管前 steroid）
 - [[critical-care/patient-ventilator-synchrony|病人與呼吸器同步]]（原理、原書 Chapter 49 完整整理、原圖、內專考點）
 - [[critical-care/ards|ARDS]]（PC mode 的肺保護通氣、permissive hypercapnia、NMBA）
 - [[critical-care/icu-sedation|ICU 止痛、鎮靜與肌肉鬆弛劑]]（CPOT、RASS、analgosedation）

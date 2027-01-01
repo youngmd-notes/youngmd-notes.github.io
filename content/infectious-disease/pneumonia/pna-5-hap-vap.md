@@ -236,7 +236,7 @@ flowchart TD
 
 ### VAP bundle
 
-疾管署推動的組合式照護：**==每日評估拔管（SBT）、床頭抬高 30–45°、每日口腔照護、每日中斷鎮靜（SAT）==**（＋手部衛生、cuff 壓力監測等）。SAT＋SBT 合併可增加通過 SBT 的機率、縮短呼吸器 2–4 天；**減少肌肉鬆弛劑**也可減少 VAP。
+疾管署推動的組合式照護：**==每日評估拔管（SBT）、床頭抬高 30–45°、每日口腔照護、每日中斷鎮靜（SAT）==**（＋手部衛生、cuff 壓力監測等）。SAT＋SBT 合併可增加通過 SBT 的機率、縮短呼吸器 2–4 天；**減少肌肉鬆弛劑**也可減少 VAP。拔管前的評估（liberation protocol、cuff leak test）見 [[pulmonology/liberation-from-mechanical-ventilation|呼吸器脫離（ATS/CHEST 2017）]]。
 
 ## 經驗性治療
 

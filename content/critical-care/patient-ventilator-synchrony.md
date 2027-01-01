@@ -1230,6 +1230,7 @@ PC 正常波形只要記三件事：
 
 ## 相關筆記
 
+- [[pulmonology/liberation-from-mechanical-ventilation|呼吸器脫離（ATS/CHEST 2017）]]（早期復健、liberation protocol、cuff leak test 與拔管前 steroid）
 - [[critical-care/ventilator-troubleshooting|呼吸器 Troubleshooting 實戰（PC mode）]]（練習本：面板判讀、alarm 對照、16 個病例、快問快答）
 - [[critical-care/ards|ARDS]]（PC mode 的肺保護通氣、P-SILI、P0.1 與 ΔPocc、NMBA 的時機）
 - [[critical-care/icu-sedation|ICU 止痛、鎮靜與肌肉鬆弛劑]]（analgosedation、RASS、CPOT、PADIS 2025、PICS）

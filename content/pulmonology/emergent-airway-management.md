@@ -415,6 +415,7 @@ flowchart TD
 
 ## 相關筆記
 
+- [[pulmonology/liberation-from-mechanical-ventilation|呼吸器脫離（ATS/CHEST 2017）]]（早期復健、liberation protocol、cuff leak test 與拔管前 steroid）
 - [[critical-care/massive-hemoptysis|大量咳血]]（大口徑 ETT、單側插管、bronchial blocker）
 - [[critical-care/icu-sedation|ICU 止痛、鎮靜與肌肉鬆弛劑]]（插管後鎮靜、NMBA 藥理）
 - [[critical-care/ards|ARDS]]（插管後的肺保護通氣）
