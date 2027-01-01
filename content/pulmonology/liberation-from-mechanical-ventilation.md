@@ -22,6 +22,7 @@ tags:
 > - 每天該做的兩件事
 >   1. **Protocolized rehabilitation**：朝 early mobilization 做 → 呼吸器天數少約 ==2.7 天==、出院時能走路的比例較高
 >   2. **Ventilator liberation protocol**：由 protocol 每天找出可以脫離的人 → 呼吸器時間少約 ==25 h==、ICU 少住約 1 天，死亡率與 reintubation 不變
+> - **SBT 怎麼做**：切 PS 5–8 cmH₂O 做 30 分鐘，看 RR、RSBI、SpO₂、HR、BP 與外觀（細節見「SBT 具體怎麼做」）
 > - 拔管前的兩件事
 >   1. **==Cuff leak test 只做在 postextubation stridor 高風險的人==**，不是每個人都做（全做會讓約 9% 的人白白延後拔管）
 >   2. Cuff leak test 沒過、其他條件都可以拔 → **==拔管前至少 4 h 給 systemic steroid==**，給完**不用重測**
@@ -84,9 +85,86 @@ flowchart TD
 | **6b** | CLT 沒過 | **拔管前至少 4 h 給 systemic steroid** | Conditional／moderate |
 
 > [!tip] Pearl：院內只用 PC 與 PS，怎麼對應
-> - SERVO-i 上的 SBT 就是切到 **PS**，把 PS 降到 **5–8 cmH₂O**（第 1 題的建議），這和指引的做法一致
+> - SERVO-i 上的 SBT 就是切到 **PS**，把 PS 降到 **5–8 cmH₂O**（第 1 題的建議），這和指引的做法一致；實際操作與判讀見下一節
 > - PC 的 Pinsp 需求逐日下降，就是可以開始評估 SBT 的訊號，見 [[critical-care/ventilator-troubleshooting|呼吸器 Troubleshooting 實戰]] 病例 13
 > - SAT 怎麼做、失敗後鎮靜怎麼重開，見 [[critical-care/icu-sedation|ICU 止痛、鎮靜與肌肉鬆弛劑]]
+
+## SBT 具體怎麼做、看哪些參數
+
+> [!info] 這一段的來源
+> ATS/CHEST 指引只回答「SBT 要不要加壓力支持」，沒有寫操作細節。以下依 2007 年國際共識（Boles, *Eur Respir J*）、2024 年 *Breathe* 回顧與兩個大型 RCT 整理，和上面指引本文分開標示。
+
+### 第一步：先篩 readiness（每天早上做）
+
+SBT 是考試，readiness screen 是報名資格。以下是「可以試」的指標，**不必每一項都符合**才開始：
+
+| 面向 | 條件 |
+| --- | --- |
+| 病因 | 當初插管的原因已改善 |
+| 氧合 | **==FiO₂ ≤ 0.4 時 SpO₂ > 90%==**（或 PaO₂/FiO₂ ≥ 150）、**PEEP ≤ 8 cmH₂O** |
+| 循環 | HR ≤ 140、SBP 90–160 mmHg、**沒有或只有極低劑量 vasopressor** |
+| 呼吸 | RR ≤ 35、Vt > 5 mL/kg、沒有明顯 respiratory acidosis |
+| 意識 | 沒有鎮靜，或在鎮靜下意識足夠（先做 SAT） |
+| 氣道 | 咳嗽有力、痰不多 |
+| 其他 | 體溫 36–38°C、沒有明顯電解質異常 |
+
+### 第二步：SERVO-i 上怎麼設
+
+1. 從 PC 切到 **PS**
+2. **PS 設 5–8 cmH₂O**（指引建議的範圍；兩個大型 RCT 都用 8）
+3. PEEP：試驗有用 0 的，也有維持低 PEEP 的；實務上多數維持 **5 cmH₂O**，依院內 RT 流程
+4. FiO₂ 維持原設定（應已 ≤ 0.4）
+5. 時間 **==30 分鐘==**；extubation failure 高風險的人可延長到 **120 分鐘**
+6. 一天做一次，過程中人要在床邊看
+
+### 第三步：看哪些參數
+
+多數失敗在前 30 分鐘內就會出現。出現下表任何一項就算 **fail**，立刻停止：
+
+| 看什麼 | Fail 的標準 | 代表什麼 |
+| --- | --- | --- |
+| **RR** | **> 35/min** | 負荷大於呼吸肌能力 |
+| **RSBI**（RR ÷ Vt，Vt 以 L 計） | **==> 105==** | 又快又淺，典型的撐不住 |
+| **SpO₂** | **< 90%** | 氧合撐不住 |
+| **HR** | > 140，或比 SBT 前變化 ≥ 20% | 交感興奮、心臟負荷 |
+| **SBP** | > 180 或 < 90 mmHg，或變化 ≥ 20% | 同上；血壓飆高要想到 weaning-induced pulmonary edema |
+| **心律** | 新出現的 arrhythmia | 心臟撐不住 |
+| **外觀** | Accessory muscle use、diaphoresis、表情痛苦 | Work of breathing 上升 |
+| **意識** | Agitation、anxiety，或變得 somnolent | Somnolent 要想到 CO₂ retention |
+| **ABG**（有疑慮時抽） | PaCO₂ > 50 mmHg 或明顯上升、出現 respiratory acidosis | 通氣不足 |
+
+RSBI 怎麼算：螢幕上 RR 25、Vt 400 mL → 25 ÷ 0.4 ＝ **62.5**，通過；RR 36、Vt 250 mL → 36 ÷ 0.25 ＝ **144**，fail。
+
+> [!warning] Pitfall：RSBI 的 105 是在「完全沒有支持」下訂出來的
+> - 原始研究是讓病人脫離呼吸器、自己呼吸第 1 分鐘時測的
+> - 在 PS 下 Vt 會被撐大，RSBI 看起來比實際好，所以**接近 105 不要當成通過**，要合併看 RR、外觀與趨勢
+> - 30 分鐘內 RSBI 一路往上爬，比單一數值更值得擔心
+
+### 第四步：結果怎麼處理
+
+**Fail**
+
+1. 切回 SBT 前舒服的設定（原本的 PC，或較高的 PS），讓呼吸肌休息
+2. 找原因：volume overload 或心臟功能、痰多或 bronchospasm、鎮靜太深或 delirium、呼吸肌無力、電解質（低磷、低鎂）、ETT 太細或阻塞
+3. **明天再試一次**，同一天不重複考
+
+**Pass：通過 SBT 不等於可以拔管**，還要確認氣道這一關
+
+| 問題 | 怎麼確認 |
+| --- | --- |
+| 能不能保護氣道 | 意識清楚、能配合指令 |
+| 咳不咳得出來 | 抽痰時咳嗽有力 |
+| 痰多不多 | 不需要頻繁抽痰 |
+| 上呼吸道通不通 | PES 高風險 → 做 CLT（見下方 Q3） |
+
+- 拔管前先接回原設定**休息約 60 分鐘**再拔，可以減少 48 h 內 reintubation
+- 拔管時床頭抬高、拔管前後抽痰、**reintubation 的器材放在床邊**
+- Extubation failure 高風險 → 拔管後立刻接預防性 NIV
+
+> [!tip] Pearl：為什麼用 PS 8 做 30 分鐘就夠
+> - **Subirà 2019**（JAMA，1,153 人）：PS 8 cmH₂O × 30 分鐘 vs T-piece × 2 小時 → 成功拔管 **82.3% vs 74.0%**，reintubation 沒有比較多（11.1% vs 11.9%）
+> - **Thille 2022**（NEJM，969 位高風險病人）：PS 8 cmH₂O vs T-piece → 28 天 ventilator-free days 相同（中位數都是 27 天），24 h 內拔管 77.7% vs 72.2%
+> - 讀法：PS 的 SBT 比較容易過，過了之後也沒有比較容易重插，所以不需要用更難的考法
 
 ## 怎麼讀這份指引的建議強度（GRADE）
 
@@ -391,6 +469,11 @@ Sensitivity 只有五到六成，代表 **pass 不能完全排除**；specificit
 - Girard TD, Alhazzani W, Kress JP, et al. An Official American Thoracic Society/American College of Chest Physicians Clinical Practice Guideline: Liberation from Mechanical Ventilation in Critically Ill Adults. Rehabilitation Protocols, Ventilator Liberation Protocols, and Cuff Leak Tests. *Am J Respir Crit Care Med*. 2017;195(1):120–133. DOI: 10.1164/rccm.201610-2075ST（Young 上傳的 PDF；原表存於參考資料庫 `胸腔科/liberation-originals/`）
 - Schmidt GA, Girard TD, Kress JP, et al. Official Executive Summary of an ATS/CHEST Clinical Practice Guideline: Liberation from Mechanical Ventilation in Critically Ill Adults. *Am J Respir Crit Care Med*. 2017;195(1):115–119.
 - Ouellette DR, Patel S, Girard TD, et al. Liberation from Mechanical Ventilation in Critically Ill Adults: Inspiratory Pressure Augmentation During SBTs, Protocols Minimizing Sedation, and NIV Immediately After Extubation. *Chest*. 2017;151(1):166–180.
+- Boles JM, Bion J, Connors A, et al. Weaning from mechanical ventilation. *Eur Respir J*. 2007;29(5):1033–1056.
+- Weaning from mechanical ventilation in the ICU（review）. *Breathe*. 2024;20(3):240122.
+- Yang KL, Tobin MJ. A prospective study of indexes predicting the outcome of trials of weaning from mechanical ventilation. *N Engl J Med*. 1991;324:1445–1450.
+- Subirà C, Hernández G, Vázquez A, et al. Effect of pressure support vs T-piece ventilation strategies during spontaneous breathing trials on successful extubation. *JAMA*. 2019;321(22):2175–2182.
+- Thille AW, Gacouin A, Coudroy R, et al. Spontaneous-breathing trials with pressure-support ventilation or a T-piece. *N Engl J Med*. 2022;387:1843–1854.
 - Blackwood B, Burns KE, Cardwell CR, O'Halloran P. Protocolized versus non-protocolized weaning for reducing the duration of mechanical ventilation in critically ill adult patients. *Cochrane Database Syst Rev*. 2014;11:CD006904.
 - Ochoa ME, Marín MC, Frutos-Vivar F, et al. Cuff-leak test for the diagnosis of upper airway obstruction in adults: a systematic review and meta-analysis. *Intensive Care Med*. 2009;35:1171–1179.
 - Miller RL, Cole RP. Association between reduced cuff leak volume and postextubation stridor. *Chest*. 1996;110:1035–1040.
